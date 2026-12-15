@@ -24,6 +24,389 @@
     "origin": "archive"
   },
   {
+    "date": "2026-12-09",
+    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung dữ liệu được xác minh, rủi ro đáng chú ý tập trung ở áp lực chi phí vốn và huy động, chất lượng dòng tiền của doanh nghiệp bất động sản, biến động thị trường tài chính và rủi ro công nghệ mã hóa dài hạn. Chưa ghi nhận trong phạm vi rà soát một sự cố ngân hàng nghiêm trọng mới được cơ quan có thẩm quyền kết luận trong kỳ chốt.",
+    "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Rà soát các bài gốc trên các nguồn được phép, công bố từ 08:00 ngày 2026-12-08 đến trước 08:00 ngày 2026-12-09 (GMT+7). Các bài có thời điểm đăng sau 08:00 ngày 2026-12-09 hoặc không xác định được giờ đăng đã bị loại. Phạm vi bao phủ phụ thuộc vào khả năng lập chỉ mục và hiển thị thời gian đăng của từng trang; không thể kết luận rằng không có rủi ro khác ngoài các sự kiện được nêu.",
+    "events": [
+      {
+        "title": "Lãi suất tiền gửi ưu đãi tại một số ngân hàng vượt 8,5%/năm, có nơi đạt 10%/năm",
+        "published": "2026-12-08",
+        "eventDate": "2026-12-08",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "VietnamPlus ghi nhận sáu ngân hàng có mức lãi suất tiền gửi ưu đãi trên 8,5%/năm; PVcomBank được nêu ở mức 10%/năm cho tiền gửi kỳ hạn 12-13 tháng kèm điều kiện. Cake by VPBank và Vikki cũng có chương trình cộng lãi suất đưa mức thực nhận lên khoảng 9%/năm hoặc cao hơn.",
+        "impact": "Mặt bằng huy động cao và chênh lệch lớn giữa lãi suất niêm yết với lãi suất kèm điều kiện có thể làm tăng chi phí vốn, gây sức ép lên biên lãi ròng và cạnh tranh tiền gửi, đặc biệt tại các ngân hàng quy mô nhỏ.",
+        "watch": "Theo dõi việc các mức lãi suất cao có mở rộng sang sản phẩm đại trà hay chỉ giới hạn ở khoản tiền, kỳ hạn và điều kiện đặc biệt; đồng thời theo dõi tác động đến lãi suất cho vay và thanh khoản liên ngân hàng.",
+        "reason": "Chi phí huy động là đầu vào trực tiếp của ngân hàng. Mức lãi suất đặc biệt cao, dù có điều kiện, là tín hiệu cần theo dõi về cạnh tranh nguồn vốn cuối năm.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/lai-suat-ngan-hang-ngay-812-diem-danh-nhung-ngan-hang-co-lai-suat-tren-85-post1153094.vnp"
+          }
+        ]
+      },
+      {
+        "title": "Dòng tiền doanh nghiệp bất động sản chịu áp lực, trong khi dư nợ kinh doanh bất động sản vẫn tăng",
+        "published": "2026-12-08",
+        "eventDate": "2026-12-08",
+        "category": "Tín dụng",
+        "severity": "Trung bình",
+        "facts": "Nhân Dân đưa tin nhiều doanh nghiệp bất động sản gặp khó khăn dòng tiền. Theo số liệu được bài viết dẫn lại, tám tháng đầu năm 2026, dư nợ tín dụng kinh doanh bất động sản tăng 19,6% nhưng tín dụng tiêu dùng bất động sản chỉ tăng 1%; chín tháng đầu năm có gần 332.000 giao dịch bất động sản, giảm khoảng 23% so với cùng kỳ.",
+        "impact": "Nếu dòng tiền bán hàng và khả năng hấp thụ tiếp tục yếu, khả năng trả nợ của chủ đầu tư, doanh nghiệp môi giới và người mua nhà có thể phân hóa rõ hơn, làm tăng nhu cầu tái cơ cấu hoặc trích lập dự phòng tại các ngân hàng có mức độ tập trung bất động sản cao.",
+        "watch": "Theo dõi dòng tiền hoạt động, tiến độ bán hàng, nợ quá hạn và tài sản bảo đảm của khách hàng bất động sản; phân biệt giữa áp lực thanh khoản được nêu trong phân tích ngành và một vụ việc mất khả năng thanh toán đã được xác nhận.",
+        "reason": "Bài viết phản ánh rủi ro dòng tiền và số liệu tín dụng, nhưng không đưa ra kết luận rằng một ngân hàng cụ thể đã phát sinh sự cố hoặc nợ xấu mới.",
+        "sources": [
+          {
+            "name": "Nhân Dân",
+            "url": "https://nhandan.vn/nhieu-ap-luc-voi-dong-tien-bat-dong-san-post1008068.html"
+          }
+        ]
+      },
+      {
+        "title": "Cảnh báo rủi ro dài hạn từ lỗ hổng mã hóa liên quan AI đối với ngân hàng và hệ thống thanh toán",
+        "published": "2026-12-08",
+        "eventDate": "2026-12-08",
+        "category": "CNTT / An ninh mạng / AI",
+        "severity": "Trung bình",
+        "facts": "VnEconomy dẫn các cảnh báo từ EBA và BIS về nguy cơ công nghệ mã hóa khóa công khai bị khai thác, bao gồm hình thức thu thập dữ liệu đã mã hóa để giải mã sau. Bài viết cho biết 66% ngân hàng được EBA khảo sát đặt mục tiêu chuyển các ứng dụng rủi ro cao sang tiêu chuẩn hậu lượng tử trước năm 2030, nhưng chỉ 8% đã đưa lộ trình vào triển khai thực tế. Bài không ghi nhận một cuộc tấn công đang diễn ra nhằm vào ngân hàng Việt Nam.",
+        "impact": "Rủi ro chủ yếu là rủi ro mới nổi và dài hạn đối với xác thực, chữ ký giao dịch, bảo mật dữ liệu và các hệ thống thanh toán phụ thuộc nhà cung cấp công nghệ. Chi phí chuyển đổi có thể tăng nếu các ngân hàng phải rút ngắn lộ trình chuẩn hóa.",
+        "watch": "Theo dõi đánh giá tài sản mã hóa trọng yếu, kế hoạch chuyển đổi hậu lượng tử, yêu cầu bảo mật đối với nhà cung cấp bên thứ ba và khả năng bảo vệ dữ liệu lưu trữ dài hạn.",
+        "reason": "Đây là cảnh báo công nghệ có khả năng ảnh hưởng diện rộng đến hạ tầng tài chính, nhưng nguồn được rà soát chỉ mô tả nguy cơ và tiến độ chuẩn bị, không phải kết luận về một sự cố thực tế tại Việt Nam.",
+        "sources": [
+          {
+            "name": "VnEconomy",
+            "url": "https://vneconomy.vn/lo-hong-bao-mat-lien-quan-ai-gay-suc-ep-len-tien-so-va-he-thong-ngan-hang.htm"
+          }
+        ]
+      },
+      {
+        "title": "Thị trường chứng khoán giảm mạnh, nhóm ngân hàng nằm trong các nhóm chịu áp lực bán",
+        "published": "2026-12-08",
+        "eventDate": "2026-12-08",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "Nhân Dân ghi nhận phiên 08/12, VN-Index giảm 0,90% xuống 1.642,96 điểm; thanh khoản HoSE tăng 47,9% lên 20.803,68 tỷ đồng và khối ngoại bán ròng 1.990,3 tỷ đồng. Áp lực bán tập trung ở các nhóm thép, ngân hàng, chứng khoán và bất động sản.",
+        "impact": "Biến động giá cổ phiếu ngân hàng có thể làm tăng áp lực định giá và chi phí huy động vốn thị trường, đồng thời phản ánh tâm lý thận trọng đối với các nhóm tài sản nhạy cảm với lãi suất và chất lượng tín dụng.",
+        "watch": "Theo dõi diễn biến cổ phiếu ngân hàng, dòng vốn ngoại, thanh khoản thị trường và khả năng lan truyền tâm lý sang thị trường trái phiếu hoặc huy động vốn cổ phần.",
+        "reason": "Đây là tín hiệu thị trường trong một phiên, chưa đủ để kết luận về suy giảm nền tảng của toàn ngành hoặc vấn đề tại một ngân hàng cụ thể.",
+        "sources": [
+          {
+            "name": "Nhân Dân",
+            "url": "https://nhandan.vn/infographic-chung-khoan-ngay-812-vn-index-giam-1484-diem-khoi-ngoai-ban-rong-gan-2000-ty-dong-post1008593.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-15T15:45:59+07:00",
+    "historical": true
+  },
+  {
+    "date": "2026-12-10",
+    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung chốt từ 08:00 ngày 09/12/2026 đến trước 08:00 ngày 10/12/2026, các tín hiệu đáng chú ý tập trung vào áp lực huy động và thanh khoản, yêu cầu nâng cấp hạ tầng thanh toán trước quy định mới, cùng chương trình cải cách thị trường tài chính của NHNN. Chưa ghi nhận trong phạm vi nguồn đã kiểm tra một kết luận chính thức về sự cố ngân hàng nghiêm trọng hoặc mất an toàn hệ thống.",
+    "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các bài công bố trong khoảng 2026-12-09T08:00:00+07:00 đến trước 2026-12-10T08:00:00+07:00 trên các miền được phép, ưu tiên Thời báo Ngân hàng, VietnamPlus và nguồn Chính phủ khi cần đối chiếu. Bỏ qua các bài không xác định được giờ đăng, bài ngoài khung giờ, bài trùng với lịch sử đã có và các URL trong danh sách loại trừ. Coverage không bao quát toàn bộ thông cáo trực tiếp của từng ngân hàng, dữ liệu nội bộ, dữ liệu thị trường thời gian thực hoặc các tin chỉ được đăng sau 08:00 ngày 10/12/2026.",
+    "events": [
+      {
+        "title": "WB cảnh báo chênh lệch tín dụng - tiền gửi gây áp lực lên thanh khoản ngân hàng",
+        "published": "2026-12-09",
+        "eventDate": "2026-12-09",
+        "category": "Thanh khoản",
+        "severity": "Cao",
+        "facts": "Bài VietnamPlus đăng lúc 14:54 ngày 09/12 dẫn Báo cáo Cập nhật kinh tế Việt Nam tháng 12/2026 của WB. WB cho biết nhu cầu tín dụng tăng nhanh trong khi tiền gửi tăng chậm hơn; chênh lệch tín dụng và tiền gửi được nêu khoảng 2,6 triệu tỷ đồng, tương đương 20% GDP năm 2025. Lãi suất chứng chỉ tiền gửi ngắn hạn tại một số ngân hàng được nêu ở mức 8-9%/năm. WB cũng lưu ý nợ quá hạn tăng, dự phòng suy giảm và bộ đệm vốn còn tương đối mỏng.",
+        "impact": "Nếu các số liệu và đánh giá của WB tiếp tục phản ánh đúng xu hướng, chi phí huy động cao có thể gây sức ép lên biên lãi ròng, thanh khoản và khả năng mở rộng tín dụng. Mức độ truyền dẫn sang rủi ro tín dụng có thể tăng nếu ngân hàng phải tăng trưởng tài sản nhanh để đáp ứng nhu cầu vốn trong khi bộ đệm vốn hạn chế. Đây là nhận định rủi ro tiềm tàng, không phải kết luận rằng hệ thống đã mất an toàn.",
+        "watch": "Theo dõi diễn biến tiền gửi so với tín dụng, lãi suất huy động thực tế, sử dụng các kênh vốn thay thế, tỷ lệ nợ quá hạn và mức độ cải thiện dự phòng, vốn tự có.",
+        "reason": "Đây là cảnh báo từ một tổ chức quốc tế về đồng thời ba điểm dễ tổn thương của ngành: chênh lệch nguồn vốn, chi phí huy động và bộ đệm vốn.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/wb-kinh-te-viet-nam-tang-truong-92-can-phat-huy-noi-luc-post1153483.vnp"
+          }
+        ]
+      },
+      {
+        "title": "Ngân hàng chuẩn bị triển khai yêu cầu mới về tài khoản, sinh trắc học và năng lực thanh toán",
+        "published": "2026-12-09",
+        "eventDate": "2026-12-09",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "Thời báo Ngân hàng đăng lúc 16:30 ngày 09/12 cho biết Nghị định 436/2026/NĐ-CP có hiệu lực từ ngày 01/03/2027, kéo theo yêu cầu tiếp tục chuẩn hóa dữ liệu khách hàng, rà soát tài khoản lâu ngày không giao dịch, kiểm tra giấy tờ và thông tin sinh trắc học, đồng thời đáp ứng yêu cầu về năng lực xử lý và an toàn hệ thống. Bài viết nêu ABBank đã bổ sung xác nhận VNeID mức độ 2 cho một số giao dịch chuyển tiền trực tuyến giá trị lớn; nhiều ngân hàng đã nâng yêu cầu về hệ điều hành và bảo mật thiết bị.",
+        "impact": "Các ngân hàng có thể phát sinh chi phí nâng cấp công nghệ, làm sạch dữ liệu, xác thực khách hàng và điều chỉnh quy trình vận hành. Giai đoạn chuyển đổi có thể tạo rủi ro gián đoạn dịch vụ, khiếu nại hoặc từ chối giao dịch nếu triển khai không đồng bộ; ngược lại, tuân thủ tốt có thể giảm gian lận thanh toán và rủi ro pháp lý.",
+        "watch": "Tiến độ hoàn thiện dữ liệu sinh trắc học, tỷ lệ tài khoản cần xử lý, khả năng đáp ứng tải giao dịch, kế hoạch truyền thông khách hàng và các sự cố vận hành trước thời điểm 01/03/2027.",
+        "reason": "Quy định đã có ngày hiệu lực cụ thể và tác động trực tiếp đến hạ tầng, dữ liệu khách hàng, kiểm soát gian lận và tính liên tục của dịch vụ thanh toán.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ngan-hang-san-sang-cho-quy-dinh-moi-ve-thanh-toan-191889.html"
+          }
+        ]
+      },
+      {
+        "title": "Phát hành chứng chỉ tiền gửi tăng nhanh, tạo kênh huy động nhưng làm nổi bật áp lực chi phí vốn",
+        "published": "2026-12-09",
+        "eventDate": "2026-12-09",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Thời báo Ngân hàng đăng lúc 13:48 ngày 09/12 dẫn số liệu SSI Research cho biết trong 9 tháng đầu năm 2026, phát hành chứng chỉ tiền gửi tại các ngân hàng trong danh mục theo dõi tăng 41%, tăng thêm khoảng 350.000 tỷ đồng; tổng giấy tờ có giá của 28 ngân hàng đến cuối quý III tăng khoảng 31% so với đầu năm. Một số sản phẩm chứng chỉ tiền gửi được chào ở mức 6,5-8,5%/năm, có sản phẩm lên tới 8,6-9%/năm tùy điều kiện.",
+        "impact": "Chứng chỉ tiền gửi giúp kéo dài kỳ hạn và đa dạng hóa nguồn vốn, nhưng lãi suất cao có thể làm tăng chi phí vốn và tạo áp lực lên biên lợi nhuận. Khả năng chuyển nhượng trước hạn phụ thuộc điều kiện phát hành và thanh khoản thứ cấp, vì vậy có thể phát sinh rủi ro thanh khoản hoặc khiếu nại nếu khách hàng hiểu sản phẩm như tiền gửi tiết kiệm thông thường.",
+        "watch": "Tỷ trọng chứng chỉ tiền gửi trong tổng nguồn vốn, kỳ hạn thực tế, chi phí vốn bình quân, khả năng chuyển nhượng/cầm cố, và việc sử dụng nguồn vốn cho tài sản dài hạn.",
+        "reason": "Diễn biến phát hành tăng mạnh là tín hiệu bổ sung cho rủi ro huy động đã được nêu trong các bản tin trước, nhưng bài này cung cấp diễn biến mới về quy mô và cấu trúc nguồn vốn.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ngan-hang-day-manh-huy-dong-von-qua-chung-chi-tien-gui-191881.html"
+          }
+        ]
+      },
+      {
+        "title": "NHNN ban hành kế hoạch hành động cải cách tổng thể thị trường tài chính",
+        "published": "2026-12-09",
+        "eventDate": "2026-12-08",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Thấp",
+        "facts": "Thời báo Ngân hàng đăng lúc 17:21 ngày 09/12 cho biết NHNN đã ban hành Quyết định 2601/QĐ-NHNN ngày 08/12/2026 để triển khai Đề án cải cách tổng thể thị trường tài chính. Kế hoạch bao gồm các nhiệm vụ về thể chế, sản phẩm tài chính, hạ tầng thị trường, công nghệ thông tin, giám sát, hội nhập và nâng cao an toàn hoạt động ngân hàng. Một số mục tiêu được nêu gồm tiệm cận Basel III đến năm 2030 và xây dựng hạ tầng thanh toán hiện đại, đồng bộ đến năm 2028.",
+        "impact": "Kế hoạch có thể tạo lộ trình nâng chuẩn quản trị rủi ro, vốn, dữ liệu, công nghệ và giám sát; đồng thời đặt ra yêu cầu đầu tư và tuân thủ dài hạn cho các tổ chức tín dụng. Trong ngắn hạn, tác động chủ yếu là chi phí triển khai và thay đổi quy trình, chưa phải bằng chứng về một rủi ro hiện hữu tại ngân hàng cụ thể.",
+        "watch": "Các văn bản hướng dẫn tiếp theo, chỉ tiêu chuyển thành yêu cầu bắt buộc, lộ trình Basel III, cơ chế giám sát dựa trên rủi ro và phân bổ trách nhiệm thực hiện cho từng đơn vị.",
+        "reason": "Đây là diễn biến chính sách có khả năng định hình yêu cầu an toàn và hạ tầng của ngành trong trung hạn, nhưng chưa có chỉ dấu về tác động tức thời.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/nhnn-ban-hanh-ke-hoach-trien-khai-de-an-cai-cach-thi-truong-tai-chinh-191903.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-15T15:46:42+07:00",
+    "historical": true
+  },
+  {
+    "date": "2026-12-11",
+    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung dữ liệu từ 08:00 ngày 10/12 đến trước 08:00 ngày 11/12/2026, tín hiệu rủi ro đáng chú ý tập trung ở áp lực điều chỉnh cổ phiếu ngân hàng, tác động tiềm tàng của mặt bằng lãi suất quốc tế lên tỷ giá và chi phí vốn, cùng yêu cầu nâng chuẩn vốn-thanh khoản theo Basel III. Một diễn biến tố tụng liên quan tài sản thế chấp cũng cần được theo dõi nhưng chưa phải là kết luận pháp lý cuối cùng.",
+    "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các bài công bố trên các nguồn được phép trong khoảng 2026-12-10T08:00:00+07:00 đến trước 2026-12-11T08:00:00+07:00, ưu tiên bài có giờ đăng xác định và loại trừ các URL nằm trong danh sách kho lịch sử. Phạm vi bao phủ phụ thuộc vào khả năng lập chỉ mục của web_search; các bài không xác định được giờ đăng hoặc chỉ xuất hiện sau thời điểm chốt bị loại. Không sử dụng dữ liệu công bố sau 08:00 ngày 11/12/2026 để suy diễn diễn biến tại thời điểm bản tin.",
+    "events": [
+      {
+        "title": "Tỷ giá USD tại các ngân hàng thương mại hạ nhiệt sau diễn biến chính sách của Fed",
+        "published": "2026-12-10",
+        "eventDate": "2026-12-10",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "Bài đăng lúc 08:53 ngày 10/12 cho biết NHNN niêm yết tỷ giá trung tâm ở mức 25.692 đồng/USD; giá mua-bán USD tại tất cả ngân hàng thương mại được khảo sát giảm phổ biến 50-100 đồng so với phiên trước. Bài viết cũng nêu Fed đã nâng lãi suất điều hành lên 4-4,25% và phát tín hiệu có thể tiếp tục tăng trong năm 2027.",
+        "impact": "Tỷ giá giảm trong phiên giúp giảm áp lực tức thời lên nghĩa vụ ngoại tệ và chi phí nhập khẩu vốn, nhưng định hướng lãi suất cao hơn của Fed có thể làm biến động tỷ giá, chi phí vốn quốc tế và nhu cầu phòng ngừa rủi ro của ngân hàng tăng trở lại.",
+        "watch": "Theo dõi diễn biến USD/VND, nhu cầu ngoại tệ cuối năm, trạng thái ngoại tệ của các ngân hàng và khả năng truyền dẫn của lãi suất quốc tế vào lãi suất liên ngân hàng trong nước.",
+        "reason": "Đây là tín hiệu thị trường mới trong ngày, có liên quan trực tiếp đến rủi ro tỷ giá và chi phí vốn của hệ thống ngân hàng; tác động hiện tại chưa cho thấy dấu hiệu căng thẳng diện rộng.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/sang-1012-ty-gia-usd-tai-cac-ngan-hang-thuong-mai-tiep-tuc-ha-nhiet-191929.html"
+          }
+        ]
+      },
+      {
+        "title": "NHNN công bố lộ trình nâng chuẩn Basel III, bao gồm yêu cầu LCR và NSFR",
+        "published": "2026-12-10",
+        "eventDate": "2026-12-10",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "Bài đăng lúc 13:30 ngày 10/12 cho biết Quyết định 2601/QĐ-NHNN đặt mục tiêu đến năm 2030, 100% ngân hàng thương mại áp dụng các tỷ lệ an toàn tiệm cận Basel III; các ngân hàng cổ phần quy mô lớn được định hướng áp dụng đầy đủ Basel III trong giai đoạn 2026-2030. Thông tư 50/2026/TT-NHNN đưa LCR và NSFR vào lộ trình áp dụng bắt buộc; LCR dự kiến bắt đầu ở mức 50% từ 01/10/2028 và đạt 100% từ 01/10/2033.",
+        "impact": "Về dài hạn, yêu cầu mới có thể củng cố khả năng hấp thụ tổn thất và quản trị thanh khoản. Trong quá trình chuyển đổi, ngân hàng có thể chịu áp lực tăng vốn, tái cơ cấu tài sản thanh khoản, nâng cấp dữ liệu-mô hình và kiểm soát tốc độ mở rộng tín dụng.",
+        "watch": "Theo dõi văn bản hướng dẫn chi tiết, tiến độ áp dụng tại từng nhóm ngân hàng, kế hoạch vốn, khả năng đáp ứng LCR/NSFR và tác động đến giá vốn cũng như tăng trưởng tín dụng.",
+        "reason": "Đây là thay đổi chính sách có phạm vi toàn hệ thống, làm thay đổi yêu cầu quản trị vốn và thanh khoản; rủi ro chủ yếu là chi phí và năng lực thực thi trong giai đoạn chuyển tiếp.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ngan-hang-nang-chuan-an-toan-truoc-yeu-cau-tang-truong-cao-191944.html"
+          }
+        ]
+      },
+      {
+        "title": "Cổ phiếu ngân hàng tiếp tục chịu áp lực điều chỉnh dù VN-Index đảo chiều tăng nhẹ",
+        "published": "2026-12-10",
+        "eventDate": "2026-12-10",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "Trong phiên 10/12, VN-Index tăng 0,05 điểm lên 1.672,03 điểm sau khi chịu áp lực bán phần lớn thời gian. Nhiều cổ phiếu ngân hàng như VCB, BID, LPB, NAB, SSB, CTG, ACB, MBB, VIB và VPB giảm quanh 1%; khối ngoại bán ròng gần 100 tỷ đồng toàn thị trường, trong đó VCB bị bán ròng hơn 34,78 tỷ đồng.",
+        "impact": "Diễn biến này có thể làm tăng biến động định giá cổ phiếu ngân hàng, ảnh hưởng tâm lý nhà đầu tư và làm chi phí huy động vốn cổ phần của các ngân hàng trở nên kém thuận lợi hơn. Đây là tín hiệu thị trường, chưa phải bằng chứng về suy giảm chất lượng tài sản hay thanh khoản hệ thống.",
+        "watch": "Theo dõi mức độ kéo dài của áp lực bán, dòng vốn ngoại, diễn biến lợi suất và khả năng lan truyền từ cổ phiếu ngân hàng sang điều kiện huy động vốn hoặc kế hoạch tăng vốn.",
+        "reason": "Áp lực điều chỉnh tập trung ở nhóm ngân hàng trong bối cảnh Fed phát tín hiệu thắt chặt hơn, tạo kênh rủi ro thị trường cần giám sát nhưng chưa đủ cơ sở xếp là rủi ro hệ thống.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/vn-index-dao-chieu-cuoi-phien-co-phieu-cong-nghe-va-thep-khoi-sac-post1153801.vnp"
+          }
+        ]
+      },
+      {
+        "title": "Tại phiên tòa Shark Thủy đề nghị ngân hàng hỗ trợ xử lý tài sản thế chấp của bị hại",
+        "published": "2026-12-10",
+        "eventDate": "2026-12-10",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "Bài đăng lúc 16:58 ngày 10/12 đưa tin bị cáo Nguyễn Ngọc Thủy đề nghị ngân hàng giảm một phần lãi, xem xét hạch toán một phần lãi đã trả vào gốc và tạo thêm thời gian để các bị hại chuộc hoặc bán tài sản đang thế chấp. Bài báo ghi nhận đây là đề xuất của bị cáo tại phiên tòa; Viện Kiểm sát giữ nguyên quan điểm không chấp nhận yêu cầu trả lại nhà. Bài viết không phải là kết luận cuối cùng về trách nhiệm hoặc nghĩa vụ của ngân hàng.",
+        "impact": "Vụ việc có thể kéo theo rủi ro xử lý tài sản bảo đảm, tranh chấp quyền lợi người gửi tiền/nhà đầu tư, chi phí pháp lý và rủi ro danh tiếng nếu cơ chế nhận thế chấp, tư vấn hoặc xử lý tài sản bị tranh luận. Mức độ ảnh hưởng cụ thể phụ thuộc phán quyết và hồ sơ từng khoản vay.",
+        "watch": "Theo dõi phán quyết của tòa, tình trạng pháp lý từng tài sản, hướng dẫn xử lý quyền lợi của người liên quan và mọi kết luận chính thức về hành vi của các tổ chức tín dụng.",
+        "reason": "Diễn biến mới liên quan trực tiếp đến tài sản thế chấp và quyền lợi của nhiều người, nhưng cần phân biệt rõ đề nghị của bị cáo với kết luận của cơ quan tố tụng; chưa có cơ sở kết luận ngân hàng vi phạm.",
+        "sources": [
+          {
+            "name": "Nhân Dân",
+            "url": "https://nhandan.vn/shark-thuy-mong-ngan-hang-tao-dieu-kien-cho-cac-bi-hai-post1009107.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-15T15:47:15+07:00",
+    "historical": true
+  },
+  {
+    "date": "2026-12-12",
+    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung dữ liệu được kiểm tra, các tín hiệu đáng chú ý tập trung vào áp lực cân đối giữa mục tiêu giảm lãi suất cho vay và yêu cầu bảo đảm thanh khoản, cùng với hoạt động tăng vốn và huy động vốn qua trái phiếu của ngân hàng. Chưa ghi nhận được sự kiện nghiêm trọng mới về gian lận, an ninh mạng hoặc xử lý ngân hàng yếu kém đủ điều kiện đưa vào bản tin.",
+    "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các bài gốc trên các nguồn được phép, công bố từ 08:00 ngày 2026-12-11 đến trước 08:00 ngày 2026-12-12 (GMT+7). Không sử dụng các bài đăng sau thời điểm chốt hoặc các URL nằm trong danh sách loại trừ. Phạm vi bao phủ bị giới hạn bởi khả năng xác định chính xác giờ đăng và việc một số kết quả tìm kiếm không cung cấp đủ nội dung gốc; các tín hiệu thị trường có giờ đăng không xác định đã được loại bỏ. Các nhận định về tác động là đánh giá của AI, không phải kết luận của cơ quan quản lý.",
+    "events": [
+      {
+        "title": "Chính phủ yêu cầu tiếp tục giảm lãi suất cho vay nhưng phải bảo đảm thanh khoản hệ thống",
+        "published": "2026-12-11",
+        "eventDate": "2026-12-04",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "VietnamPlus đưa tin Nghị quyết 418/NQ-CP ngày 2026-12-04 yêu cầu NHNN theo dõi sát tỷ giá, lãi suất và tín dụng; bảo đảm thanh khoản hệ thống, không để gián đoạn thanh khoản hoặc lãi suất tăng đột biến. Các tổ chức tín dụng được yêu cầu tiết giảm chi phí và tiếp tục hạ lãi suất cho vay đối với sản xuất, kinh doanh và lĩnh vực ưu tiên. Bài viết cho biết một số chương trình đã giảm lãi suất cho vay 1,5-2 điểm phần trăm.",
+        "impact": "Việc đồng thời thúc đẩy giảm lãi suất và duy trì thanh khoản có thể làm biên lợi nhuận chịu áp lực, nhất là khi chi phí huy động giảm chậm hơn lãi suất cho vay. Nếu tăng trưởng tín dụng cuối năm tăng nhanh, áp lực tái cấp vốn và quản trị chênh lệch kỳ hạn có thể cao hơn.",
+        "watch": "Theo dõi diễn biến lãi suất liên ngân hàng, mức hút hoặc bơm vốn của NHNN, tốc độ tăng tín dụng cuối năm và việc thanh tra thực hiện chỉ đạo giảm lãi suất.",
+        "reason": "Đây là chỉ đạo chính sách có phạm vi toàn hệ thống, tác động trực tiếp đến thanh khoản, định giá tín dụng và khả năng sinh lời của ngân hàng.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/ngan-hang-giam-lai-suat-khoi-thong-dong-von-cho-doanh-nghiep-cuoi-nam-post1154006.amp"
+          }
+        ]
+      },
+      {
+        "title": "SHB hoàn tất tăng vốn điều lệ lên 53.228 tỷ đồng sau ba đợt phát hành cổ phiếu",
+        "published": "2026-12-11",
+        "eventDate": "2026-12-11",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Thấp",
+        "facts": "VietnamPlus đưa tin NHNN chấp thuận sửa đổi mức vốn điều lệ của SHB từ 45.942 tỷ đồng lên 53.228 tỷ đồng sau khi ngân hàng hoàn tất ba đợt phát hành, gồm chào bán cho cổ đông hiện hữu, phát hành riêng lẻ và phát hành ESOP. Phần vốn tăng thêm tương ứng gần 750 triệu cổ phiếu.",
+        "impact": "Việc tăng vốn giúp củng cố bộ đệm vốn và tạo dư địa mở rộng tài sản có rủi ro, nhưng hiệu quả giảm rủi ro chỉ được xác nhận nếu vốn mới đi kèm chất lượng tài sản, kiểm soát tăng trưởng tín dụng và quản trị pha loãng phù hợp.",
+        "watch": "Theo dõi việc sử dụng vốn, tốc độ tăng tài sản có rủi ro, các chỉ số an toàn vốn, chất lượng tín dụng và tiến độ chi trả cổ tức đã được thông qua.",
+        "reason": "Đây là thay đổi vốn chính thức có ý nghĩa đối với năng lực hấp thụ tổn thất và khả năng mở rộng hoạt động của một ngân hàng quy mô lớn.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/ngan-hang-shb-chinh-thuc-nang-von-dieu-le-len-53228-ty-dong-post1153954.amp"
+          }
+        ]
+      },
+      {
+        "title": "BVBank điều chỉnh nội dung bản cáo bạch chào bán trái phiếu ra công chúng",
+        "published": "2026-12-11",
+        "eventDate": "2026-12-10",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "BVBank công bố đã nhận Công văn 12183/UBCK-QLCB ngày 2026-12-10 của Ủy ban Chứng khoán Nhà nước về việc điều chỉnh nội dung bản cáo bạch chào bán trái phiếu ra công chúng. Ngân hàng và tổ chức tư vấn thống nhất điều chỉnh mục 7.2, Phần VI của bản cáo bạch; bài báo không nêu chi tiết nội dung điều chỉnh.",
+        "impact": "Việc phải điều chỉnh bản cáo bạch trong quá trình chào bán làm nổi bật rủi ro tuân thủ và rủi ro thông tin đối với hoạt động huy động vốn qua thị trường trái phiếu. Nếu nội dung sửa đổi liên quan đến điều kiện, rủi ro hoặc phương án sử dụng vốn, nhà đầu tư có thể yêu cầu đánh giá lại mức độ rủi ro và chi phí vốn.",
+        "watch": "Cần theo dõi bản cáo bạch sửa đổi trên kênh công bố chính thức, nội dung cụ thể của mục 7.2, tiến độ chào bán và phản ứng của nhà đầu tư.",
+        "reason": "Đây là sự kiện công bố chính thức liên quan trực tiếp đến tính đầy đủ, chính xác và tuân thủ của hồ sơ huy động vốn ngân hàng.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ngan-hang-tmcp-ban-viet-cong-bo-thong-tin-dieu-chinh-noi-dung-ban-cao-bach-chao-ban-trai-phieu-ra-cong-chung-192047.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-15T15:47:41+07:00",
+    "historical": true
+  },
+  {
+    "date": "2026-12-13",
+    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Hai tín hiệu đáng chú ý trong khung chốt là áp lực thanh khoản cuối năm có thể hạn chế khả năng ngân hàng hấp thụ thêm trái phiếu Chính phủ, và yêu cầu pháp lý mới về rà soát, đóng tài khoản thanh toán không hoạt động. Chưa ghi nhận thêm sự kiện nghiêm trọng khác đủ dữ liệu công khai, độc lập và xác định chắc chắn thời điểm công bố trong khung đã yêu cầu.",
+    "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các nguồn công khai thuộc danh sách miền được phép, ưu tiên bài gốc có thời gian đăng xác định trong khoảng từ 2026-12-12T08:00:00+07:00 đến trước 2026-12-13T08:00:00+07:00. Không sử dụng các bài đăng sau thời điểm chốt hoặc bài có giờ đăng không xác định. Phạm vi bao phủ có thể hạn chế do kết quả tìm kiếm không phản ánh toàn bộ tin nội bộ, công bố doanh nghiệp hoặc dữ liệu chưa được các nguồn được phép đăng tải.",
+    "events": [
+      {
+        "title": "Áp lực thanh khoản khiến ngân hàng khó mở rộng hấp thụ trái phiếu Chính phủ trong ngắn hạn",
+        "published": "2026-12-12",
+        "eventDate": "2026-12-12",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "VnEconomy đăng lúc 17:10 ngày 12/12/2026 rằng sau 11 tháng, Kho bạc Nhà nước đã hoàn thành 98,1% kế hoạch phát hành trái phiếu Chính phủ năm 2026, chỉ còn khoảng 7.603 tỷ đồng cần huy động. Bài viết cho biết tín dụng tăng nhanh hơn huy động vốn, lãi suất liên ngân hàng cuối tháng 11 tăng trở lại, trong đó lãi suất qua đêm và kỳ hạn một tuần lần lượt lên 7,16% và 7,09%/năm; tăng trưởng tín dụng đầu tháng 12 được nêu khoảng 14,4%.",
+        "impact": "Nếu nhu cầu tín dụng và thanh toán cuối năm tiếp tục cạnh tranh với việc nắm giữ trái phiếu, ngân hàng có thể phải ưu tiên tài sản thanh khoản cao và chịu chi phí vốn ngắn hạn cao hơn. Đây là nhận định rủi ro tiềm tàng, không phải kết luận về thiếu hụt thanh khoản hệ thống.",
+        "watch": "Theo dõi diễn biến lãi suất liên ngân hàng, hoạt động bơm ròng hoặc hoán đổi ngoại tệ của NHNN, tốc độ huy động so với tín dụng và mức độ tham gia của ngân hàng trong các phiên đấu thầu trái phiếu tháng 12.",
+        "reason": "Đây là tín hiệu trực tiếp về sự cạnh tranh giữa nhu cầu vốn tín dụng, dự trữ thanh khoản và đầu tư trái phiếu trong giai đoạn cuối năm; đồng thời có thể ảnh hưởng đến chi phí vốn và lợi suất trái phiếu.",
+        "sources": [
+          {
+            "name": "VnEconomy",
+            "url": "https://vneconomy.vn/ngan-hang-kho-mo-rong-hap-thu-trai-phieu-chinh-phu-trong-ngan-han.htm"
+          }
+        ]
+      },
+      {
+        "title": "Tài khoản không giao dịch từ ba năm có thể bị đóng từ tháng 3/2027",
+        "published": "2026-12-12",
+        "eventDate": "2027-03-01",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "Nhân Dân đăng lúc 09:00 ngày 12/12/2026 thông tin theo Nghị định 436 sửa đổi, bổ sung Nghị định 52/2024 về thanh toán không dùng tiền mặt, từ ngày 1/3/2027 ngân hàng có thể đóng tài khoản không phát sinh giao dịch từ ba năm trở lên. Nội dung được nêu gắn với trường hợp thông tin hồ sơ hết hiệu lực hoặc khách hàng chưa hoàn thành đối chiếu sinh trắc học; mục tiêu là xử lý tài khoản không hoạt động và tài khoản rác, qua đó giảm nguy cơ bị lợi dụng cho lừa đảo trực tuyến.",
+        "impact": "Các ngân hàng có thể phát sinh khối lượng lớn công việc rà soát dữ liệu, thông báo khách hàng, xác minh quyền sở hữu và xử lý số dư trước khi đóng tài khoản. Việc triển khai không nhất quán hoặc thông báo không đầy đủ có thể tạo khiếu nại, gián đoạn giao dịch và rủi ro danh tiếng.",
+        "watch": "Theo dõi hướng dẫn triển khai chi tiết, tiêu chí xác định tài khoản đủ điều kiện đóng, quy trình xử lý số dư, cơ chế thông báo và tỷ lệ khách hàng hoàn tất sinh trắc học hoặc cập nhật thông tin.",
+        "reason": "Quy định mới tác động trực tiếp đến quản trị tài khoản, KYC, sinh trắc học và kiểm soát tài khoản bị lợi dụng; đây là thay đổi tuân thủ có thời hạn triển khai cụ thể.",
+        "sources": [
+          {
+            "name": "Nhân Dân",
+            "url": "https://nhandan.vn/video-tai-khoan-ngan-hang-khong-giao-dich-tu-3-nam-co-the-bi-dong-post1009611.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-15T15:48:07+07:00",
+    "historical": true
+  },
+  {
+    "date": "2026-12-14",
+    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung chốt từ 08:00 ngày 13/12 đến trước 08:00 ngày 14/12/2026, dữ liệu công khai xác minh được cho thấy áp lực thị trường tiền tệ vẫn phân hóa: NHNN hút ròng qua OMO, lãi suất liên ngân hàng kỳ hạn dài tăng, trong khi một số ngân hàng giảm lãi suất huy động. Đồng thời, hợp tác thử nghiệm tài chính số và tài sản mã hóa tại Đà Nẵng mở ra cơ hội nhưng cũng tạo thêm yêu cầu về quản trị pháp lý, vận hành và rủi ro công nghệ.",
+    "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các nguồn công khai trên các miền được phép và chỉ sử dụng bài có thời điểm công bố nằm trong khoảng 2026-12-13T08:00:00+07:00 đến trước 2026-12-14T08:00:00+07:00. Không đưa các bài đăng sau giờ chốt ngày 14/12, các nội dung trùng với lịch sử bản tin, hoặc các bài không đủ liên quan đến rủi ro ngân hàng. Bao phủ có thể chưa đầy đủ đối với thông tin công bố trên website doanh nghiệp, nguồn không được lập chỉ mục hoặc bài không hiển thị rõ giờ đăng.",
+    "events": [
+      {
+        "title": "NHNN hút ròng hơn 25.000 tỷ đồng qua OMO, lãi suất liên ngân hàng kỳ hạn dài tăng",
+        "published": "2026-12-13",
+        "eventDate": "Tuần từ 2026-12-07 đến 2026-12-13",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Theo Thời báo Ngân hàng, NHNN hút ròng 25.138,87 tỷ đồng qua OMO trong tuần, đưa lượng vốn lưu hành xuống 167.022,69 tỷ đồng vào ngày 11/12. Lãi suất qua đêm và 1 tuần giảm, nhưng lãi suất kỳ hạn 1 tháng tăng từ 6,13% lên 7,28%/năm và kỳ hạn 3 tháng tăng từ 7,93% lên 8%/năm. Ba ngân hàng MBV, VIB và ABBANK đồng thời giảm lãi suất huy động ở một số kỳ hạn từ 6 tháng trở lên.",
+        "impact": "Diễn biến trái chiều cho thấy thanh khoản ngắn hạn chưa đồng nhất giữa các kỳ hạn. Nếu nhu cầu vốn cuối năm tiếp tục cao, chi phí vốn kỳ hạn dài và áp lực tái định giá huy động có thể làm thu hẹp biên lãi ròng hoặc hạn chế khả năng giảm lãi suất cho vay.",
+        "watch": "Theo dõi lãi suất liên ngân hàng kỳ hạn 1-3 tháng, quy mô OMO đáo hạn và tái cấp vốn, cũng như việc điều chỉnh lãi suất huy động tại các ngân hàng có tốc độ tín dụng cao.",
+        "reason": "Đây là tín hiệu trực tiếp về điều kiện thanh khoản và chi phí vốn hệ thống, có khả năng ảnh hưởng đến định giá tín dụng và ổn định nguồn vốn cuối năm.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ty-gia-usdvnd-ha-nhiet-them-3-ngan-hang-giam-lai-suat-huy-dong-192099.html"
+          }
+        ]
+      },
+      {
+        "title": "Đà Nẵng, SACOMBANK và SCEX hợp tác nghiên cứu tài chính số và tài sản mã hóa",
+        "published": "2026-12-13",
+        "eventDate": "2026-12-12",
+        "category": "Rủi ro mới nổi",
+        "severity": "Thấp",
+        "facts": "Báo Nhân Dân đưa tin Trung tâm Đổi mới sáng tạo Đà Nẵng, SACOMBANK và SCEX ký hợp tác nhằm nghiên cứu các giải pháp tài chính số, tài sản mã hóa, token hóa tài sản thực và cơ chế thử nghiệm có kiểm soát. Bài viết nêu thành phố đã cho phép thử nghiệm các giải pháp chuyển đổi giữa tài sản số và tiền pháp định, nhưng chưa ghi nhận việc triển khai sản phẩm ngân hàng đại trà.",
+        "impact": "Nếu được triển khai, mô hình có thể mở rộng hệ sinh thái dịch vụ và nguồn thu mới cho ngân hàng, nhưng đồng thời phát sinh rủi ro pháp lý, bảo vệ khách hàng, định giá tài sản cơ sở, phòng chống rửa tiền, an ninh mạng và quản trị đối tác công nghệ.",
+        "watch": "Theo dõi phạm vi pháp lý của sandbox, cơ chế cấp phép, trách nhiệm giữa ngân hàng và nền tảng tài sản mã hóa, tiêu chuẩn lưu ký và kiểm soát giao dịch trước khi có sản phẩm cung cấp cho khách hàng.",
+        "reason": "Đây là tín hiệu sớm về việc ngân hàng có thể tham gia sâu hơn vào tài sản số; rủi ro hiện tại chủ yếu là rủi ro mới nổi và chưa có bằng chứng về tổn thất hay sự cố đã xảy ra.",
+        "sources": [
+          {
+            "name": "Nhân Dân",
+            "url": "https://nq68.nhandan.vn/dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-post1009903.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-15T15:48:38+07:00",
+    "historical": true
+  },
+  {
     "date": "2026-12-15",
     "summary": "Trong khung 08:00 ngày 14/12 đến 08:00 ngày 15/12/2026, dữ liệu đáng tin cho thấy áp lực thanh khoản và chi phí vốn cuối năm vẫn là tín hiệu rủi ro chính của hệ thống ngân hàng. Ngân hàng Nhà nước đã sử dụng các kênh cung ứng thanh khoản kỳ hạn dài hơn trong bối cảnh tín dụng cuối năm tăng và lãi suất liên ngân hàng cao. Thị trường ngoại hối biến động cùng giá vàng giảm mạnh, tạo thêm rủi ro định giá và quản trị trạng thái ngoại tệ. Chưa ghi nhận sự kiện nghiêm trọng mới về gian lận, an ninh mạng hoặc pháp lý ngân hàng trong phạm vi nguồn và thời gian đã kiểm tra.",
     "coverage": "Đã rà soát các nguồn được phép trong khoảng 2026-12-14T08:00:00+07:00 đến 2026-12-15T08:00:00+07:00, ưu tiên bài có ngày và giờ đăng xác định. Các bài được chọn có giờ đăng lần lượt 11:29, 15:58, 16:17 và 16:19 ngày 14/12/2026. Phạm vi bao phủ phụ thuộc vào khả năng lập chỉ mục của công cụ tìm kiếm; không khẳng định không có rủi ro ngoài các nguồn và thời gian trên. Không sử dụng thông tin trong mục lịch sử làm nguồn xác minh và không ghi nhận trùng lặp với sự kiện lịch sử được cung cấp.",
