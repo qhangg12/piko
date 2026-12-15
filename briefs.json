@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-08",
-    "summary": "Hồ sơ lịch sử: một vụ lừa đảo giả danh cơ quan công an được ngăn chặn nhờ phối hợp giữa ngân hàng và công an địa phương. Không phải sự kiện mới ngày 15/12.",
+    "summary": "Một vụ lừa đảo giả danh cơ quan công an được ngăn chặn nhờ phối hợp giữa ngân hàng và công an địa phương.",
     "events": [
       {
         "title": "Ngăn chặn vụ lừa đảo, bảo toàn 200 triệu đồng tiền tiết kiệm",
@@ -25,7 +25,7 @@
   },
   {
     "date": "2026-12-09",
-    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung dữ liệu được xác minh, rủi ro đáng chú ý tập trung ở áp lực chi phí vốn và huy động, chất lượng dòng tiền của doanh nghiệp bất động sản, biến động thị trường tài chính và rủi ro công nghệ mã hóa dài hạn. Chưa ghi nhận trong phạm vi rà soát một sự cố ngân hàng nghiêm trọng mới được cơ quan có thẩm quyền kết luận trong kỳ chốt.",
+    "summary": "Rủi ro đáng chú ý tập trung ở áp lực chi phí vốn và huy động, chất lượng dòng tiền của doanh nghiệp bất động sản, biến động thị trường tài chính và rủi ro công nghệ mã hóa dài hạn.",
     "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Rà soát các bài gốc trên các nguồn được phép, công bố từ 08:00 ngày 2026-12-08 đến trước 08:00 ngày 2026-12-09 (GMT+7). Các bài có thời điểm đăng sau 08:00 ngày 2026-12-09 hoặc không xác định được giờ đăng đã bị loại. Phạm vi bao phủ phụ thuộc vào khả năng lập chỉ mục và hiển thị thời gian đăng của từng trang; không thể kết luận rằng không có rủi ro khác ngoài các sự kiện được nêu.",
     "events": [
       {
@@ -103,7 +103,7 @@
   },
   {
     "date": "2026-12-10",
-    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung chốt từ 08:00 ngày 09/12/2026 đến trước 08:00 ngày 10/12/2026, các tín hiệu đáng chú ý tập trung vào áp lực huy động và thanh khoản, yêu cầu nâng cấp hạ tầng thanh toán trước quy định mới, cùng chương trình cải cách thị trường tài chính của NHNN. Chưa ghi nhận trong phạm vi nguồn đã kiểm tra một kết luận chính thức về sự cố ngân hàng nghiêm trọng hoặc mất an toàn hệ thống.",
+   "summary": "Các tín hiệu rủi ro đáng chú ý tập trung vào áp lực huy động vốn và thanh khoản, yêu cầu nâng cấp hạ tầng thanh toán trước quy định mới, cùng chương trình cải cách thị trường tài chính của NHNN. Chưa ghi nhận kết luận chính thức về sự cố ngân hàng nghiêm trọng hoặc mất an toàn hệ thống trong phạm vi rà soát.",
     "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các bài công bố trong khoảng 2026-12-09T08:00:00+07:00 đến trước 2026-12-10T08:00:00+07:00 trên các miền được phép, ưu tiên Thời báo Ngân hàng, VietnamPlus và nguồn Chính phủ khi cần đối chiếu. Bỏ qua các bài không xác định được giờ đăng, bài ngoài khung giờ, bài trùng với lịch sử đã có và các URL trong danh sách loại trừ. Coverage không bao quát toàn bộ thông cáo trực tiếp của từng ngân hàng, dữ liệu nội bộ, dữ liệu thị trường thời gian thực hoặc các tin chỉ được đăng sau 08:00 ngày 10/12/2026.",
     "events": [
       {
@@ -181,7 +181,7 @@
   },
   {
     "date": "2026-12-11",
-    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung dữ liệu từ 08:00 ngày 10/12 đến trước 08:00 ngày 11/12/2026, tín hiệu rủi ro đáng chú ý tập trung ở áp lực điều chỉnh cổ phiếu ngân hàng, tác động tiềm tàng của mặt bằng lãi suất quốc tế lên tỷ giá và chi phí vốn, cùng yêu cầu nâng chuẩn vốn-thanh khoản theo Basel III. Một diễn biến tố tụng liên quan tài sản thế chấp cũng cần được theo dõi nhưng chưa phải là kết luận pháp lý cuối cùng.",
+    "summary": "Rủi ro đáng chú ý tập trung vào áp lực điều chỉnh cổ phiếu ngân hàng, tác động tiềm tàng của mặt bằng lãi suất quốc tế đối với tỷ giá và chi phí vốn, cùng yêu cầu nâng cao tiêu chuẩn vốn và thanh khoản theo Basel III. Diễn biến tố tụng liên quan đến tài sản thế chấp cũng cần được tiếp tục theo dõi do chưa có kết luận pháp lý cuối cùng.",
     "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các bài công bố trên các nguồn được phép trong khoảng 2026-12-10T08:00:00+07:00 đến trước 2026-12-11T08:00:00+07:00, ưu tiên bài có giờ đăng xác định và loại trừ các URL nằm trong danh sách kho lịch sử. Phạm vi bao phủ phụ thuộc vào khả năng lập chỉ mục của web_search; các bài không xác định được giờ đăng hoặc chỉ xuất hiện sau thời điểm chốt bị loại. Không sử dụng dữ liệu công bố sau 08:00 ngày 11/12/2026 để suy diễn diễn biến tại thời điểm bản tin.",
     "events": [
       {
@@ -259,7 +259,7 @@
   },
   {
     "date": "2026-12-12",
-    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung dữ liệu được kiểm tra, các tín hiệu đáng chú ý tập trung vào áp lực cân đối giữa mục tiêu giảm lãi suất cho vay và yêu cầu bảo đảm thanh khoản, cùng với hoạt động tăng vốn và huy động vốn qua trái phiếu của ngân hàng. Chưa ghi nhận được sự kiện nghiêm trọng mới về gian lận, an ninh mạng hoặc xử lý ngân hàng yếu kém đủ điều kiện đưa vào bản tin.",
+    "summary": "Các tín hiệu đáng chú ý tập trung vào áp lực cân đối giữa mục tiêu giảm lãi suất cho vay và yêu cầu bảo đảm thanh khoản, cùng với hoạt động tăng vốn và huy động vốn qua trái phiếu của ngân hàng.",
     "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các bài gốc trên các nguồn được phép, công bố từ 08:00 ngày 2026-12-11 đến trước 08:00 ngày 2026-12-12 (GMT+7). Không sử dụng các bài đăng sau thời điểm chốt hoặc các URL nằm trong danh sách loại trừ. Phạm vi bao phủ bị giới hạn bởi khả năng xác định chính xác giờ đăng và việc một số kết quả tìm kiếm không cung cấp đủ nội dung gốc; các tín hiệu thị trường có giờ đăng không xác định đã được loại bỏ. Các nhận định về tác động là đánh giá của AI, không phải kết luận của cơ quan quản lý.",
     "events": [
       {
@@ -320,7 +320,7 @@
   },
   {
     "date": "2026-12-13",
-    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Hai tín hiệu đáng chú ý trong khung chốt là áp lực thanh khoản cuối năm có thể hạn chế khả năng ngân hàng hấp thụ thêm trái phiếu Chính phủ, và yêu cầu pháp lý mới về rà soát, đóng tài khoản thanh toán không hoạt động. Chưa ghi nhận thêm sự kiện nghiêm trọng khác đủ dữ liệu công khai, độc lập và xác định chắc chắn thời điểm công bố trong khung đã yêu cầu.",
+    "summary": "Hai tín hiệu đáng chú ý trong khung chốt là áp lực thanh khoản cuối năm có thể hạn chế khả năng ngân hàng hấp thụ thêm trái phiếu Chính phủ, và yêu cầu pháp lý mới về rà soát, đóng tài khoản thanh toán không hoạt động.",
     "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các nguồn công khai thuộc danh sách miền được phép, ưu tiên bài gốc có thời gian đăng xác định trong khoảng từ 2026-12-12T08:00:00+07:00 đến trước 2026-12-13T08:00:00+07:00. Không sử dụng các bài đăng sau thời điểm chốt hoặc bài có giờ đăng không xác định. Phạm vi bao phủ có thể hạn chế do kết quả tìm kiếm không phản ánh toàn bộ tin nội bộ, công bố doanh nghiệp hoặc dữ liệu chưa được các nguồn được phép đăng tải.",
     "events": [
       {
@@ -364,7 +364,7 @@
   },
   {
     "date": "2026-12-14",
-    "summary": "Bản tin tổng hợp hồi cứu ngày 15/12/2026. Trong khung chốt từ 08:00 ngày 13/12 đến trước 08:00 ngày 14/12/2026, dữ liệu công khai xác minh được cho thấy áp lực thị trường tiền tệ vẫn phân hóa: NHNN hút ròng qua OMO, lãi suất liên ngân hàng kỳ hạn dài tăng, trong khi một số ngân hàng giảm lãi suất huy động. Đồng thời, hợp tác thử nghiệm tài chính số và tài sản mã hóa tại Đà Nẵng mở ra cơ hội nhưng cũng tạo thêm yêu cầu về quản trị pháp lý, vận hành và rủi ro công nghệ.",
+    "summary": "Áp lực thị trường tiền tệ vẫn phân hóa: NHNN hút ròng qua OMO, lãi suất liên ngân hàng kỳ hạn dài tăng, trong khi một số ngân hàng giảm lãi suất huy động. Đồng thời, hợp tác thử nghiệm tài chính số và tài sản mã hóa tại Đà Nẵng mở ra cơ hội nhưng cũng tạo thêm yêu cầu về quản trị pháp lý, vận hành và rủi ro công nghệ.",
     "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các nguồn công khai trên các miền được phép và chỉ sử dụng bài có thời điểm công bố nằm trong khoảng 2026-12-13T08:00:00+07:00 đến trước 2026-12-14T08:00:00+07:00. Không đưa các bài đăng sau giờ chốt ngày 14/12, các nội dung trùng với lịch sử bản tin, hoặc các bài không đủ liên quan đến rủi ro ngân hàng. Bao phủ có thể chưa đầy đủ đối với thông tin công bố trên website doanh nghiệp, nguồn không được lập chỉ mục hoặc bài không hiển thị rõ giờ đăng.",
     "events": [
       {
@@ -408,7 +408,7 @@
   },
   {
     "date": "2026-12-15",
-    "summary": "Trong khung 08:00 ngày 14/12 đến 08:00 ngày 15/12/2026, dữ liệu đáng tin cho thấy áp lực thanh khoản và chi phí vốn cuối năm vẫn là tín hiệu rủi ro chính của hệ thống ngân hàng. Ngân hàng Nhà nước đã sử dụng các kênh cung ứng thanh khoản kỳ hạn dài hơn trong bối cảnh tín dụng cuối năm tăng và lãi suất liên ngân hàng cao. Thị trường ngoại hối biến động cùng giá vàng giảm mạnh, tạo thêm rủi ro định giá và quản trị trạng thái ngoại tệ. Chưa ghi nhận sự kiện nghiêm trọng mới về gian lận, an ninh mạng hoặc pháp lý ngân hàng trong phạm vi nguồn và thời gian đã kiểm tra.",
+    "summary": "Áp lực thanh khoản và chi phí vốn cuối năm vẫn là tín hiệu rủi ro chính của hệ thống ngân hàng. Ngân hàng Nhà nước đã sử dụng các kênh cung ứng thanh khoản kỳ hạn dài hơn trong bối cảnh tín dụng cuối năm tăng và lãi suất liên ngân hàng cao. Thị trường ngoại hối biến động cùng giá vàng giảm mạnh, tạo thêm rủi ro định giá và quản trị trạng thái ngoại tệ. Chưa ghi nhận sự kiện nghiêm trọng mới về gian lận, an ninh mạng hoặc pháp lý ngân hàng trong phạm vi nguồn và thời gian đã kiểm tra.",
     "coverage": "Đã rà soát các nguồn được phép trong khoảng 2026-12-14T08:00:00+07:00 đến 2026-12-15T08:00:00+07:00, ưu tiên bài có ngày và giờ đăng xác định. Các bài được chọn có giờ đăng lần lượt 11:29, 15:58, 16:17 và 16:19 ngày 14/12/2026. Phạm vi bao phủ phụ thuộc vào khả năng lập chỉ mục của công cụ tìm kiếm; không khẳng định không có rủi ro ngoài các nguồn và thời gian trên. Không sử dụng thông tin trong mục lịch sử làm nguồn xác minh và không ghi nhận trùng lặp với sự kiện lịch sử được cung cấp.",
     "events": [
       {
