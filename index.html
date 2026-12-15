@@ -169,8 +169,7 @@ width:108px;height:108px;border-radius:22px;
 <button id="lookup" hidden>Tra từ điển</button>
         <button id="ask">Ask Piko ✦</button>
       </div>
-      <input id="code" type="password" hidden
-        autocomplete="off" placeholder="Nhập mã truy cập AI">
+
 <div id="quota" hidden></div>
     </div>
     <footer>
@@ -227,14 +226,7 @@ img.src = img.closest("#launcher") ? "https://raw.githubusercontent.com/qhangg12
     const question = el("question").value.trim();
     if (!question) return;
 
-    el("code").hidden = false;
-    const code = el("code").value;
 
-    if (!code) {
-      el("code").focus();
-addMessage("Bạn vui lòng nhập mã truy cập để trò chuyện với Piko nhé!");
-      return;
-    }
 
     el("ask").disabled = true;
     el("lookup").disabled = true;
@@ -247,7 +239,6 @@ addMessage("Bạn vui lòng nhập mã truy cập để trò chuyện với Piko
         headers:{"Content-Type":"application/json"},
         body: JSON.stringify({
   question,
-  code,
   library: Object.entries(dictionary)
     .filter(([term]) =>
       (" " + question.toUpperCase()
