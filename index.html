@@ -33,4 +33,263 @@ async function syncOnline(){
   }catch(e){console.warn('Piko: giữ bản đã tải gần nhất',e.message);}
 }
 syncOnline();setInterval(syncOnline,300000);
-</script></body></html>
+</script>
+<script>
+(() => {
+  const endpoint = "https://ask-piko.quynhhang-94.workers.dev/";
+  const logo = document.querySelector(".brand .logo");
+  const host = document.createElement("div");
+  document.body.appendChild(host);
+  const root = host.attachShadow({mode:"open"});
+
+  const dictionary = {
+    "CASA": "Current Account Savings Account – Tiền gửi không kỳ hạn. Tỷ lệ CASA cao thường giúp ngân hàng giảm chi phí vốn.",
+    "LDR": "Loan to Deposit Ratio – Tỷ lệ dư nợ cho vay trên tiền gửi. Phản ánh mức độ sử dụng nguồn vốn huy động để cấp tín dụng. Công thức pháp lý có thể khác công thức thông thường.",
+    "LCR": "Liquidity Coverage Ratio – Tỷ lệ bao phủ thanh khoản. Được tính bằng tài sản thanh khoản chất lượng cao chia cho dòng tiền ra ròng trong 30 ngày căng thẳng.",
+    "NSFR": "Net Stable Funding Ratio – Tỷ lệ nguồn vốn ổn định ròng. Phản ánh khả năng tài trợ ổn định trong kỳ hạn một năm.",
+    "NPL": "Non-Performing Loan – Nợ xấu. Tại Việt Nam thường bao gồm nợ nhóm 3, 4 và 5.",
+    "CAR": "Capital Adequacy Ratio – Tỷ lệ an toàn vốn. Phản ánh mức vốn tự có so với tài sản có trọng số rủi ro.",
+    "RWA": "Risk-Weighted Assets – Tài sản có trọng số rủi ro, được sử dụng để xác định yêu cầu vốn.",
+    "ICAAP": "Internal Capital Adequacy Assessment Process – Quy trình đánh giá mức độ đầy đủ vốn nội bộ của ngân hàng.",
+    "ILAAP": "Internal Liquidity Adequacy Assessment Process – Quy trình đánh giá mức độ đầy đủ thanh khoản nội bộ.",
+    "PD": "Probability of Default – Xác suất khách hàng không thực hiện được nghĩa vụ trả nợ trong một khoảng thời gian xác định.",
+    "LGD": "Loss Given Default – Tỷ lệ tổn thất khi khách hàng vỡ nợ.",
+    "EAD": "Exposure at Default – Giá trị khoản phải đòi tại thời điểm khách hàng vỡ nợ.",
+    "ECL": "Expected Credit Loss – Tổn thất tín dụng kỳ vọng. Là cơ sở đo lường dự phòng theo IFRS 9.",
+    "EL": "Expected Loss – Tổn thất kỳ vọng. Công thức đơn giản thường dùng là PD × LGD × EAD.",
+    "NIM": "Net Interest Margin – Biên lãi ròng, phản ánh thu nhập lãi thuần trên tài sản sinh lãi bình quân.",
+    "ROA": "Return on Assets – Tỷ suất sinh lời trên tổng tài sản.",
+    "ROE": "Return on Equity – Tỷ suất sinh lời trên vốn chủ sở hữu.",
+    "CIR": "Cost to Income Ratio – Tỷ lệ chi phí hoạt động trên thu nhập hoạt động.",
+    "VaR": "Value at Risk – Thước đo ngưỡng tổn thất theo một mức tin cậy và khoảng thời gian xác định.",
+    "ES": "Expected Shortfall – Tổn thất kỳ vọng trong phần đuôi phân phối vượt ngưỡng VaR.",
+    "IRRBB": "Interest Rate Risk in the Banking Book – Rủi ro lãi suất trên sổ ngân hàng.",
+    "EVE": "Economic Value of Equity – Giá trị kinh tế của vốn chủ sở hữu.",
+    "NII": "Net Interest Income – Thu nhập lãi thuần.",
+    "FTP": "Funds Transfer Pricing – Cơ chế định giá chuyển vốn nội bộ.",
+    "RAROC": "Risk-Adjusted Return on Capital – Tỷ suất sinh lời trên vốn sau điều chỉnh rủi ro.",
+    "RAS": "Risk Appetite Statement – Tuyên bố khẩu vị rủi ro của ngân hàng.",
+    "KRI": "Key Risk Indicator – Chỉ số rủi ro trọng yếu, hỗ trợ theo dõi và cảnh báo rủi ro.",
+    "KPI": "Key Performance Indicator – Chỉ số đánh giá kết quả thực hiện công việc.",
+    "EWS": "Early Warning System – Hệ thống cảnh báo sớm rủi ro.",
+    "RCSA": "Risk and Control Self-Assessment – Phương pháp tự đánh giá rủi ro và kiểm soát.",
+    "ORM": "Operational Risk Management – Quản lý rủi ro hoạt động.",
+    "BCP": "Business Continuity Plan – Kế hoạch duy trì hoạt động kinh doanh khi xảy ra gián đoạn.",
+    "DRP": "Disaster Recovery Plan – Kế hoạch khôi phục hệ thống sau thảm họa.",
+    "AML": "Anti-Money Laundering – Phòng, chống rửa tiền.",
+    "KYC": "Know Your Customer – Nhận biết và xác minh thông tin khách hàng.",
+    "ESG": "Environmental, Social and Governance – Các yếu tố môi trường, xã hội và quản trị.",
+    "PCAF": "Partnership for Carbon Accounting Financials – Sáng kiến xây dựng phương pháp đo lường và báo cáo phát thải được tài trợ.",
+    "IFRS 9": "Chuẩn mực báo cáo tài chính quốc tế về công cụ tài chính, bao gồm phân loại, đo lường và suy giảm giá trị.",
+    "BASEL III": "Khung chuẩn mực quốc tế về vốn, đòn bẩy và thanh khoản nhằm tăng khả năng chống chịu của ngân hàng.",
+    "HQLA": "High Quality Liquid Assets – Tài sản thanh khoản chất lượng cao.",
+    "CET1": "Common Equity Tier 1 – Vốn cổ phần phổ thông cấp 1.",
+    "STRESS TEST": "Kiểm tra sức chịu đựng của ngân hàng trước các kịch bản bất lợi.",
+    "LTV": "Loan to Value – Tỷ lệ khoản vay trên giá trị tài sản bảo đảm.",
+    "DSCR": "Debt Service Coverage Ratio – Hệ số khả năng đáp ứng nghĩa vụ trả nợ.",
+    "NHB": "Không phải chữ viết tắt ngân hàng có một nghĩa thống nhất. Cần xem xét ngữ cảnh sử dụng."
+  };
+
+  root.innerHTML = `
+  <style>
+    *{box-sizing:border-box}
+    :host{font-family:Inter,system-ui,sans-serif;color:#f5f5f5}
+    button,input{font:inherit}
+    button{cursor:pointer}
+    #launcher{position:fixed;right:22px;bottom:22px;
+      width:72px;height:72px;border-radius:22px;
+      border:1px solid #38b2ac;background:#142d2d;
+      box-shadow:0 8px 32px #0008;padding:5px;
+      z-index:9998;color:#fff}
+    #launcher img{width:100%;height:100%;object-fit:cover;
+      border-radius:16px}
+    #panel{position:fixed;right:22px;bottom:108px;
+      width:390px;max-width:calc(100vw - 32px);
+      background:#191d23;border:1px solid #343a40;
+      border-radius:20px;overflow:hidden;
+      box-shadow:0 16px 60px #0009;z-index:9999}
+    [hidden]{display:none!important}
+    header{display:flex;align-items:center;gap:12px;
+      padding:15px;background:#142d2d}
+    header img{width:46px;height:46px;border-radius:13px}
+    header strong{font-size:20px}
+    small{display:block;color:#9daeb1;font-size:11px}
+    .close{margin-left:auto;background:none;border:0;
+      color:#fff;font-size:25px}
+    #messages{height:290px;max-height:36vh;
+      overflow:auto;padding:15px}
+    .message{padding:12px;margin-bottom:12px;
+      border-radius:12px;background:#262d35;
+      white-space:pre-wrap;overflow-wrap:anywhere;
+      font-size:13px;line-height:1.65}
+    .user{background:#214945;margin-left:35px}
+    .tag{color:#49c7be;font-size:11px;margin-bottom:5px}
+    .controls{padding:14px;border-top:1px solid #343a40}
+    input{width:100%;background:#101318;color:#fff;
+      border:1px solid #414953;border-radius:9px;
+      padding:11px;font-size:13px;outline:none}
+    input:focus{border-color:#38b2ac}
+    .actions{display:flex;gap:8px;margin-top:9px}
+    .actions button{flex:1;padding:10px;border-radius:9px;
+      border:1px solid #38b2ac;font-size:12px}
+    #lookup{background:#38b2ac;color:#102323}
+    #ask{background:#26343a;color:#fff}
+    button:disabled{opacity:.5;cursor:not-allowed}
+    #quota{margin-top:9px;color:#a6adb3;font-size:11px}
+    #code{margin-top:9px}
+    footer{padding:0 14px 14px;color:#929da5;
+      font-size:10px;line-height:1.5}
+    @media(max-width:600px){
+      #panel{right:12px;bottom:94px}
+      #launcher{right:12px;bottom:14px;width:64px;height:64px}
+    }
+    @media print{#panel,#launcher{display:none!important}}
+  </style>
+
+  <button id="launcher" aria-label="Mở Ask Piko">
+    <img alt="Piko">
+  </button>
+
+  <section id="panel" hidden>
+    <header>
+      <img alt="Piko">
+      <div>
+        <strong>Ask Piko<span style="color:#ffc107">.</span></strong>
+        <small>Banking Risk Companion</small>
+      </div>
+      <button class="close" aria-label="Đóng">×</button>
+    </header>
+
+    <div id="messages" role="log" aria-live="polite"></div>
+
+    <div class="controls">
+      <input id="question" maxlength="800"
+        placeholder="Bạn muốn hỏi Piko điều gì?">
+      <div class="actions">
+        <button id="lookup">Tra từ điển</button>
+        <button id="ask">Hỏi AI ✦</button>
+      </div>
+      <input id="code" type="password" hidden
+        autocomplete="off" placeholder="Nhập mã truy cập AI">
+      <div id="quota">Từ điển miễn phí · AI tối đa 15 lượt/ngày</div>
+    </div>
+    <footer>
+      Không nhập dữ liệu cá nhân hoặc thông tin ngân hàng mật.
+      Nội dung AI có thể chưa chính xác hoặc chưa cập nhật.
+    </footer>
+  </section>`;
+
+  const el = id => root.getElementById(id);
+  const messages = el("messages");
+
+  if (logo) {
+    root.querySelectorAll("img").forEach(img => {
+      img.src = logo.src;
+    });
+  }
+
+  function addMessage(text, type, tag) {
+    const box = document.createElement("div");
+    box.className = "message " + (type || "");
+    if (tag) {
+      const label = document.createElement("div");
+      label.className = "tag";
+      label.textContent = tag;
+      box.appendChild(label);
+    }
+    const content = document.createElement("div");
+    content.textContent = text;
+    box.appendChild(content);
+    messages.appendChild(box);
+    messages.scrollTop = messages.scrollHeight;
+  }
+
+  function lookup() {
+    const q = el("question").value.trim();
+    if (!q) return;
+    addMessage(q,"user");
+    const normalized = q.toUpperCase()
+      .replace(/[?.,!]/g," ").replace(/\s+/g," ").trim();
+
+    const term = Object.keys(dictionary)
+      .sort((a,b)=>b.length-a.length)
+      .find(k => (" "+normalized+" ")
+      .includes(" "+k.toUpperCase()+" "));
+
+    if (term) {
+      addMessage(dictionary[term],"","TỪ ĐIỂN · MIỄN PHÍ");
+    } else {
+      addMessage("Piko chưa tìm thấy thuật ngữ này trong thư viện. Bạn có thể chọn Hỏi AI để tìm hiểu sâu hơn.");
+    }
+  }
+
+  async function askAI() {
+    const question = el("question").value.trim();
+    if (!question) return;
+
+    el("code").hidden = false;
+    const code = el("code").value;
+
+    if (!code) {
+      el("code").focus();
+      el("quota").textContent =
+        "Nhập mã truy cập rồi ấn Hỏi AI lần nữa.";
+      return;
+    }
+
+    el("ask").disabled = true;
+    el("lookup").disabled = true;
+    addMessage(question,"user");
+    el("quota").textContent = "Piko đang suy nghĩ...";
+
+    try {
+      const response = await fetch(endpoint,{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({question,code})
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        addMessage(data.error || "Piko chưa thể trả lời.");
+      } else {
+        addMessage(data.answer,"","PIKO AI");
+      }
+
+      el("quota").textContent =
+        typeof data.remaining === "number"
+        ? "AI còn "+data.remaining+"/15 lượt hôm nay"
+        : "Từ điển miễn phí · AI tối đa 15 lượt/ngày";
+
+    } catch {
+      addMessage("Không kết nối được với Piko. Bạn thử lại sau nhé.");
+      el("quota").textContent = "Lỗi kết nối";
+    } finally {
+      el("ask").disabled = false;
+      el("lookup").disabled = false;
+    }
+  }
+
+  el("launcher").onclick = () => {
+    el("panel").hidden = !el("panel").hidden;
+    if (!el("panel").hidden) el("question").focus();
+  };
+
+  root.querySelector(".close").onclick = () => {
+    el("panel").hidden = true;
+  };
+
+  el("lookup").onclick = lookup;
+  el("ask").onclick = askAI;
+
+  el("question").addEventListener("keydown", e => {
+    if(e.key === "Enter") lookup();
+  });
+
+  addMessage(
+    "Xin chào! Mình là Piko. Bạn muốn tìm hiểu thuật ngữ ngân hàng hay quản lý rủi ro nào?\n\nThử hỏi mình về CASA, LCR, ICAAP hoặc Basel III nhé!"
+  );
+})();
+</script>
+</body></html>
