@@ -197,7 +197,29 @@ img.src = img.closest("#launcher") ? "https://raw.githubusercontent.com/qhangg12
       box.appendChild(label);
     }
     const content = document.createElement("div");
-    content.textContent = text;
+    if (type === "user") {
+  content.textContent = text;
+} else {
+  const formatted = String(text)
+    .replace(/\\\[|\\\]|\\\(|\\\)/g, "")
+    .replace(/\\text\{([^{}]*)\}/g, "$1")
+    .replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, "($1) / ($2)")
+    .replace(/^#{1,6}\s+(.+)$/gm, "**$1**")
+    .replace(/^\s*[-*]\s+/gm, "• ");
+
+  content.style.whiteSpace = "pre-wrap";
+  content.style.overflowWrap = "anywhere";
+
+  formatted.split(/(\*\*[\s\S]+?\*\*)/g).forEach(part => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      const strong = document.createElement("strong");
+      strong.textContent = part.slice(2, -2);
+      content.appendChild(strong);
+    } else {
+      content.appendChild(document.createTextNode(part));
+    }
+  });
+}
     box.appendChild(content);
     messages.appendChild(box);
     messages.scrollTop = messages.scrollHeight;
@@ -230,7 +252,8 @@ img.src = img.closest("#launcher") ? "https://raw.githubusercontent.com/qhangg12
 
     el("ask").disabled = true;
     el("lookup").disabled = true;
-    addMessage(question,"user");
+addMessage(question,"user");
+el("question").value = "";
     el("quota").textContent = "Piko đang suy nghĩ...";
 
     try {
