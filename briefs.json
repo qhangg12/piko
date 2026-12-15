@@ -1,0 +1,122 @@
+[
+  {
+    "date": "2026-12-15",
+    "summary": "Chi phí vốn và chất lượng tài sản là hai chủ đề cần chú ý. Tỷ lệ CASA suy giảm tại nhiều ngân hàng trong khi định hướng điều hành tiền tệ tiếp tục chuyển sang công cụ thị trường. Các thông tin về tài chính xanh và gian lận số được theo dõi riêng; đây không phải kết luận về tình trạng của bất kỳ ngân hàng nào.",
+    "events": [
+      {
+        "title": "CASA suy giảm tại 20/28 ngân hàng khảo sát",
+        "published": "2026-12-14",
+        "eventDate": "30/09/2026 (kỳ số liệu)",
+        "category": "Thanh khoản",
+        "severity": "Cao",
+        "facts": "Theo bài báo, tỷ lệ CASA tổng hợp của 28 ngân hàng giảm từ 21,4% xuống 19,4%; 20 ngân hàng ghi nhận tỷ lệ giảm.",
+        "impact": "Dịch chuyển tiền gửi sang kỳ hạn có thể làm tăng chi phí vốn và gây áp lực lên biên lãi ròng.",
+        "watch": "CASA, chi phí vốn, cơ cấu kỳ hạn huy động, NIM.",
+        "reason": "Diễn biến diện rộng, tác động tiềm tàng tới nguồn vốn và hiệu quả kinh doanh.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/casa-sut-giam-ngan-hang-them-ap-luc-chi-phi-von-192113.html"
+          },
+          {
+            "name": "CafeF",
+            "url": "https://cafef.vn/casa-sut-giam-ngan-hang-them-ap-luc-chi-phi-von-188261214160442861.chn"
+          }
+        ]
+      },
+      {
+        "title": "VAMC lưu ý tốc độ xử lý nợ xấu cần cải thiện",
+        "published": "2026-12-15",
+        "eventDate": "15/12/2026 (thông tin công bố)",
+        "category": "Tín dụng",
+        "severity": "Cao",
+        "facts": "Thời báo Ngân hàng dẫn ý kiến lãnh đạo VAMC về xu hướng tăng giá trị tuyệt đối nợ xấu nội bảng và yêu cầu đẩy nhanh xử lý.",
+        "impact": "Chất lượng tài sản, chi phí dự phòng và khả năng tái phân bổ vốn có thể chịu áp lực nếu tiến độ xử lý không theo kịp phát sinh.",
+        "watch": "Nợ xấu nội bảng, nợ nhóm 2, thu hồi nợ, bao phủ nợ xấu.",
+        "reason": "Tín hiệu liên quan chất lượng tài sản toàn ngành, cần theo dõi định lượng.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/xu-ly-no-xau-khong-chi-la-cau-chuyen-thu-hoi-no-cua-ngan-hang-192189.html"
+          }
+        ]
+      },
+      {
+        "title": "Định hướng giảm dần biện pháp điều hành tiền tệ hành chính",
+        "published": "2026-12-15",
+        "eventDate": "15/12/2026 (thông tin công bố)",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "NHNN định hướng nâng cao vai trò công cụ gián tiếp, linh hoạt điều hành tỷ giá và giảm dần biện pháp hành chính khi điều kiện cho phép.",
+        "impact": "Cơ chế thị trường có thể đòi hỏi nâng cao năng lực quản lý tài sản nợ – có và kiểm soát tăng trưởng tín dụng.",
+        "watch": "Văn bản triển khai chính thức, lãi suất điều hành, cơ chế quản lý tín dụng.",
+        "reason": "Định hướng chính sách đáng chú ý nhưng chưa đồng nghĩa với quy định mới có hiệu lực.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/se-giam-dan-cac-bien-phap-dieu-hanh-chinh-sach-tien-te-mang-tinh-hanh-chinh-192171.html"
+          }
+        ]
+      },
+      {
+        "title": "Nam A Bank công bố khung trái phiếu xanh",
+        "published": "2026-12-15",
+        "eventDate": "14/12/2026",
+        "category": "ESG",
+        "severity": "Thấp",
+        "facts": "Nam A Bank công bố khung trái phiếu xanh ngày 14/12 và tiếp nhận báo cáo đánh giá độc lập từ FiinRatings.",
+        "impact": "Sự phát triển nguồn vốn xanh làm tăng vai trò của quản trị tiêu chí sử dụng vốn, báo cáo tác động và kiểm soát greenwashing.",
+        "watch": "Tiêu chí dự án đủ điều kiện, báo cáo phân bổ vốn, đánh giá tác động môi trường.",
+        "reason": "Tín hiệu phát triển thị trường, không phải sự cố hoặc tổn thất đã xảy ra.",
+        "sources": [
+          {
+            "name": "FILI",
+            "url": "https://fili.vn/2026/12/nam-a-bank-cong-bo-khung-trai-phieu-xanh-va-tiep-nhan-bao-cao-danh-gia-doc-lap-757-1523852.htm"
+          }
+        ]
+      },
+      {
+        "title": "Tỷ giá và lãi suất huy động diễn biến khác chiều theo nhận định chuyên gia",
+        "published": "2026-12-15",
+        "eventDate": "Không xác định một ngày sự kiện riêng",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "Nhà Đầu Tư dẫn nhận định chuyên gia về diễn biến USD/VND, xu hướng giảm lãi suất huy động ở một số ngân hàng và vai trò cung ứng thanh khoản của NHNN.",
+        "impact": "Biến động tỷ giá và lãi suất có thể ảnh hưởng tới chi phí phòng ngừa rủi ro và định giá tài sản, nguồn vốn.",
+        "watch": "Tỷ giá theo từng thời điểm, lãi suất liên ngân hàng, nghiệp vụ thị trường mở.",
+        "reason": "Nhận định thị trường cần đối chiếu dữ liệu theo thời điểm; không coi là số liệu chính thức.",
+        "sources": [
+          {
+            "name": "Nhà Đầu Tư",
+            "url": "https://nhadautu.vn/ty-gia-tang-lai-suat-giam-va-tin-hieu-dieu-hanh-cua-nhnn-d109406.html"
+          }
+        ]
+      }
+    ],
+    "origin": "archive"
+  },
+  {
+    "date": "2026-12-08",
+    "summary": "Hồ sơ lịch sử: một vụ lừa đảo giả danh cơ quan công an được ngăn chặn nhờ phối hợp giữa ngân hàng và công an địa phương. Không phải sự kiện mới ngày 15/12.",
+    "events": [
+      {
+        "title": "Ngăn chặn vụ lừa đảo, bảo toàn 200 triệu đồng tiền tiết kiệm",
+        "published": "2026-12-08",
+        "eventDate": "08/12/2026",
+        "category": "Hoạt động",
+        "severity": "Trung bình",
+        "facts": "Công an tỉnh Hưng Yên cho biết cán bộ ngân hàng nhận thấy giao dịch bất thường và phối hợp ngăn chặn vụ lừa đảo giả danh công an; 200 triệu đồng được bảo toàn.",
+        "impact": "Nhận diện dấu hiệu khách hàng bị thao túng và phối hợp xác minh có thể giảm nguy cơ tổn thất do gian lận bên ngoài.",
+        "watch": "Đào tạo nhân viên giao dịch, cảnh báo khách hàng, quy trình xử lý giao dịch nghi ngờ.",
+        "reason": "Vụ việc đã được ngăn chặn; bài học kiểm soát có khả năng áp dụng rộng.",
+        "sources": [
+          {
+            "name": "Công an tỉnh Hưng Yên",
+            "url": "https://congan.hungyen.gov.vn/cong-an-xa-ngoc-lam-phoi-hop-voi-ngan-hang-kip-thoi-ngan-chan-vu-lua-dao-gia-danh-cong-an-bao-ve-tai-c243412.html"
+          }
+        ]
+      }
+    ],
+    "origin": "archive"
+  }
+]
