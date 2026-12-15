@@ -166,12 +166,12 @@ syncOnline();setInterval(syncOnline,300000);
       <input id="question" maxlength="800"
         placeholder="Bạn muốn hỏi Piko điều gì?">
       <div class="actions">
-        <button id="lookup">Tra từ điển</button>
-        <button id="ask">Hỏi AI ✦</button>
+<button id="lookup" hidden>Tra từ điển</button>
+        <button id="ask">Ask Piko ✦</button>
       </div>
       <input id="code" type="password" hidden
         autocomplete="off" placeholder="Nhập mã truy cập AI">
-      <div id="quota">Từ điển miễn phí · AI tối đa 15 lượt/ngày</div>
+<div id="quota" hidden></div>
     </div>
     <footer>
       Không nhập dữ liệu cá nhân hoặc thông tin ngân hàng mật.
@@ -232,8 +232,7 @@ syncOnline();setInterval(syncOnline,300000);
 
     if (!code) {
       el("code").focus();
-      el("quota").textContent =
-        "Nhập mã truy cập rồi ấn Hỏi AI lần nữa.";
+addMessage("Bạn vui lòng nhập mã truy cập để trò chuyện với Piko nhé!");
       return;
     }
 
@@ -288,7 +287,7 @@ syncOnline();setInterval(syncOnline,300000);
   });
 
   addMessage(
-    "Xin chào! Mình là Piko. Bạn muốn tìm hiểu thuật ngữ ngân hàng hay quản lý rủi ro nào?\n\nThử hỏi mình về CASA, LCR, ICAAP hoặc Basel III nhé!"
+    "Xin chào! Mình là Piko. Bạn muốn tìm hiểu điều gì về ngân hàng và quản lý rủi ro?\n\nThử hỏi mình về CASA, LCR, ICAAP hoặc Basel III nhé!"
   );
 })();
 </script>
