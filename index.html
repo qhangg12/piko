@@ -245,7 +245,21 @@ addMessage("Bạn vui lòng nhập mã truy cập để trò chuyện với Piko
       const response = await fetch(endpoint,{
         method:"POST",
         headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({question,code})
+        body: JSON.stringify({
+  question,
+  code,
+  library: Object.entries(dictionary)
+    .filter(([term]) =>
+      (" " + question.toUpperCase()
+        .replace(/[?.,!]/g, " ") + " ")
+        .includes(" " + term.toUpperCase() + " ")
+    )
+    .map(([term, definition]) => ({
+      term,
+      definition
+    }))
+    .slice(0, 3)
+})
       });
 
       const data = await response.json();
@@ -254,6 +268,32 @@ addMessage("Bạn vui lòng nhập mã truy cập để trò chuyện với Piko
         addMessage(data.error || "Piko chưa thể trả lời.");
       } else {
         addMessage(data.answer,"","PIKO AI");
+
+if (Array.isArray(data.sources) && data.sources.length) {
+  const box = document.createElement("div");
+  box.className = "message";
+
+  const label = document.createElement("div");
+  label.className = "tag";
+  label.textContent = "NGUỒN THAM KHẢO";
+  box.appendChild(label);
+
+  data.sources.forEach((source, i) => {
+    if (!/^https?:\/\//i.test(source.url)) return;
+
+    const link = document.createElement("a");
+    link.href = source.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = (i + 1) + ". " + source.title;
+    link.style.cssText =
+      "display:block;color:#38b2ac;margin-top:8px;";
+    box.appendChild(link);
+  });
+
+  messages.appendChild(box);
+  messages.scrollTop = messages.scrollHeight;
+}
       }
 
       el("quota").textContent =
@@ -283,7 +323,7 @@ addMessage("Bạn vui lòng nhập mã truy cập để trò chuyện với Piko
   el("ask").onclick = askAI;
 
   el("question").addEventListener("keydown", e => {
-    if(e.key === "Enter") lookup();
+    if(e.key === "Enter" && !el("ask").disabled) askAI();
   });
 
   addMessage(
