@@ -103,7 +103,7 @@
   },
   {
     "date": "2026-12-10",
-   "summary": "Các tín hiệu rủi ro đáng chú ý tập trung vào áp lực huy động vốn và thanh khoản, yêu cầu nâng cấp hạ tầng thanh toán trước quy định mới, cùng chương trình cải cách thị trường tài chính của NHNN. Chưa ghi nhận kết luận chính thức về sự cố ngân hàng nghiêm trọng hoặc mất an toàn hệ thống trong phạm vi rà soát.",
+    "summary": "Các tín hiệu rủi ro đáng chú ý tập trung vào áp lực huy động vốn và thanh khoản, yêu cầu nâng cấp hạ tầng thanh toán trước quy định mới, cùng chương trình cải cách thị trường tài chính của NHNN. Chưa ghi nhận kết luận chính thức về sự cố ngân hàng nghiêm trọng hoặc mất an toàn hệ thống trong phạm vi rà soát.",
     "coverage": "Hồi cứu từ nguồn công khai; không phải bản tin đã xuất bản vào ngày lịch sử. Đã rà soát các bài công bố trong khoảng 2026-12-09T08:00:00+07:00 đến trước 2026-12-10T08:00:00+07:00 trên các miền được phép, ưu tiên Thời báo Ngân hàng, VietnamPlus và nguồn Chính phủ khi cần đối chiếu. Bỏ qua các bài không xác định được giờ đăng, bài ngoài khung giờ, bài trùng với lịch sử đã có và các URL trong danh sách loại trừ. Coverage không bao quát toàn bộ thông cáo trực tiếp của từng ngân hàng, dữ liệu nội bộ, dữ liệu thị trường thời gian thực hoặc các tin chỉ được đăng sau 08:00 ngày 10/12/2026.",
     "events": [
       {
@@ -465,5 +465,65 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-15T15:18:51+07:00"
+  },
+  {
+    "date": "2026-12-16",
+    "summary": "Rủi ro trọng yếu trong kỳ vẫn tập trung ở khả năng truyền dẫn của chính sách tiền tệ, thanh khoản và sức chống chịu trước các cú sốc vĩ mô hơn là một sự cố đơn lẻ. NHNN phát tín hiệu tiếp tục chuyển dần sang điều hành dựa trên giá và tăng tính linh hoạt của tỷ giá, trong khi các chuyên gia lưu ý áp lực từ lãi suất, tỷ giá, tập trung tín dụng, chênh lệch kỳ hạn và rủi ro công nghệ vẫn cần được kiểm tra sức chịu đựng thường xuyên. Chưa ghi nhận trong phạm vi nguồn được phép một kết luận thanh tra, xử lý hình sự hoặc sự cố diện rộng mới liên quan trực tiếp đến an toàn hệ thống trong khung giờ thu thập.",
+    "coverage": "Đã rà soát các nguồn được phép có bài đăng trong khoảng 08:00 ngày 15/12/2026 đến 08:00 ngày 16/12/2026 (GMT+7). Các bài được chọn đều có giờ đăng xác định từ 09:18 đến 18:40 ngày 15/12/2026. Phạm vi bao phủ phụ thuộc vào khả năng lập chỉ mục và công bố bài của từng nguồn; không suy diễn từ các bài đăng trước khung thời gian hoặc từ nội dung không có thời điểm xác định. Các nhận định về tác động ngành là đánh giá rủi ro, không phải chỉ dẫn hoạt động.",
+    "events": [
+      {
+        "title": "NHNN định hướng giảm dần điều hành tiền tệ mang tính hành chính, tăng vai trò công cụ thị trường",
+        "published": "2026-12-15",
+        "eventDate": "2026-12-15",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "Tại một tọa đàm ngày 15/12, đại diện Vụ Chính sách tiền tệ cho biết NHNN sẽ tiếp tục hoàn thiện cơ chế điều hành lãi suất, nâng cao hiệu quả công cụ gián tiếp, giảm dần biện pháp hành chính khi điều kiện cho phép, đồng thời tăng tính linh hoạt trong điều hành tỷ giá. Nghiệp vụ thị trường mở tiếp tục được xác định là công cụ chủ lực để điều tiết thanh khoản.",
+        "impact": "Định hướng này có thể làm tăng yêu cầu đối với năng lực quản trị lãi suất, thanh khoản và truyền dẫn chính sách tại các tổ chức tín dụng. Khi điều hành dựa nhiều hơn vào tín hiệu giá và công cụ thị trường, các ngân hàng có cơ cấu nguồn vốn ngắn hoặc chênh lệch kỳ hạn lớn có thể nhạy cảm hơn với biến động lãi suất liên ngân hàng và tỷ giá.",
+        "watch": "Theo dõi các bước triển khai cụ thể về cơ chế lãi suất, tần suất và kỳ hạn OMO, phản ứng của lãi suất liên ngân hàng, cũng như biến động tỷ giá và chi phí huy động trong giai đoạn cuối năm.",
+        "reason": "Đây là tín hiệu chính sách từ đại diện cơ quan quản lý có khả năng ảnh hưởng đến điều kiện thanh khoản, chi phí vốn và cách thức quản trị rủi ro toàn ngành.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/se-giam-dan-cac-bien-phap-dieu-hanh-chinh-sach-tien-te-mang-tinh-hanh-chinh-192171.html"
+          }
+        ]
+      },
+      {
+        "title": "Cảnh báo cần nâng chất lượng stress testing, quản trị tập trung tín dụng và thanh khoản",
+        "published": "2026-12-15",
+        "eventDate": "2026-12-15",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Tại cùng tọa đàm, chuyên gia Học viện Ngân hàng nhận định biến động lãi suất, tỷ giá, thương mại, chi phí đầu vào và tâm lý thị trường có thể đồng thời ảnh hưởng đến dòng tiền doanh nghiệp, giá trị tài sản, chi phí huy động và nhu cầu thanh khoản. Khuyến nghị trọng tâm là giám sát tập trung ngành, chất lượng dòng tiền trả nợ, mức độ tập trung người gửi tiền, chênh lệch kỳ hạn và đưa kiểm tra sức chịu đựng vào quyết định kinh doanh. Nội dung là nhận định chuyên gia, không phải kết luận thanh tra hay đánh giá vi phạm.",
+        "impact": "Rủi ro có thể gia tăng nếu tăng trưởng tín dụng tiếp tục nhanh hơn khả năng huy động ổn định hoặc nếu cú sốc bên ngoài tác động đồng thời đến chất lượng tài sản và nguồn vốn. Các ngân hàng cần chú ý hơn đến thanh khoản trong điều kiện căng thẳng thay vì chỉ dựa trên các tỷ lệ tại thời điểm báo cáo.",
+        "watch": "Theo dõi diễn biến LCR, NSFR, LDR, tỷ lệ tiền gửi tập trung, nợ quá hạn, dòng tiền doanh nghiệp và kết quả stress testing trong các kịch bản tỷ giá, lãi suất và thương mại bất lợi.",
+        "reason": "Thông tin trực tiếp liên quan đến các nguồn rủi ro nền tảng của hệ thống và được công bố trong một sự kiện có sự tham gia của đại diện cơ quan quản lý, tổ chức tín dụng và chuyên gia.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ngan-hang-nhan-dien-dung-rui-ro-de-chuan-bi-du-nang-luc-ung-pho-192179.html"
+          }
+        ]
+      },
+      {
+        "title": "Tỷ giá trung tâm và giá USD tại các ngân hàng đồng loạt giảm trong phiên sáng 15/12",
+        "published": "2026-12-15",
+        "eventDate": "2026-12-15",
+        "category": "Thị trường",
+        "severity": "Thấp",
+        "facts": "NHNN niêm yết tỷ giá trung tâm ở mức 25.701 đồng/USD ngày 15/12. Theo khảo sát buổi sáng, giá mua-bán USD tại các ngân hàng thương mại đều giảm khoảng 20-60 đồng so với phiên trước.",
+        "impact": "Diễn biến này tạm thời làm giảm áp lực định giá ngoại tệ và chi phí phòng ngừa rủi ro cho các ngân hàng, doanh nghiệp nhập khẩu và khách hàng vay ngoại tệ. Tuy nhiên, mức giảm trong một phiên chưa đủ để xác nhận xu hướng bền vững hoặc loại bỏ rủi ro tỷ giá cuối năm.",
+        "watch": "Theo dõi độ bền của xu hướng tỷ giá, nhu cầu ngoại tệ phục vụ thanh toán cuối năm, chênh lệch tỷ giá niêm yết và biến động của đồng USD quốc tế.",
+        "reason": "Tỷ giá là biến số liên quan trực tiếp đến thanh khoản ngoại tệ, rủi ro thị trường và nghĩa vụ trả nợ ngoại tệ của khách hàng ngân hàng.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/sang-1512-ty-gia-trung-tam-va-gia-usd-tai-cac-ngan-hang-deu-giam-192166.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-16T08:52:53+07:00"
   }
 ]
