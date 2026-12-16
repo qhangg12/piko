@@ -1,3 +1,4 @@
+
 name: Piko daily news
 on:
   schedule:
@@ -5,49 +6,73 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Generate news, or publish existing archive only'
+        description: 'Select Piko update mode'
         type: choice
-        options: [generate, publish_only]
+        options: [generate, publish_only, regulatory_only, regulatory_backfill]
         default: generate
+
 permissions:
   contents: write
   pages: write
   id-token: write
+
 concurrency:
   group: piko-pages
   cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Generate bulletin and build site
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
         run: |
-          if [ "${{ inputs.mode }}" = "publish_only" ]; then
-            python update.py --build-only
-          else
-            python update.py
-          fi
+          case "${{ inputs.mode }}" in
+            publish_only)
+              python update.py --build-only
+              ;;
+            regulatory_only)
+              python update_regulatory.py --mode daily
+              python update.py --build-only
+              ;;
+            regulatory_backfill)
+              python update_regulatory.py --mode backfill
+              python update.py --build-only
+              ;;
+            *)
+              python update.py
+              if ! python update_regulatory.py --mode daily; then
+                echo "::warning::Regulatory update failed"
+              fi
+              ;;
+          esac
+          cp regulatory.json site/regulatory.json
+
       - name: Save archive to repository
         run: |
           git config user.name 'Piko Bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add briefs.json
+          git add briefs.json regulatory.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Piko: daily bulletin'
+            git commit -m 'Piko: daily bulletin and regulatory update'
             git push
           fi
+
       - uses: actions/configure-pages@v5
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
   deploy:
     needs: update
     runs-on: ubuntu-latest
