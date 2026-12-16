@@ -148,7 +148,7 @@ không có Markdown, theo cấu trúc:
     payload = {
         "model": MODEL,
         "input": prompt,
-        "store": False,
+        "store": False,         "include": ["web_search_call.action.sources"],
         "tools": [
             {
                 "type": "web_search",
@@ -180,6 +180,15 @@ không có Markdown, theo cấu trúc:
 
     texts = []
     cited_urls = set()
+
+    for search_item in result.get("output", []):
+        if search_item.get("type") == "web_search_call":
+            action = search_item.get("action") or {}
+            for source in action.get("sources") or []:
+                if isinstance(source, dict):
+                    url = source.get("url")
+                    if url:
+                        cited_urls.add(url)
 
     for item in result.get("output", []):
         for content in item.get("content", []):
