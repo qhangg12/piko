@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài",
+    "number": "432/2026/NĐ-CP",
+    "type": "Nghị định",
+    "status": "Sửa đổi, bổ sung",
+    "category": "Rủi ro hoạt động/An toàn kho quỹ",
+    "issuer": "Chính phủ",
+    "publishedDate": "2026-12-14",
+    "issuedDate": "2026-12-01",
+    "effectiveDate": "2026-12-01",
+    "summary": "Sửa đổi quy định về quản lý quỹ dự trữ phát hành, quỹ nghiệp vụ phát hành, kho tiền và việc bảo quản tiền, tài sản quý, giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài.",
+    "changes": "Bổ sung và điều chỉnh phạm vi các kho tiền Trung ương, kho tiền Sở Giao dịch và kho tiền Ngân hàng Nhà nước Khu vực; mở rộng các tuyến điều chuyển giữa các kho tiền; thay thế cụm từ liên quan đến Ngân hàng Nhà nước chi nhánh tỉnh, thành phố bằng Ngân hàng Nhà nước Khu vực; bãi bỏ một khoản tại Điều 28 của Nghị định số 40/2012/NĐ-CP.",
+    "timeline": "Ban hành ngày 2026-12-01, có hiệu lực cùng ngày và được đăng Công báo số 640 ngày 2026-12-14.",
+    "implications": "Tổ chức tín dụng và chi nhánh ngân hàng nước ngoài cần rà soát quy trình quản lý, bảo quản và vận chuyển tiền, tài sản quý, giấy tờ có giá; cập nhật phân công trách nhiệm, kiểm soát truy cập kho tiền, kiểm soát điều chuyển và hồ sơ kiểm kê phù hợp với mô hình Ngân hàng Nhà nước Khu vực.",
+    "documentUrl": "",
+    "sources": [
+      {
+        "title": "Công báo điện tử - thông tin Nghị định số 432/2026/NĐ-CP",
+        "url": "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/trang-1.htm"
+      }
+    ],
+    "updatedAt": "2026-12-16T12:06:00.204795+07:00"
+  },
+  {
+    "title": "Quyết định về việc đính chính Thông tư số 54/2026/TT-NHNN ngày 30 tháng 9 năm 2026 quy định về việc mua, bán và xử lý nợ xấu của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam",
+    "number": "2545/QĐ-NHNN",
+    "type": "Quyết định",
+    "status": "Sửa đổi, bổ sung",
+    "category": "Rủi ro tín dụng/Nợ xấu",
+    "issuer": "Ngân hàng Nhà nước Việt Nam",
+    "publishedDate": "2026-12-14",
+    "issuedDate": "2026-11-30",
+    "effectiveDate": "2026-11-30",
+    "summary": "Đính chính Thông tư số 54/2026/TT-NHNN về việc mua, bán và xử lý nợ xấu của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam.",
+    "changes": "Nguồn Công báo xác nhận Quyết định được ban hành để đính chính Thông tư số 54/2026/TT-NHNN. Phần tra cứu trực tuyến không hiển thị chi tiết nội dung từng lỗi hoặc điều khoản được đính chính, nên chưa xác định được cụ thể điểm sửa.",
+    "timeline": "Ban hành và có hiệu lực ngày 2026-11-30; được đăng trong Công báo số 640 ngày 2026-12-14.",
+    "implications": "Các tổ chức tín dụng cần đối chiếu bản Thông tư số 54/2026/TT-NHNN sau khi đã được đính chính, đặc biệt đối với quy trình mua, bán, xử lý nợ xấu, hồ sơ giao dịch với Công ty Quản lý tài sản và các kiểm soát tuân thủ liên quan. Chưa nên suy rộng thành thay đổi nghiệp vụ cụ thể nếu chưa rà soát bản đính chính đầy đủ.",
+    "documentUrl": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2545-qd-nhnn-472062.htm",
+    "sources": [
+      {
+        "title": "Quyết định số 2545/QĐ-NHNN - Công báo điện tử",
+        "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2545-qd-nhnn-472062.htm"
+      },
+      {
+        "title": "Công báo số 640 ngày 14-12-2026",
+        "url": "https://congbao.chinhphu.vn/cong-bao/cong-bao-so-640-vbhn-ngay-14-12-2026-47680.htm"
+      }
+    ],
+    "updatedAt": "2026-12-16T12:06:00.204839+07:00"
+  }
+]
