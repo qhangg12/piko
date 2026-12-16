@@ -205,6 +205,15 @@ không có Markdown, theo cấu trúc:
     if not isinstance(records, list):
         raise ValueError("Invalid regulatory data")
 
+    print(f"AI returned records: {len(records)}")
+    print(f"Citation URLs found: {len(cited_urls)}")
+
+    for candidate in records:
+        if isinstance(candidate, dict):
+            print("Candidate:", candidate.get("title"))
+            print("Published:", candidate.get("publishedDate"))
+            print("Sources:", candidate.get("sources"))
+
     verified = []
 
     for item in records:
