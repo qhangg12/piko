@@ -73,7 +73,7 @@ def main():
     now=datetime.now(ZoneInfo('Asia/Ho_Chi_Minh'));day=now.date().isoformat()
     if any(b['date']==day and b.get('origin')=='online' for b in archive) and '--force' not in sys.argv:
         print('Today already published; rebuild without API charge.');build(archive);return
-    start=(now.replace(hour=8,minute=0,second=0,microsecond=0)-timedelta(days=1)).isoformat();end=min(now,now.replace(hour=8,minute=0,second=0,microsecond=0)).isoformat()
+    start=(now.replace(hour=7,minute=10,second=0,microsecond=0)-timedelta(days=1)).isoformat();end=min(now,now.replace(hour=7,minute=10,second=0,microsecond=0)).isoformat()
     recent=[b for b in archive if b['date']!=day and b['date']>=(now.date()-timedelta(days=30)).isoformat()]
     previous=[{'date':b['date'],'title':e['title'],'sources':[s['url'] for s in e['sources']]} for b in recent for e in b['events']]
     known={canonical(s) for e in previous for s in e['sources']}
