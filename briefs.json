@@ -528,10 +528,30 @@
   },
   {
     "date": "2026-12-17",
-    "summary": "Các diễn biến cần theo dõi: Lãi suất huy động điều chỉnh giảm nhưng lãi suất liên ngân hàng kỳ hạn ngắn vẫn cao; Tỷ giá trung tâm tăng trong khi tỷ giá USD tại ngân hàng thương mại giảm; Luật bảo hiểm tiền gửi mới mở rộng công cụ xử lý tổ chức tín dụng yếu kém.",
+    "summary": "Việc hoàn tất đàm phán thương mại Việt Nam - Hoa Kỳ mở ra triển vọng giảm rủi ro thuế quan và cải thiện khả năng trả nợ của các doanh nghiệp xuất khẩu, song yêu cầu tuân thủ thương mại và minh bạch xuất xứ hàng hóa có thể trở nên chặt chẽ hơn. Trong nước, áp lực chi phí vốn ngắn hạn vẫn hiện hữu khi lãi suất liên ngân hàng duy trì ở mức cao. Diễn biến tỷ giá trái chiều và việc mở rộng công cụ xử lý tổ chức tín dụng yếu kém theo Luật Bảo hiểm tiền gửi mới cũng là những nội dung cần tiếp tục theo dõi.",
     "coverage": "Một số sự kiện đã được loại bỏ do không đáp ứng tiêu chí kiểm chứng hoặc trùng lặp.",
     "events": [
-      {
+            {
+        "title": "Hoàn tất đàm phán thương mại Việt Nam - Hoa Kỳ, kỳ vọng giảm rủi ro thuế quan",
+        "published": "2026-12-16",
+        "eventDate": "2026-12-16",
+        "category": "Tín dụng",
+        "severity": "Cao",
+        "facts": "ADB đánh giá việc hoàn tất đàm phán thương mại Việt Nam - Hoa Kỳ giúp giảm bất định đối với hoạt động xuất khẩu và đầu tư. Mức thuế được kỳ vọng giảm về bình quân 20%, song cần chờ thỏa thuận cuối cùng được thực thi. Các yêu cầu về minh bạch xuất xứ hàng hóa và tuân thủ thương mại có thể trở nên chặt chẽ hơn.",
+        "impact": "Triển vọng giảm rủi ro thuế quan có thể cải thiện dòng tiền và khả năng trả nợ của doanh nghiệp xuất khẩu, đồng thời hỗ trợ nhu cầu tín dụng, tài trợ thương mại và dịch vụ ngoại hối. Tuy nhiên, rủi ro vẫn hiện hữu đối với các doanh nghiệp phụ thuộc lớn vào thị trường Hoa Kỳ hoặc chưa đáp ứng yêu cầu về xuất xứ hàng hóa.",
+        "watch": "Theo dõi mức thuế chính thức, tiến độ thực thi hiệp định, quy định về xuất xứ hàng hóa và khả năng thích ứng của các ngành xuất khẩu trọng điểm.",
+        "reason": "Sự kiện có phạm vi tác động rộng đến hoạt động xuất nhập khẩu, đầu tư, tăng trưởng kinh tế và chất lượng tín dụng của ngành ngân hàng.",
+        "sources": [
+          {
+            "name": "Báo Chính phủ",
+            "url": "https://cms.baochinhphu.vn/dam-phan-thuong-mai-viet-my-co-hoi-lon-doanh-nghiep-can-chuan-bi-gi-10226121616255597.htm"
+          },
+          {
+            "name": "Người Quan Sát",
+            "url": "https://nguoiquansat.vn/dam-phan-thuong-mai-voi-my-hoan-tat-thue-quan-ky-vong-giam-xuong-20-chuyen-gia-adb-tiet-lo-dieu-doanh-nghiep-viet-can-luu-y-333673.html"
+          }
+        ]
+      },{
         "title": "Lãi suất huy động điều chỉnh giảm nhưng lãi suất liên ngân hàng kỳ hạn ngắn vẫn cao",
         "published": "2026-12-16",
         "eventDate": "2026-12-16",
