@@ -51,14 +51,26 @@ def parse(response,day,known):
         for s in e['sources']:
             u=s.get('url','')
             if isinstance(u,str) and article(u) and canonical(u) in retrieved and canonical(u) not in {canonical(a['url']) for a in links}: links.append({'name':DOMAINS[domain(u)],'url':u})
-        if not links:raise ValueError('No source URL matched approved web-search evidence')
-        # Do not republish the same URLs, or an event without a fresh source.
-        if all(canonical(s['url']) in seen for s in links):raise ValueError('Duplicate event; keeping previous bulletin rather than publishing an inconsistent summary')
+        if not links:
+            print('Skipping event: no verified source')
+            continue
+        # Do not republish duplicate events.
+        if all(canonical(s['url']) in seen for s in links):
+            print('Skipping duplicate event')
+            continue
         title=e['title'].strip().casefold()
-        if title in titles:raise ValueError('Duplicate event title')
+        if title in titles:continue
         titles.add(title); seen.update(canonical(s['url']) for s in links)
         e['sources']=links;out.append(e)
-    b['events']=out;b['origin']='online';b['generatedAt']=datetime.now(ZoneInfo('Asia/Ho_Chi_Minh')).isoformat(timespec='seconds');return b
+    if b['events'] and not out:
+        raise ValueError('No valid events remaining')
+    if len(out) < len(b['events']):
+        b['summary'] = 'Các diễn biến cần theo dõi: ' + '; '.join(e['title'] for e in out) + '.'
+        b['coverage'] = 'Một số sự kiện đã được loại bỏ do không đáp ứng tiêu chí kiểm chứng hoặc trùng lặp.'
+    b['events']=out
+    b['origin']='online'
+    b['generatedAt']=datetime.now(ZoneInfo('Asia/Ho_Chi_Minh')).isoformat(timespec='seconds')
+    return b
 def build(archive):
     dist=ROOT/'site';dist.mkdir(exist_ok=True)
     data=json.dumps(archive,ensure_ascii=False,indent=2)
