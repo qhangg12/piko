@@ -2,7 +2,7 @@
 name: Piko daily news
 on:
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '10 0 * * *'
   workflow_dispatch:
     inputs:
       mode:
