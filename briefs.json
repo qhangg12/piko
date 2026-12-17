@@ -525,5 +525,69 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-16T08:52:53+07:00"
+  },
+  {
+    "date": "2026-12-17",
+    "summary": "Các diễn biến cần theo dõi: Lãi suất huy động điều chỉnh giảm nhưng lãi suất liên ngân hàng kỳ hạn ngắn vẫn cao; Tỷ giá trung tâm tăng trong khi tỷ giá USD tại ngân hàng thương mại giảm; Luật bảo hiểm tiền gửi mới mở rộng công cụ xử lý tổ chức tín dụng yếu kém.",
+    "coverage": "Một số sự kiện đã được loại bỏ do không đáp ứng tiêu chí kiểm chứng hoặc trùng lặp.",
+    "events": [
+      {
+        "title": "Lãi suất huy động điều chỉnh giảm nhưng lãi suất liên ngân hàng kỳ hạn ngắn vẫn cao",
+        "published": "2026-12-16",
+        "eventDate": "2026-12-16",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Một số tổ chức tín dụng tiếp tục giảm lãi suất tiền gửi ở nhiều kỳ hạn. Cùng thời điểm, số liệu được dẫn lại cho thấy lãi suất bình quân liên ngân hàng bằng VND ngày 14/12 tăng 0,20-0,42 điểm phần trăm ở các kỳ hạn từ một tháng trở xuống, trong đó kỳ hạn một tháng ở mức 8%/năm.",
+        "impact": "Diễn biến này cho thấy chi phí vốn bán buôn ngắn hạn vẫn chịu áp lực dù biểu lãi suất huy động tại một số tổ chức giảm. Nếu kéo dài, biên lãi ròng có thể chịu sức ép và khả năng mở rộng tín dụng cần gắn chặt hơn với năng lực huy động, dự trữ thanh khoản và chất lượng tài sản.",
+        "watch": "Theo dõi chênh lệch giữa tăng trưởng tín dụng và tiền gửi, diễn biến lãi suất qua đêm đến một tháng, cũng như mức độ sử dụng các công cụ thị trường của NHNN.",
+        "reason": "Đây là tín hiệu trực tiếp về áp lực nguồn vốn và thanh khoản hệ thống, có liên hệ với các cảnh báo đã xuất hiện trong lịch sử gần đây nhưng bổ sung số liệu và diễn biến lãi suất mới.",
+        "sources": [
+          {
+            "name": "VietNamNet",
+            "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-16-12-2026-hai-nha-bang-tiep-tuc-ha-lai-suat-2585671.html"
+          }
+        ]
+      },
+      {
+        "title": "Tỷ giá trung tâm tăng trong khi tỷ giá USD tại ngân hàng thương mại giảm",
+        "published": "2026-12-16",
+        "eventDate": "2026-12-16",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "Ngày 16/12, tỷ giá trung tâm được niêm yết ở mức 25.707 đồng/USD, tăng 6 đồng so với ngày trước. Trong phiên sáng, tỷ giá USD tại các ngân hàng thương mại được điều chỉnh giảm khoảng 10-35 đồng/USD theo các mức được báo cáo.",
+        "impact": "Biến động trái chiều giữa tỷ giá trung tâm và tỷ giá thương mại phản ánh thị trường ngoại hối đang chịu tác động đồng thời từ cung cầu ngoại tệ trong nước và sức mạnh của USD quốc tế. Rủi ro trực tiếp đối với ngân hàng là biến động trạng thái ngoại tệ, nhu cầu phòng hộ và tác động định giá lại các khoản mục ngoại tệ.",
+        "watch": "Theo dõi mức biến động tỷ giá cuối năm, nhu cầu ngoại tệ thanh toán, trạng thái ngoại tệ mở và ảnh hưởng đến khách hàng vay bằng ngoại tệ.",
+        "reason": "Tỷ giá là kênh truyền dẫn quan trọng đến thanh khoản ngoại tệ, chi phí phòng hộ và chất lượng tín dụng của các khách hàng có doanh thu hoặc nghĩa vụ bằng ngoại tệ.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/gia-vang-trong-nuoc-di-ngang-ty-gia-tai-ngan-hang-thuong-mai-giam-manh-post1154869.vnp"
+          },
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/sang-1612-nhnn-niem-yet-ty-gia-trung-tam-o-muc-25707-dong-192251.html"
+          }
+        ]
+      },
+      {
+        "title": "Luật bảo hiểm tiền gửi mới mở rộng công cụ xử lý tổ chức tín dụng yếu kém",
+        "published": "2026-12-16",
+        "eventDate": "2026-12-16",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "Tại hội nghị triển khai Luật Bảo hiểm tiền gửi năm 2025, Bảo hiểm tiền gửi Việt Nam thông tin về cơ chế chi trả sớm, khả năng tham gia sâu hơn vào quá trình cơ cấu lại tổ chức tín dụng yếu kém, quyền vay đặc biệt từ NHNN và việc nâng hạn mức trả tiền bảo hiểm từ 125 triệu đồng lên 350 triệu đồng theo Thông tư số 05.",
+        "impact": "Các cơ chế mới có thể củng cố niềm tin người gửi tiền và nâng năng lực xử lý sự cố, qua đó giảm nguy cơ lan truyền khi tổ chức tín dụng yếu kém phát sinh vấn đề. Tuy nhiên, yêu cầu phối hợp, quản trị quỹ, kiểm tra tổ chức tham gia bảo hiểm và phân định trách nhiệm xử lý sẽ cao hơn.",
+        "watch": "Theo dõi văn bản hướng dẫn thực thi, tiêu chí áp dụng chi trả sớm, nguồn lực tài chính của BHTGVN và cơ chế phối hợp khi xử lý tổ chức tín dụng bị kiểm soát đặc biệt.",
+        "reason": "Đây là thay đổi có tính hệ thống liên quan trực tiếp đến mạng lưới an toàn tài chính, bảo vệ người gửi tiền và cơ chế xử lý rủi ro ngân hàng.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/phat-huy-vai-tro-cua-bao-hiem-tien-gui-trong-bao-dam-an-toan-he-thong-ngan-hang-192271.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-17T09:13:26+07:00"
   }
 ]
