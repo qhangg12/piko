@@ -531,7 +531,7 @@
     "summary": "Việc hoàn tất đàm phán thương mại Việt Nam - Hoa Kỳ mở ra triển vọng giảm rủi ro thuế quan và cải thiện khả năng trả nợ của các doanh nghiệp xuất khẩu, song yêu cầu tuân thủ thương mại và minh bạch xuất xứ hàng hóa có thể trở nên chặt chẽ hơn. Trong nước, áp lực chi phí vốn ngắn hạn vẫn hiện hữu khi lãi suất liên ngân hàng duy trì ở mức cao. Diễn biến tỷ giá trái chiều và việc mở rộng công cụ xử lý tổ chức tín dụng yếu kém theo Luật Bảo hiểm tiền gửi mới cũng là những nội dung cần tiếp tục theo dõi.",
     "coverage": "Một số sự kiện đã được loại bỏ do không đáp ứng tiêu chí kiểm chứng hoặc trùng lặp.",
     "events": [
-            {
+      {
         "title": "Hoàn tất đàm phán thương mại Việt Nam - Hoa Kỳ, kỳ vọng giảm rủi ro thuế quan",
         "published": "2026-12-16",
         "eventDate": "2026-12-16",
@@ -551,7 +551,8 @@
             "url": "https://nguoiquansat.vn/dam-phan-thuong-mai-voi-my-hoan-tat-thue-quan-ky-vong-giam-xuong-20-chuyen-gia-adb-tiet-lo-dieu-doanh-nghiep-viet-can-luu-y-333673.html"
           }
         ]
-      },{
+      },
+      {
         "title": "Lãi suất huy động điều chỉnh giảm nhưng lãi suất liên ngân hàng kỳ hạn ngắn vẫn cao",
         "published": "2026-12-16",
         "eventDate": "2026-12-16",
@@ -609,5 +610,82 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-17T09:13:26+07:00"
+  },
+  {
+    "date": "2026-12-18",
+    "summary": "Rủi ro trọng yếu của ngành ngân hàng đang nghiêng về áp lực thanh khoản và chi phí vốn cuối năm, trong bối cảnh tín dụng bất động sản tăng nhanh và môi trường lãi suất quốc tế có thể tiếp tục gây sức ép lên tỷ giá. NHNN vẫn duy trì khả năng điều tiết qua thị trường mở và các công cụ ngoại hối, giúp giảm rủi ro thanh khoản tức thời, nhưng chưa loại bỏ nguy cơ chi phí huy động tăng, biên lãi ròng thu hẹp và chất lượng tín dụng suy yếu tại các phân khúc nhạy cảm với lãi suất. Dữ liệu trong khung giờ 00:00-07:10 ngày 18/12 chưa ghi nhận thêm sự kiện có độ tin cậy và mức độ trọng yếu vượt các diễn biến ngày 17/12; một số bài có giờ đăng không xác định nên được sử dụng thận trọng.",
+    "coverage": "Đã rà soát các nguồn được phép trong khoảng 2026-12-17T07:10:00+07:00 đến 2026-12-18T07:10:00+07:00, tập trung vào chính sách tiền tệ, thanh khoản, tỷ giá, lãi suất, tín dụng bất động sản và thị trường tài chính. Một số dữ liệu phản ánh thời điểm ngày 16/12 nhưng được công bố trong ngày 17/12. Không đưa vào các tin đơn lẻ, quảng bá doanh nghiệp hoặc biến động cổ phiếu không cho thấy tác động lan truyền rõ rệt.",
+    "events": [
+      {
+        "title": "Lãi suất liên ngân hàng kỳ hạn dài tăng và NHNN hút ròng thanh khoản qua OMO",
+        "published": "2026-12-17",
+        "eventDate": "2026-12-16",
+        "category": "Thanh khoản",
+        "severity": "Cao",
+        "facts": "Lãi suất VND liên ngân hàng ngày 16/12 giảm tại các kỳ hạn ngắn nhưng tăng tại kỳ hạn một tháng lên 8,20%/năm. NHNN chào thầu vốn kỳ hạn 7, 14, 28 và 91 ngày với lãi suất 4,5%; kết quả hút ròng 1.178,39 tỷ đồng, lượng vốn lưu hành trên kênh cầm cố còn khoảng 174.860 tỷ đồng.",
+        "impact": "Diễn biến cho thấy thanh khoản hệ thống chưa đồng đều theo kỳ hạn, với nhu cầu vốn trung hạn và cuối năm vẫn cao. Nếu kéo dài, chi phí vốn liên ngân hàng có thể gây áp lực lên lãi suất huy động, biên lãi ròng và khả năng giảm lãi suất cho vay; đồng thời làm tăng yêu cầu quản trị chênh lệch kỳ hạn.",
+        "watch": "Theo dõi lãi suất kỳ hạn một tuần đến ba tháng, quy mô đáo hạn và tái cấp vốn trên OMO, chênh lệch tăng trưởng tín dụng - huy động, cùng khả năng NHNN chuyển từ hút ròng sang hỗ trợ thanh khoản.",
+        "reason": "Đây là tín hiệu trực tiếp về điều kiện thanh khoản và chi phí vốn của toàn hệ thống trong giai đoạn nhu cầu tín dụng, thanh toán và chi trả cuối năm tăng cao.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-1612-192305-192305.html"
+          }
+        ]
+      },
+      {
+        "title": "USD mạnh lên và lợi suất trái phiếu Chính phủ Mỹ tăng, làm gia tăng sức ép tỷ giá và dư địa tiền tệ",
+        "published": "2026-12-17",
+        "eventDate": "2026-12-17",
+        "category": "Thị trường",
+        "severity": "Cao",
+        "facts": "USD Index tăng lên quanh 106,65, gần mức cao nhất kể từ tháng 3/2025; lợi suất trái phiếu Chính phủ Mỹ kỳ hạn 10 năm tăng 7 điểm cơ bản lên 4,91%. Thị trường định giá xác suất khoảng 80,4% Fed tăng thêm 25 điểm cơ bản vào tháng 1, trong khi các đồng tiền chủ chốt của châu Âu suy yếu.",
+        "impact": "Mặt bằng lãi suất quốc tế cao và USD mạnh có thể gây áp lực lên tỷ giá VND, chi phí phòng ngừa rủi ro ngoại hối và dòng vốn quốc tế. Ngân hàng có trạng thái ngoại tệ, danh mục trái phiếu hoặc khách hàng vay ngoại tệ lớn có thể đối mặt với biến động định giá và rủi ro trả nợ cao hơn.",
+        "watch": "Theo dõi diễn biến USD/VND, chênh lệch lãi suất VND-USD, nhu cầu ngoại tệ cuối năm, dòng vốn ngoại và phản ứng của NHNN thông qua OMO hoặc công cụ hoán đổi ngoại tệ.",
+        "reason": "Đây là cú hích bên ngoài có phạm vi lan truyền rộng, tác động đồng thời đến tỷ giá, thanh khoản ngoại tệ, chi phí vốn và điều kiện tài chính trong nước.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/dien-bien-thi-truong-tai-chinh-tien-te-quoc-te-sang-1712-192332-192332.html"
+          }
+        ]
+      },
+      {
+        "title": "Dư nợ cho vay kinh doanh bất động sản tăng nhanh, trong khi khả năng trả nợ chịu sức ép từ mặt bằng lãi suất cao",
+        "published": "2026-12-17",
+        "eventDate": "Cuối tháng 9/2026",
+        "category": "Tín dụng",
+        "severity": "Cao",
+        "facts": "Theo số liệu của nhóm 12 ngân hàng có công bố chi tiết theo ngành, dư nợ cho vay kinh doanh bất động sản đạt khoảng 1,15 triệu tỷ đồng cuối tháng 9, tăng gần 22% so với cuối năm 2025. Tín dụng xây dựng tăng 40,4% so với đầu năm, trong khi cho vay mua nhà chỉ tăng 7,2%; nghiên cứu được dẫn cho rằng nợ xấu mua nhà có thể bộc lộ rõ hơn khi lãi suất duy trì ở mức cao.",
+        "impact": "Tốc độ mở rộng tín dụng bất động sản làm tăng mức độ nhạy cảm của chất lượng tài sản đối với lãi suất, tiến độ pháp lý, thanh khoản thị trường và dòng tiền của chủ đầu tư, nhà thầu và người vay mua nhà. Rủi ro có thể lan truyền qua tài sản bảo đảm định giá cao, khoản vay liên quan xây dựng và trái phiếu doanh nghiệp bất động sản.",
+        "watch": "Theo dõi nợ quá hạn và nợ tái cơ cấu ở các khoản vay bất động sản, tỷ lệ giải ngân mới cho chủ đầu tư và xây dựng, vòng quay hàng tồn kho, dòng tiền dự án và mức trích lập dự phòng.",
+        "reason": "Quy mô tín dụng lớn, tốc độ tăng nhanh và mức độ liên kết cao với xây dựng, vật liệu, trái phiếu và thị trường tài sản khiến đây là nguồn rủi ro tín dụng có khả năng lan truyền đáng kể.",
+        "sources": [
+          {
+            "name": "VietNamNet",
+            "url": "https://vietnamnet.vn/nhieu-ngan-hang-tang-cho-vay-kinh-doanh-bat-dong-san-2572909.html"
+          }
+        ]
+      },
+      {
+        "title": "Thị trường cổ phiếu ngân hàng phân hóa mạnh trong phiên VN-Index giảm, cho thấy tâm lý rủi ro chưa ổn định",
+        "published": "2026-12-17",
+        "eventDate": "2026-12-17",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "VN-Index giảm 8,97 điểm xuống 1.648,63 điểm; nhiều cổ phiếu ngân hàng vốn hóa lớn giảm trong khi một số mã vốn hóa vừa và nhỏ tăng mạnh. Khối ngoại bán ròng gần 719 tỷ đồng trên cả ba sàn; nhóm ngân hàng ghi nhận nhiều giao dịch thỏa thuận quy mô lớn.",
+        "impact": "Diễn biến không cho thấy rủi ro thanh khoản hệ thống ngay lập tức nhưng phản ánh sự phân hóa về khẩu vị rủi ro, khả năng tiếp cận vốn cổ phần và mức độ nhạy cảm của định giá ngân hàng trước áp lực thị trường. Nếu kéo dài, chi phí huy động vốn cổ phần và khả năng bổ sung vốn thứ cấp có thể chịu ảnh hưởng.",
+        "watch": "Theo dõi việc bán ròng của nhà đầu tư nước ngoài, thanh khoản cổ phiếu ngân hàng, chênh lệch định giá giữa các nhóm ngân hàng và phản ứng của thị trường đối với các kế hoạch tăng vốn.",
+        "reason": "Đây là tín hiệu thị trường có liên quan đến khả năng huy động vốn, định giá tài sản tài chính và niềm tin đối với khu vực ngân hàng, dù mức độ tác động hiện chưa đủ để coi là rủi ro hệ thống.",
+        "sources": [
+          {
+            "name": "Tuổi Trẻ",
+            "url": "https://tuoitre.vn/loat-co-phieu-ngan-hang-nho-noi-song-giua-luc-vn-index-tiep-tuc-giam-diem-10026121715353326.htm"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-18T07:59:50+07:00"
   }
 ]
