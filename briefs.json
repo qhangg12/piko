@@ -687,5 +687,86 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-18T07:59:50+07:00"
+  },
+  {
+    "date": "2026-12-19",
+    "summary": "Rủi ro trọng yếu của ngành ngân hàng trong kỳ này tiếp tục tập trung ở áp lực chi phí vốn, tỷ giá và khả năng mở rộng tín dụng nhanh hơn năng lực hấp thụ rủi ro của nền kinh tế. Môi trường lãi suất quốc tế phân hóa, đồng USD còn mạnh và thanh khoản trong nước chưa thực sự dư dả làm thu hẹp dư địa nới lỏng tiền tệ. Ở chiều hỗ trợ, VND vẫn được đánh giá ổn định tương đối, trong khi triển vọng tăng trưởng, đầu tư công, FDI và thương mại tiếp tục tạo nền cho chất lượng tín dụng; tuy nhiên các yếu tố này chưa loại bỏ rủi ro tập trung tín dụng, chênh lệch kỳ hạn và gia tăng chi phí huy động.",
+    "coverage": "Đã rà soát các nguồn được phép trong khoảng 2026-12-18T07:10:00+07:00 đến 2026-12-19T07:10:00+07:00. Tin trong ngày 19/12 có phạm vi cập nhật hạn chế do thời điểm chốt bản tin là 07:10. Một số bài phản ánh số liệu đến quý III hoặc ngày 17/12 nhưng được đăng trong khung thời gian, nên được sử dụng như dữ liệu nền cho đánh giá rủi ro. Không ghi nhận diễn biến mới đủ trọng yếu trong kỳ đối với bất động sản, trái phiếu doanh nghiệp hoặc an ninh mạng từ các nguồn được phép.",
+    "events": [
+      {
+        "title": "Chính sách tiền tệ quốc tế phân hóa, chi phí vốn ngoại tệ và áp lực tỷ giá có thể duy trì cao",
+        "published": "2026-12-18",
+        "eventDate": "2026-12-17 và 2026-12-18",
+        "category": "Thị trường",
+        "severity": "Cao",
+        "facts": "ECB tăng các lãi suất chủ chốt thêm 25 điểm cơ bản, BoE giữ nguyên lãi suất, trong khi Fed phát tín hiệu duy trì chính sách hạn chế lâu hơn và thị trường tiếp tục kỳ vọng khả năng tăng lãi suất tại Mỹ trong đầu năm 2027. Bài viết nhận định sự lệch pha có thể ảnh hưởng đến USD, dòng vốn quốc tế, lợi suất trái phiếu và chi phí vay ngoại tệ.",
+        "impact": "Áp lực duy trì lãi suất USD cao có thể làm tăng chi phí huy động và vay ngoại tệ, gây sức ép lên tỷ giá USD/VND, trạng thái ngoại tệ và nhu cầu phòng ngừa rủi ro của doanh nghiệp vay ngoại tệ. Dư địa giảm lãi suất trong nước có thể bị thu hẹp nếu cần ưu tiên ổn định tỷ giá và kỳ vọng lạm phát.",
+        "watch": "Theo dõi quyết định và thông điệp tiếp theo của Fed, biến động DXY và lợi suất trái phiếu Mỹ, dòng vốn ngoại, nhu cầu ngoại tệ cuối năm và mức độ truyền dẫn vào lãi suất liên ngân hàng trong nước.",
+        "reason": "Phạm vi tác động rộng đến tỷ giá, thanh khoản ngoại tệ, chi phí vốn, định giá tài sản và chất lượng tín dụng của các khách hàng có nghĩa vụ ngoại tệ.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/chinh-sach-tien-te-cua-cac-ngan-hang-trung-uong-lon-bat-dau-khong-con-dong-nhip-192355.html"
+          }
+        ]
+      },
+      {
+        "title": "Tỷ giá trung tâm tăng trong khi VND vẫn ổn định tương đối, nhưng áp lực bên ngoài chưa giảm",
+        "published": "2026-12-18",
+        "eventDate": "2026-12-17 và 2026-12-18",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "NHNN niêm yết tỷ giá trung tâm ở mức 25.725 đồng/USD sáng 18/12, tăng 8 đồng so với ngày trước đó. Bài phân tích cho rằng VND vẫn ổn định tương đối, song chịu tác động từ USD mạnh, chênh lệch lãi suất, nhu cầu nhập khẩu và kỳ vọng thị trường. Cơ chế điều hành tỷ giá linh hoạt cùng công cụ hoán đổi ngoại tệ được xem là yếu tố hỗ trợ thanh khoản VND cuối năm.",
+        "impact": "Diễn biến hiện chưa cho thấy cú sốc tỷ giá, nhưng có thể làm tăng chi phí nhập khẩu, nghĩa vụ trả nợ ngoại tệ và nhu cầu phòng hộ của khách hàng doanh nghiệp. Nếu áp lực kéo dài, ngân hàng sẽ phải cân bằng giữa hỗ trợ tín dụng, ổn định thanh khoản VND và kiểm soát trạng thái ngoại hối.",
+        "watch": "Theo dõi chênh lệch tỷ giá liên ngân hàng và niêm yết, nhu cầu ngoại tệ phục vụ nhập khẩu và trả nợ, quy mô sử dụng các công cụ hoán đổi ngoại tệ, cũng như biến động tiền gửi và tín dụng ngoại tệ.",
+        "reason": "Tỷ giá là kênh truyền dẫn trực tiếp từ điều kiện tài chính quốc tế vào thanh khoản, chi phí vốn và chất lượng tín dụng trong nước; bài viết đồng thời ghi nhận yếu tố làm giảm rủi ro là VND chưa mất giá mạnh trên thị trường giao dịch thực tế.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/sang-1812-nhnn-niem-yet-ty-gia-trung-tam-o-muc-25725-dong-192360.html"
+          },
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ty-gia-tang-cao-vnd-van-duy-tri-su-on-dinh-tuong-doi-192358.html"
+          }
+        ]
+      },
+      {
+        "title": "Tỷ lệ tiền gửi không kỳ hạn suy giảm, làm tăng áp lực chi phí huy động",
+        "published": "2026-12-18",
+        "eventDate": "Cuối quý III/2026",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Số lượng tài khoản thanh toán cá nhân tiếp tục tăng lên hơn 267,4 triệu, nhưng tổng số dư trên các tài khoản giảm khoảng 44.000 tỷ đồng so với quý trước. Tỷ lệ CASA tại 26 ngân hàng niêm yết giảm còn 19,6%, thấp hơn 2,1 điểm phần trăm so với cuối năm 2025. Bài viết cũng lưu ý một phần dòng tiền có thể chỉ chuyển từ tiền gửi không kỳ hạn sang tiền gửi có kỳ hạn trong cùng hệ thống.",
+        "impact": "Nếu xu hướng kéo dài, nguồn vốn giá rẻ sẽ thu hẹp tương đối, khiến chi phí huy động và áp lực biên lãi ròng tăng. Việc khách hàng sử dụng tiền gửi thanh toán để trả nợ, nộp thuế hoặc bổ sung vốn lưu động cũng có thể làm thanh khoản tiền gửi ngắn hạn biến động mạnh hơn vào cuối năm.",
+        "watch": "Theo dõi tăng trưởng tiền gửi theo kỳ hạn, CASA, lãi suất huy động thực tế, tỷ lệ cho vay trên tiền gửi, dòng tiền doanh nghiệp cuối năm và mức độ chuyển dịch sang chứng chỉ tiền gửi.",
+        "reason": "Đây là tín hiệu mang tính hệ thống về cấu trúc nguồn vốn, có thể ảnh hưởng đồng thời đến thanh khoản, chi phí vốn và khả năng giảm lãi suất cho vay.",
+        "sources": [
+          {
+            "name": "Nhân Dân",
+            "url": "https://nhandan.vn/chi-bao-dang-chu-y-cua-nganh-ngan-hang-post1010990.html"
+          }
+        ]
+      },
+      {
+        "title": "Tín dụng tăng nhanh và mức độ phụ thuộc cao vào kênh ngân hàng làm nổi bật rủi ro chất lượng tài sản",
+        "published": "2026-12-18",
+        "eventDate": "Đến tháng 9/2026 và cuối năm 2025",
+        "category": "Tín dụng",
+        "severity": "Cao",
+        "facts": "ADB cho biết tín dụng ngân hàng tăng 16,7% so với cùng kỳ đến tháng 9/2026; dư nợ tín dụng tương đương khoảng 145% GDP vào cuối năm 2025 và hơn 80% nguồn vốn cung ứng cho nền kinh tế đến từ tín dụng ngân hàng. ADB đánh giá sự mở rộng này cần được theo dõi về chất lượng tài sản, rủi ro tập trung và chênh lệch kỳ hạn.",
+        "impact": "Tăng trưởng tín dụng cao có thể hỗ trợ tăng trưởng và đầu tư, nhưng làm tăng nguy cơ hạ chuẩn thẩm định, tập trung vào một số lĩnh vực và kéo dài chênh lệch kỳ hạn nếu huy động trung dài hạn không theo kịp. Khi lãi suất hoặc dòng tiền doanh nghiệp xấu đi, rủi ro chuyển nhóm nợ và nhu cầu trích lập dự phòng có thể tăng.",
+        "watch": "Theo dõi tăng trưởng tín dụng theo lĩnh vực, tỷ lệ nợ quá hạn và tái cơ cấu, mức độ tập trung vào bất động sản và hạ tầng, nguồn vốn trung dài hạn, hệ số an toàn vốn và kết quả stress testing.",
+        "reason": "Quy mô tín dụng so với GDP và mức độ phụ thuộc của nền kinh tế vào ngân hàng cho thấy rủi ro có khả năng lan truyền rộng, dù triển vọng tăng trưởng, đầu tư công, FDI và thương mại đang tạo yếu tố giảm rủi ro ngắn hạn.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/giam-lai-suat-la-chua-du-viet-nam-can-mot-he-thong-tai-chinh-can-bang-hon-192362.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-19T07:59:31+07:00"
   }
 ]

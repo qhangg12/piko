@@ -1,5 +1,82 @@
 [
   {
+    "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài",
+    "number": "432/2026/NĐ-CP",
+    "type": "Nghị định",
+    "status": "Sửa đổi, bổ sung",
+    "category": "Rủi ro hoạt động và an ninh tài sản",
+    "issuer": "Chính phủ",
+    "publishedDate": "2026-12-18",
+    "issuedDate": "2026-12-01",
+    "effectiveDate": "2026-12-01",
+    "summary": "Nghị định sửa đổi, bổ sung quy định về nghiệp vụ phát hành tiền, bảo quản và vận chuyển tài sản quý, giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài.",
+    "changes": "Nguồn công bố xác nhận đây là văn bản sửa đổi Nghị định số 40/2012/NĐ-CP. Chưa xác định được đầy đủ nội dung từng điều khoản sửa đổi từ thông tin công bố tóm tắt.",
+    "timeline": "Ban hành và có hiệu lực từ 2026-12-01; được đăng trong Công báo số 647 ngày 2026-12-18.",
+    "implications": "Các tổ chức tín dụng cần rà soát quy trình kiểm soát tiền mặt, tài sản quý và giấy tờ có giá; cơ chế phân quyền, bảo vệ vật lý, vận chuyển, lưu giữ, kiểm kê và quản lý sự cố. Cần đối chiếu toàn văn nghị định để cập nhật quy trình vận hành và kiểm soát rủi ro hoạt động.",
+    "documentUrl": "https://congbao.chinhphu.vn/cong-bao/cong-bao-so-647-ngay-18-12-2026-47677.htm",
+    "sources": [
+      {
+        "title": "Công báo số 647 ngày 18/12/2026",
+        "url": "https://congbao.chinhphu.vn/cong-bao/cong-bao-so-647-ngay-18-12-2026-47677.htm"
+      },
+      {
+        "title": "Cổng Công báo điện tử Chính phủ",
+        "url": "https://congbao.chinhphu.vn/"
+      }
+    ],
+    "updatedAt": "2026-12-19T08:00:03.863955+07:00"
+  },
+  {
+    "title": "Quyết định về việc tiếp tục có hiệu lực của Thông tư số 35/2015/TT-NHNN quy định chế độ báo cáo thống kê áp dụng đối với các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài",
+    "number": "2521/QĐ-NHNN",
+    "type": "Quyết định",
+    "status": "Ban hành mới",
+    "category": "Tuân thủ và báo cáo",
+    "issuer": "Ngân hàng Nhà nước Việt Nam",
+    "publishedDate": "2026-12-18",
+    "issuedDate": "2026-11-20",
+    "effectiveDate": "2026-11-20",
+    "summary": "Quyết định xác nhận tiếp tục hiệu lực của Thông tư số 35/2015/TT-NHNN về chế độ báo cáo thống kê áp dụng đối với tổ chức tín dụng và chi nhánh ngân hàng nước ngoài, sau các lần sửa đổi, bổ sung bởi Thông tư số 11/2018/TT-NHNN và Thông tư số 41/2026/TT-NHNN.",
+    "changes": "Không thiết lập chế độ báo cáo mới theo nội dung được công bố; điểm chính là xác nhận việc tiếp tục áp dụng văn bản hiện hành đối với tổ chức tín dụng và chi nhánh ngân hàng nước ngoài.",
+    "timeline": "Ban hành ngày 2026-11-20; có hiệu lực từ 2026-11-20; được đăng Công báo số 647 ngày 2026-12-18.",
+    "implications": "Các ngân hàng và chi nhánh ngân hàng nước ngoài tiếp tục thực hiện chế độ báo cáo thống kê theo Thông tư số 35/2015/TT-NHNN và các văn bản sửa đổi liên quan. Bộ phận tuân thủ, pháp chế và báo cáo cần duy trì việc cập nhật biểu mẫu, quy trình kiểm soát dữ liệu và thời hạn gửi báo cáo.",
+    "documentUrl": "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/ngan-hang-nha-nuoc-viet-nam-c7.htm",
+    "sources": [
+      {
+        "title": "Cổng Công báo điện tử - Văn bản ban hành bởi Ngân hàng Nhà nước Việt Nam",
+        "url": "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/ngan-hang-nha-nuoc-viet-nam-c7.htm"
+      },
+      {
+        "title": "Công báo số 647 ngày 18/12/2026",
+        "url": "https://congbao.chinhphu.vn/cong-bao/cong-bao-so-647-ngay-18-12-2026-47677.htm"
+      }
+    ],
+    "updatedAt": "2026-12-19T08:00:03.863922+07:00"
+  },
+  {
+    "title": "Văn bản hợp nhất Thông tư quy định mức thu, chế độ thu, nộp lệ phí cấp giấy phép thành lập và hoạt động của tổ chức tín dụng và một số tổ chức hoạt động ngân hàng",
+    "number": "70/2026/VBHN-TT-BTC",
+    "type": "Văn bản hợp nhất",
+    "status": "Sửa đổi, bổ sung",
+    "category": "Tuân thủ và cấp phép",
+    "issuer": "Bộ Tài chính",
+    "publishedDate": "2026-12-18",
+    "issuedDate": "2026-12-16",
+    "effectiveDate": "",
+    "summary": "Hợp nhất quy định về mức thu, chế độ thu, nộp lệ phí cấp giấy phép thành lập và hoạt động của ngân hàng, tổ chức tín dụng phi ngân hàng, tổ chức tài chính vi mô, quỹ tín dụng nhân dân, chi nhánh ngân hàng nước ngoài, văn phòng đại diện của tổ chức tín dụng nước ngoài và hoạt động cung ứng dịch vụ trung gian thanh toán.",
+    "changes": "Văn bản hợp nhất tích hợp các sửa đổi tại Thông tư số 177/2026/TT-BTC ngày 2026-12-10. Theo nội dung công bố, một số quy định về khai, nộp lệ phí được sửa đổi và có hiệu lực từ 2027-02-01.",
+    "timeline": "Văn bản hợp nhất ban hành ngày 2026-12-16; đăng Công báo số 646-VBHN ngày 2026-12-18; phần sửa đổi theo Thông tư số 177/2026/TT-BTC có hiệu lực từ 2027-02-01.",
+    "implications": "Các ngân hàng và tổ chức tín dụng cần rà soát quy trình cấp mới, cấp đổi giấy phép và hồ sơ liên quan; cập nhật trách nhiệm nộp lệ phí, phương thức kê khai và thời điểm áp dụng quy định sửa đổi từ ngày 2027-02-01. Đây là yêu cầu tuân thủ hành chính, không phải thay đổi về khẩu vị hoặc khung quản trị rủi ro.",
+    "documentUrl": "",
+    "sources": [
+      {
+        "title": "Công báo số 646-VBHN ngày 18/12/2026",
+        "url": "https://congbao.chinhphu.vn/cong-bao/cong-bao-so-646-vbhn-ngay-18-12-2026-47691.htm"
+      }
+    ],
+    "updatedAt": "2026-12-19T08:00:03.863987+07:00"
+  },
+  {
     "title": "Thông tư số 58/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 27/2025/TT-NHNN ngày 15 tháng 9 năm 2025 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn thực hiện một số điều của Luật Phòng, chống rửa tiền",
     "number": "58/2026/TT-NHNN",
     "type": "Thông tư",
@@ -21,29 +98,6 @@
       }
     ],
     "updatedAt": "2026-12-18T08:00:09.113668+07:00"
-  },
-  {
-    "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài",
-    "number": "432/2026/NĐ-CP",
-    "type": "Nghị định",
-    "status": "Sửa đổi, bổ sung",
-    "category": "Rủi ro hoạt động/An toàn kho quỹ",
-    "issuer": "Chính phủ",
-    "publishedDate": "2026-12-14",
-    "issuedDate": "2026-12-01",
-    "effectiveDate": "2026-12-01",
-    "summary": "Sửa đổi quy định về quản lý quỹ dự trữ phát hành, quỹ nghiệp vụ phát hành, kho tiền và việc bảo quản tiền, tài sản quý, giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài.",
-    "changes": "Bổ sung và điều chỉnh phạm vi các kho tiền Trung ương, kho tiền Sở Giao dịch và kho tiền Ngân hàng Nhà nước Khu vực; mở rộng các tuyến điều chuyển giữa các kho tiền; thay thế cụm từ liên quan đến Ngân hàng Nhà nước chi nhánh tỉnh, thành phố bằng Ngân hàng Nhà nước Khu vực; bãi bỏ một khoản tại Điều 28 của Nghị định số 40/2012/NĐ-CP.",
-    "timeline": "Ban hành ngày 2026-12-01, có hiệu lực cùng ngày và được đăng Công báo số 640 ngày 2026-12-14.",
-    "implications": "Tổ chức tín dụng và chi nhánh ngân hàng nước ngoài cần rà soát quy trình quản lý, bảo quản và vận chuyển tiền, tài sản quý, giấy tờ có giá; cập nhật phân công trách nhiệm, kiểm soát truy cập kho tiền, kiểm soát điều chuyển và hồ sơ kiểm kê phù hợp với mô hình Ngân hàng Nhà nước Khu vực.",
-    "documentUrl": "",
-    "sources": [
-      {
-        "title": "Công báo điện tử - thông tin Nghị định số 432/2026/NĐ-CP",
-        "url": "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/trang-1.htm"
-      }
-    ],
-    "updatedAt": "2026-12-16T12:06:00.204795+07:00"
   },
   {
     "title": "Quyết định về việc đính chính Thông tư số 54/2026/TT-NHNN ngày 30 tháng 9 năm 2026 quy định về việc mua, bán và xử lý nợ xấu của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam",
