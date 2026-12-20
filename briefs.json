@@ -768,5 +768,90 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-19T07:59:31+07:00"
+  },
+  {
+    "date": "2026-12-20",
+    "summary": "Rủi ro trọng yếu trong ngày tập trung ở áp lực tỷ giá và chi phí vốn ngoại tệ khi USD tiếp tục mạnh lên trong bối cảnh chính sách tiền tệ quốc tế phân hóa; đồng thời, các đề xuất cải tổ tổ chức tín dụng hợp tác và chuẩn bị cơ chế CCP mở ra yêu cầu mới về quản trị, thanh khoản, công nghệ và năng lực hỗ trợ thị trường. Một vụ án huy động vốn quy mô rất lớn trong lĩnh vực bất động sản tiếp tục cho thấy rủi ro gian lận, rửa tiền và chất lượng tài sản bảo đảm cần được kiểm soát chặt hơn. Chưa ghi nhận trong phạm vi nguồn cho phép một quyết định điều hành mới có khả năng làm thay đổi ngay trạng thái thanh khoản hoặc lãi suất toàn hệ thống.",
+    "coverage": "Rà soát các nguồn công khai được phép trong khoảng 19/12/2026 07:10 đến 20/12/2026 07:10 (GMT+7). Phần lớn bài phù hợp được đăng ngày 19/12/2026; chưa ghi nhận bài có nội dung trọng yếu mới đăng trong sáng 20/12/2026. Một số bài là phân tích hoặc đề xuất chính sách, chưa phải quyết định có hiệu lực. Không sử dụng thông tin mật, không suy diễn theo ngân hàng cụ thể. Các bài cùng sự kiện được gộp để tránh lặp.",
+    "events": [
+      {
+        "title": "USD tăng tuần thứ tám liên tiếp, BoJ nâng lãi suất và phát tín hiệu tiếp tục thắt chặt",
+        "published": "2026-12-19",
+        "eventDate": "2026-12-18",
+        "category": "Thị trường",
+        "severity": "Cao",
+        "facts": "BoJ nâng lãi suất chính sách lên khoảng 1,5%, có hiệu lực từ 21/12/2026, trong khi USD Index tăng tuần thứ tám liên tiếp và lợi suất trái phiếu Chính phủ Mỹ tiếp tục ở mức cao. Chênh lệch lợi suất và định hướng chính sách giữa các nền kinh tế lớn vẫn tạo lợi thế cho USD.",
+        "impact": "Áp lực lên tỷ giá VND, chi phí huy động và nghĩa vụ ngoại tệ của doanh nghiệp có thể kéo dài, làm thu hẹp dư địa nới lỏng tiền tệ và gây biến động giá trị các trạng thái ngoại hối, trái phiếu hoặc tài sản định giá bằng USD của ngân hàng. Doanh nghiệp nhập khẩu, vay ngoại tệ hoặc có dòng tiền phụ thuộc thị trường quốc tế có thể chịu thêm sức ép trả nợ.",
+        "watch": "Theo dõi diễn biến USD/VND, chênh lệch lãi suất VND-USD, động thái của Fed và BoJ, nhu cầu ngoại tệ cuối năm, cũng như mức độ chuyển dịch sang tiền gửi kỳ hạn dài.",
+        "reason": "Tác động xuyên biên giới, ảnh hưởng đồng thời đến tỷ giá, thanh khoản ngoại tệ, chi phí vốn và chất lượng tín dụng doanh nghiệp.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/usd-tang-tam-tuan-lien-tiep-dong-yen-van-yeu-du-boj-nang-lai-suat-192423.html"
+          },
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/boj-nang-lai-suat-can-bang-giua-lam-phat-va-tang-truong-192410.html"
+          }
+        ]
+      },
+      {
+        "title": "NHNN đề xuất luật riêng cho Ngân hàng Hợp tác xã và quỹ tín dụng nhân dân",
+        "published": "2026-12-19",
+        "eventDate": "2026-12-19",
+        "category": "Pháp lý / Tuân thủ",
+        "severity": "Trung bình",
+        "facts": "NHNN đề xuất Luật Tổ chức tín dụng hợp tác với các nội dung về sắp xếp địa bàn hoạt động, giới hạn cho vay một khách hàng, tăng vai trò đầu mối của Ngân hàng Hợp tác xã, cơ chế hỗ trợ thanh khoản, xử lý tổ chức yếu kém và bảo vệ người gửi tiền. Đây mới là dự thảo chính sách, chưa phải quy định có hiệu lực.",
+        "impact": "Nếu được triển khai, khung pháp lý mới có thể làm thay đổi mô hình quản trị, giới hạn tập trung tín dụng, cơ chế giám sát và phương thức hỗ trợ thanh khoản của khu vực tín dụng hợp tác. Trong giai đoạn chuyển tiếp, có thể phát sinh chi phí tuân thủ, nhu cầu tái cơ cấu và yêu cầu củng cố vốn, công nghệ, kiểm soát nội bộ.",
+        "watch": "Theo dõi nội dung dự thảo chính thức, lộ trình trình Chính phủ và Quốc hội, tiêu chí sắp xếp hoặc can thiệp bắt buộc, cũng như cơ chế phối hợp giữa Ngân hàng Hợp tác xã, Quỹ bảo toàn và bảo hiểm tiền gửi.",
+        "reason": "Đề xuất có phạm vi tác động đến một bộ phận quan trọng của mạng lưới tín dụng nông thôn và liên quan trực tiếp đến an toàn hệ thống, thanh khoản và bảo vệ người gửi tiền.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/de-xuat-xay-dung-luat-rieng-cho-ngan-hang-hop-tac-xa-va-quy-tin-dung-nhan-dan-192418.html"
+          }
+        ]
+      },
+      {
+        "title": "Chuẩn bị triển khai CCP cho thị trường chứng khoán, đặt ra yêu cầu thanh khoản dự phòng đối với ngân hàng",
+        "published": "2026-12-19",
+        "eventDate": "2026-12-18",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "VSDC và các ngân hàng thanh toán đang chuẩn bị cho cơ chế đối tác bù trừ trung tâm dự kiến triển khai trong năm 2027. Các nội dung được nêu gồm yêu cầu về hệ thống công nghệ, quy trình ký quỹ, cơ chế cung ứng thanh khoản dự phòng và khả năng cấp hạn mức cho đơn vị thực hiện chức năng CCP.",
+        "impact": "CCP có thể nâng cao an toàn và hiệu quả thanh toán, nhưng cũng làm tăng yêu cầu về vốn lưu động, hạn mức tín dụng, quản trị tài sản bảo đảm, kết nối hệ thống và xử lý tình huống thành viên bù trừ mất khả năng thanh toán. Nếu thiết kế hoặc kiểm thử chưa đầy đủ, rủi ro vận hành và rủi ro thanh khoản có thể lan truyền giữa thị trường chứng khoán và ngân hàng thanh toán.",
+        "watch": "Theo dõi quy chế nghiệp vụ, tiêu chuẩn kỹ thuật, cơ chế phân bổ tổn thất, quy mô quỹ default fund, hạn mức thanh khoản dự phòng và kết quả kiểm thử liên thông.",
+        "reason": "Đây là thay đổi hạ tầng thị trường có khả năng mở rộng vai trò của ngân hàng trong thanh toán, lưu ký và hỗ trợ thanh khoản cho thị trường vốn.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/thi-truong-chung-khoan-viet-nam-se-thay-doi-the-nao-khi-trien-khai-ccp-trong-nam-2027-192406.html"
+          },
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/thu-thach-cho-dong-von-chung-khoan-tu-dau-moc-nang-hang-post1155585.vnp"
+          }
+        ]
+      },
+      {
+        "title": "Viện kiểm sát nêu căn cứ xác định vụ Nhật Nam huy động hơn 9.113 tỷ đồng, số tiền bị chiếm đoạt gần 5.000 tỷ đồng",
+        "published": "2026-12-19",
+        "eventDate": "2026-12-19",
+        "category": "Tín dụng",
+        "severity": "Trung bình",
+        "facts": "Tại phiên tranh luận, đại diện Viện kiểm sát cho rằng có đủ căn cứ xác định Công ty Nhật Nam đã huy động hơn 9.113 tỷ đồng, trong đó gần 4.968 tỷ đồng bị chiếm đoạt; dòng tiền được cho là đã chuyển qua nhiều tài khoản cá nhân, tài khoản trung gian và được sử dụng cho nhiều mục đích. Đây là quan điểm của cơ quan công tố tại phiên tòa, chưa phải bản án có hiệu lực.",
+        "impact": "Vụ việc tiếp tục cảnh báo rủi ro gian lận trong huy động vốn, sử dụng tài sản bất động sản làm cơ sở tạo niềm tin, dòng tiền qua nhiều tài khoản và nguy cơ rửa tiền. Đối với ngân hàng, hàm ý chính là phải nâng chất lượng thẩm định dòng tiền, xác minh chủ sở hữu hưởng lợi, kiểm tra tính thực chất của tài sản bảo đảm và tăng cường giám sát giao dịch bất thường trong các hệ sinh thái bất động sản.",
+        "watch": "Theo dõi phán quyết dự kiến ngày 25/12/2026, khả năng thu hồi tài sản, các điều tra tách riêng đối với dòng tiền hoa hồng và mức độ liên quan của các tổ chức trung gian tài chính nếu có thông tin chính thức mới.",
+        "reason": "Quy mô huy động và số lượng người bị hại lớn, liên quan đồng thời đến rủi ro tín dụng, phòng chống rửa tiền, gian lận tài chính và danh tiếng của hệ thống tài chính.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/vu-cong-ty-nhat-nam-vien-kiem-sat-khang-dinh-co-can-cu-xac-dinh-so-tien-chiem-doat-gan-5000-ty-dong-post1155640.vnp"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-20T07:59:21+07:00"
   }
 ]
