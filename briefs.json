@@ -853,5 +853,65 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-20T07:59:21+07:00"
+  },
+  {
+    "date": "2026-12-21",
+    "summary": "Thanh khoản ngắn hạn của hệ thống có dấu hiệu cải thiện rõ hơn, nhưng cấu trúc nguồn vốn và khả năng đáp ứng các yêu cầu thanh khoản trung-dài hạn vẫn cần được theo dõi. Áp lực tỷ giá, chi phí vốn và chất lượng tín dụng chưa được loại bỏ; việc tháo gỡ dự án bất động sản có thể hỗ trợ dòng tiền và xử lý tài sản bảo đảm, nhưng hiệu quả thực tế cần thêm thời gian kiểm chứng.",
+    "coverage": "Rà soát các nguồn được phép trong khoảng 2026-12-20T07:10:00+07:00 đến 2026-12-21T07:10:00+07:00. Ghi nhận được một số bài đăng ngày 20/12/2026 có liên quan trực tiếp đến thanh khoản, lãi suất và bất động sản. Chưa ghi nhận thêm thông báo chính thức mới trong khung giờ này về thay đổi lớn đối với chính sách tiền tệ, an toàn vốn, thuế quan hoặc xử lý tổ chức tín dụng yếu kém. Một số dữ liệu là tổng hợp hoặc nhận định chuyên gia trên báo ngành, chưa thay thế cho số liệu giám sát chính thức.",
+    "events": [
+      {
+        "title": "Lãi suất liên ngân hàng giảm mạnh, cho thấy điều kiện thanh khoản ngắn hạn thuận lợi hơn",
+        "published": "2026-12-20",
+        "eventDate": "2026-12-20",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Theo Thời báo Ngân hàng, lãi suất VND qua đêm tính đến phiên 17/12 giảm xuống 2,16%/năm, còn kỳ hạn một tuần và hai tuần lần lượt ở mức 3,05% và 3,35%/năm. NHNN tiếp tục sử dụng nghiệp vụ hoán đổi USD/VND, với quy mô tối đa 1 tỷ USD và kỳ hạn 63 ngày, có thể cung ứng khoảng 24.465 tỷ đồng cho hệ thống nếu thực hiện đầy đủ.",
+        "impact": "Điều kiện vốn ngắn hạn thuận lợi hơn có thể làm giảm rủi ro căng thẳng thanh khoản cuối năm, hỗ trợ khả năng đáp ứng nhu cầu thanh toán và giải ngân. Tuy nhiên, mức giảm mạnh ở kỳ hạn ngắn chưa phản ánh đầy đủ rủi ro kỳ hạn dài; chênh lệch giữa các kỳ hạn và sự phụ thuộc vào công cụ hỗ trợ của NHNN vẫn cần được giám sát.",
+        "watch": "Theo dõi diễn biến lãi suất kỳ hạn một đến ba tháng, quy mô và tần suất các nghiệp vụ hỗ trợ thanh khoản của NHNN, cũng như khả năng duy trì nguồn vốn sau thời điểm nhu cầu thanh toán cuối năm đi qua.",
+        "reason": "Đây là tín hiệu có phạm vi toàn hệ thống, tác động trực tiếp đến chi phí vốn, khả năng cân đối thanh khoản và dư địa mở rộng tín dụng trong giai đoạn cuối năm.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/lai-suat-lien-ngan-hang-giam-manh-them-nhieu-ngan-hang-ha-lai-suat-huy-dong-192444.html"
+          }
+        ]
+      },
+      {
+        "title": "Tiền gửi Kho bạc Nhà nước tiếp tục là bộ đệm đáng kể cho thanh khoản ngân hàng",
+        "published": "2026-12-20",
+        "eventDate": "2026-12-20",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Bài viết trên Thời báo Ngân hàng cho biết số dư tiền gửi có kỳ hạn của Kho bạc Nhà nước tại các ngân hàng thương mại đến cuối tháng 9/2026 khoảng 653.000 tỷ đồng, tăng hơn 50% so với tháng 12/2025. Bài viết cũng đề cập cơ chế gắn việc nới giới hạn LDR với việc đáp ứng đồng thời các tỷ lệ LCR và NSFR từ 100% trở lên theo Thông tư 50/2026/TT-NHNN.",
+        "impact": "Nguồn tiền gửi Kho bạc quy mô lớn có thể hỗ trợ thanh khoản và giảm áp lực huy động trên thị trường trong ngắn hạn. Ngược lại, mức độ tập trung vào nguồn vốn có tính chất tổ chức và khả năng rút hoặc điều chuyển theo nhu cầu ngân quỹ Nhà nước có thể tạo rủi ro biến động nếu ngân hàng sử dụng nguồn này để tài trợ cho tài sản dài hạn.",
+        "watch": "Theo dõi tính ổn định và kỳ hạn thực tế của tiền gửi Kho bạc, mức độ phụ thuộc của từng nhóm ngân hàng vào nguồn vốn này, cũng như việc triển khai các yêu cầu LCR, NSFR và LDR trong thực tế.",
+        "reason": "Sự kiện liên quan đến một nguồn vốn có quy mô rất lớn và có thể ảnh hưởng đồng thời đến thanh khoản, quản trị tài sản-nợ và khả năng mở rộng tín dụng của hệ thống.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/can-bang-dieu-hanh-ngan-quy-va-quan-tri-thanh-khoan-ngan-hang-192374.html"
+          }
+        ]
+      },
+      {
+        "title": "Tiến độ tháo gỡ các dự án bất động sản tồn đọng có thể hỗ trợ dòng tiền và xử lý tài sản bảo đảm",
+        "published": "2026-12-20",
+        "eventDate": "2026-12-20",
+        "category": "Tín dụng",
+        "severity": "Trung bình",
+        "facts": "Nhân Dân đưa tin Thành phố Hồ Chí Minh đã hoàn tất tháo gỡ khó khăn, vướng mắc cho 909 trong tổng số 1.338 công trình, dự án tồn đọng, tương đương 67,93%. Thành phố đang tiếp tục xử lý các dự án liên quan đến pháp lý đất đai, lựa chọn chủ đầu tư mới và khơi thông nguồn lực đầu tư.",
+        "impact": "Nếu được triển khai thực chất, việc tháo gỡ pháp lý có thể cải thiện khả năng bán hàng, thu hồi vốn và trả nợ của doanh nghiệp bất động sản, qua đó hỗ trợ chất lượng tín dụng và khả năng xử lý tài sản bảo đảm của ngân hàng. Tác động giảm rủi ro chưa chắc chắn vì nhiều dự án vẫn phụ thuộc vào năng lực tài chính, nhu cầu thị trường và tiến độ thực hiện nghĩa vụ pháp lý.",
+        "watch": "Theo dõi số dự án thực sự được tái khởi động, tốc độ tạo dòng tiền, khả năng hoàn thành nghĩa vụ đất đai và mức độ cải thiện thanh khoản của tài sản bảo đảm liên quan đến các khoản vay bất động sản.",
+        "reason": "Bất động sản là khu vực có liên hệ lớn với tín dụng ngân hàng, trái phiếu doanh nghiệp và tài sản bảo đảm; tiến độ xử lý pháp lý có thể tạo tác động lan tỏa đến chất lượng tài sản và tốc độ thu hồi nợ.",
+        "sources": [
+          {
+            "name": "Nhân Dân",
+            "url": "https://nhandan.vn/quyet-liet-go-kho-khoi-thong-nguon-luc-phat-trien-post1011943.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-21T08:31:53+07:00"
   }
 ]
