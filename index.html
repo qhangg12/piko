@@ -1221,5 +1221,312 @@ if (Array.isArray(data.sources) && data.sources.length) {
 })();
 </script>
 
+
+<style>
+.piko-reactions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(128,128,128,.16);
+}
+
+.piko-reactions .piko-reaction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 10px;
+  min-width: 48px;
+  border: 1px solid rgba(128,128,128,.25);
+  border-radius: 20px;
+  background: rgba(128,128,128,.07);
+  color: inherit;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background .2s, border-color .2s;
+}
+
+.piko-reactions .piko-reaction:hover {
+  border-color: #3aada5;
+  background: rgba(58,173,165,.13);
+}
+
+.piko-reactions .piko-reaction.active {
+  border-color: #3aada5;
+  background: rgba(58,173,165,.20);
+}
+
+.piko-reactions .piko-reaction:disabled {
+  opacity: .55;
+  cursor: default;
+}
+
+.piko-reactions .piko-reaction-emoji {
+  font-size: 16px;
+}
+
+.piko-reactions .piko-reaction-status {
+  font-size: 11px;
+  opacity: .7;
+}
+
+@media print {
+  .piko-reactions { display: none !important; }
+}
+</style>
+
+<script>
+(() => {
+  const API = "https://piko-reactions.quynhhang-94.workers.dev";
+
+  const TYPES = [
+    ["like", "👍", "Hữu ích"],
+    ["love", "❤️", "Yêu thích"],
+    ["wow", "😮", "Bất ngờ"],
+    ["concern", "😟", "Lo ngại"],
+    ["fire", "🔥", "Đáng chú ý"]
+  ];
+
+  let visitor;
+
+  try {
+    visitor = localStorage.getItem("piko_reaction_visitor");
+
+    if (!visitor) {
+      visitor = crypto.randomUUID();
+      localStorage.setItem("piko_reaction_visitor", visitor);
+    }
+  } catch {
+    return;
+  }
+
+  const cache = new Map();
+  const errors = new Map();
+  const pending = new Set();
+
+  let queue = Promise.resolve();
+  let timer;
+
+  function enqueue(task) {
+    queue = queue.then(task).catch(console.warn);
+  }
+
+  async function articleId(value) {
+    const bytes = new TextEncoder().encode(value);
+    const hash = await crypto.subtle.digest("SHA-256", bytes);
+
+    return Array.from(new Uint8Array(hash))
+      .map(n => n.toString(16).padStart(2, "0"))
+      .join("");
+  }
+
+  async function api(path, body) {
+    const response = await fetch(API + path, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        visitor_id: visitor,
+        ...body
+      })
+    });
+
+    if (!response.ok) {
+      throw new Error("Reaction API: " + response.status);
+    }
+
+    return response.json();
+  }
+
+  function rows() {
+    return [...document.querySelectorAll(
+      ".piko-reactions[data-article-id]"
+    )];
+  }
+
+  function paint() {
+    for (const row of rows()) {
+      const id = row.dataset.articleId;
+      const item = cache.get(id);
+
+      for (const button of row.querySelectorAll("button")) {
+        const type = button.dataset.reaction;
+        const active = item?.mine === type;
+
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
+        button.disabled = !item || pending.has(id);
+
+        button.querySelector(".piko-count").textContent =
+          item ? (item.counts[type] ?? 0) : "–";
+      }
+
+      row.querySelector(".piko-reaction-status").textContent =
+        errors.get(id) || "";
+    }
+  }
+
+  function refresh() {
+    enqueue(async () => {
+      const ids = [...new Set(
+        rows().map(row => row.dataset.articleId)
+      )];
+
+      for (let i = 0; i < ids.length; i += 50) {
+        const batch = ids.slice(i, i + 50);
+
+        try {
+          const data = await api("/read", {
+            article_ids: batch
+          });
+
+          for (const item of data.items) {
+            cache.set(item.article_id, item);
+            errors.delete(item.article_id);
+          }
+        } catch {
+          for (const id of batch) {
+            errors.set(id, "Chưa thể đồng bộ reactions");
+          }
+        }
+      }
+
+      paint();
+    });
+  }
+
+  function vote(id, type) {
+    if (pending.has(id) || !cache.has(id)) return;
+
+    pending.add(id);
+    paint();
+
+    enqueue(async () => {
+      try {
+        const reaction =
+          cache.get(id).mine === type ? null : type;
+
+        const data = await api("/vote", {
+          article_id: id,
+          reaction
+        });
+
+        for (const item of data.items) {
+          cache.set(item.article_id, item);
+        }
+
+        errors.delete(id);
+
+      } catch {
+        errors.set(id, "Chưa lưu được. Vui lòng thử lại.");
+      } finally {
+        pending.delete(id);
+        paint();
+      }
+    });
+  }
+
+  async function scan() {
+    const cards = document.querySelectorAll(
+      "#events article.event, #savedEvents article.event"
+    );
+
+    let added = false;
+
+    for (const card of cards) {
+      if (card.querySelector(".piko-reactions")) continue;
+
+      const save = card.querySelector("[data-save]");
+      if (!save?.dataset.save) continue;
+
+      const row = document.createElement("div");
+      row.className = "piko-reactions";
+      card.appendChild(row);
+
+      try {
+        const id = await articleId(save.dataset.save);
+
+        row.dataset.articleId = id;
+
+        for (const [type, emoji, label] of TYPES) {
+          const button = document.createElement("button");
+
+          button.type = "button";
+          button.className = "piko-reaction";
+          button.dataset.reaction = type;
+          button.title = label;
+          button.setAttribute("aria-label", label);
+          button.disabled = true;
+
+          button.innerHTML =
+            `<span class="piko-reaction-emoji">${emoji}</span>` +
+            `<span class="piko-count">–</span>`;
+
+          button.addEventListener("click", event => {
+            event.stopPropagation();
+            vote(id, type);
+          });
+
+          row.appendChild(button);
+        }
+
+        const status = document.createElement("span");
+        status.className = "piko-reaction-status";
+        status.setAttribute("aria-live", "polite");
+        row.appendChild(status);
+
+        added = true;
+
+      } catch {
+        row.remove();
+      }
+    }
+
+    if (added) {
+      paint();
+      refresh();
+    }
+  }
+
+  function scheduleScan() {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      scan().catch(console.warn);
+    }, 100);
+  }
+
+  function start() {
+    const observer = new MutationObserver(scheduleScan);
+
+    for (const id of ["events", "savedEvents"]) {
+      const target = document.getElementById(id);
+
+      if (target) {
+        observer.observe(target, { childList: true });
+      }
+    }
+
+    scheduleScan();
+
+    setInterval(() => {
+      if (!document.hidden) refresh();
+    }, 120000);
+
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) refresh();
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+})();
+</script>  
+  
 </body>
 </html>
