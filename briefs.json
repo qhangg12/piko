@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-23",
+    "summary": "Chưa có thông tin đáp ứng tiêu chí lựa chọn và kiểm chứng trong kỳ rà soát.",
+    "coverage": "Không có sự kiện đủ điều kiện xuất bản.",
+    "status": "no_verified_events",
+    "events": [],
+    "origin": "archive"
+  },
+  {
     "date": "2026-12-08",
     "summary": "Một vụ lừa đảo giả danh cơ quan công an được ngăn chặn nhờ phối hợp giữa ngân hàng và công an địa phương.",
     "events": [
