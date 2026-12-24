@@ -62,9 +62,11 @@ def parse(response,day,known):
         if title in titles:continue
         titles.add(title); seen.update(canonical(s['url']) for s in links)
         e['sources']=links;out.append(e)
-    if b['events'] and not out:
-        raise ValueError('No valid events remaining')
-    if len(out) < len(b['events']):
+    if not out:
+        b['status'] = 'no_verified_events'
+        b['summary'] = 'Chưa có thông tin đáp ứng tiêu chí lựa chọn và kiểm chứng trong kỳ rà soát.'
+        b['coverage'] = 'Không có sự kiện đủ điều kiện xuất bản.'
+        elif len(out) < len(b['events']):
         b['summary'] = 'Các diễn biến cần theo dõi: ' + '; '.join(e['title'] for e in out) + '.'
         b['coverage'] = 'Một số sự kiện đã được loại bỏ do không đáp ứng tiêu chí kiểm chứng hoặc trùng lặp.'
     b['events']=out
