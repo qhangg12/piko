@@ -1224,52 +1224,103 @@ if (Array.isArray(data.sources) && data.sources.length) {
 
 <style>
 .piko-reactions {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 7px;
-  margin-top: 15px;
-  padding-top: 12px;
-  border-top: 1px solid rgba(128,128,128,.16);
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
-.piko-reactions .piko-reaction {
+.piko-reaction-picker {
+  position: relative;
+  display: inline-flex;
+}
+
+.piko-reaction-trigger {
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.piko-reaction-trigger.active {
+  color: #3aada5;
+  border-color: #3aada5;
+}
+
+.piko-reaction-menu {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  z-index: 100;
+  gap: 3px;
+  padding: 7px;
+  background: #25292e;
+  border: 1px solid #41464c;
+  border-radius: 30px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.35);
+  white-space: nowrap;
+}
+
+.piko-reaction-picker.open .piko-reaction-menu {
+  display: flex;
+}
+
+.piko-reactions .piko-reaction-choice {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  padding: 5px 10px;
-  min-width: 48px;
-  border: 1px solid rgba(128,128,128,.25);
-  border-radius: 20px;
-  background: rgba(128,128,128,.07);
-  color: inherit;
-  font-family: inherit;
-  font-size: 13px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  font-size: 23px;
   cursor: pointer;
-  transition: background .2s, border-color .2s;
+  transition: transform .15s, background .15s;
 }
 
-.piko-reactions .piko-reaction:hover {
-  border-color: #3aada5;
+.piko-reactions .piko-reaction-choice:hover {
+  transform: translateY(-3px) scale(1.18);
   background: rgba(58,173,165,.13);
 }
 
-.piko-reactions .piko-reaction.active {
+.piko-reactions .piko-reaction-choice.active {
   border-color: #3aada5;
   background: rgba(58,173,165,.20);
 }
 
-.piko-reactions .piko-reaction:disabled {
-  opacity: .55;
+.piko-reactions .piko-reaction-choice:disabled {
+  opacity: .45;
   cursor: default;
 }
 
-.piko-reactions .piko-reaction-emoji {
-  font-size: 16px;
+.piko-reaction-summary {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
-.piko-reactions .piko-reaction-status {
+.piko-reaction-summary:empty,
+.piko-reaction-status:empty {
+  display: none;
+}
+
+.piko-reaction-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 7px;
+  border: 1px solid rgba(128,128,128,.22);
+  border-radius: 20px;
+  font-size: 12px;
+  color: inherit;
+}
+
+.piko-reaction-status {
   font-size: 11px;
   opacity: .7;
 }
@@ -1281,7 +1332,8 @@ if (Array.isArray(data.sources) && data.sources.length) {
 
 <script>
 (() => {
-  const API = "https://piko-reactions.quynhhang-94.workers.dev";
+  const API =
+    "https://piko-reactions.quynhhang-94.workers.dev";
 
   const TYPES = [
     ["like", "👍", "Hữu ích"],
@@ -1347,21 +1399,78 @@ if (Array.isArray(data.sources) && data.sources.length) {
     )];
   }
 
+  function closePicker(picker) {
+    picker.classList.remove("open");
+    picker.querySelector(".piko-reaction-trigger")
+      .setAttribute("aria-expanded", "false");
+  }
+
+  function openPicker(picker) {
+    document.querySelectorAll(".piko-reaction-picker.open")
+      .forEach(other => {
+        if (other !== picker) closePicker(other);
+      });
+
+    picker.classList.add("open");
+
+    picker.querySelector(".piko-reaction-trigger")
+      .setAttribute("aria-expanded", "true");
+
+    const menu = picker.querySelector(".piko-reaction-menu");
+
+    menu.style.transform = "";
+    const rect = menu.getBoundingClientRect();
+    const card = picker.closest("article");
+    const bounds = card?.getBoundingClientRect();
+
+    const left = Math.max(8, (bounds?.left ?? 0) + 8);
+    const right = Math.min(
+      window.innerWidth - 8,
+      (bounds?.right ?? window.innerWidth) - 8
+    );
+
+    let shift = 0;
+
+    if (rect.right > right) shift = right - rect.right;
+    if (rect.left + shift < left) shift = left - rect.left;
+
+    menu.style.transform = `translateX(${shift}px)`;
+  }
+
   function paint() {
     for (const row of rows()) {
       const id = row.dataset.articleId;
       const item = cache.get(id);
 
-      for (const button of row.querySelectorAll("button")) {
-        const type = button.dataset.reaction;
-        const active = item?.mine === type;
+      for (const button of row.querySelectorAll(
+        "[data-reaction]"
+      )) {
+        const active = item?.mine === button.dataset.reaction;
 
         button.classList.toggle("active", active);
         button.setAttribute("aria-pressed", String(active));
         button.disabled = !item || pending.has(id);
+      }
 
-        button.querySelector(".piko-count").textContent =
-          item ? (item.counts[type] ?? 0) : "–";
+      const trigger = row.querySelector(".piko-reaction-trigger");
+      trigger.classList.toggle("active", !!item?.mine);
+
+      const summary = row.querySelector(".piko-reaction-summary");
+      summary.replaceChildren();
+
+      if (item) {
+        for (const [type, emoji, label] of TYPES) {
+          const count = Number(item.counts[type] || 0);
+
+          if (count <= 0) continue;
+
+          const badge = document.createElement("span");
+          badge.className = "piko-reaction-count";
+          badge.textContent = `${emoji} ${count}`;
+          badge.title = `${label}: ${count}`;
+
+          summary.appendChild(badge);
+        }
       }
 
       row.querySelector(".piko-reaction-status").textContent =
@@ -1444,40 +1553,98 @@ if (Array.isArray(data.sources) && data.sources.length) {
 
       const row = document.createElement("div");
       row.className = "piko-reactions";
-      card.appendChild(row);
+
+      const actions = card.querySelector(".actions");
+      (actions || card).appendChild(row);
 
       try {
         const id = await articleId(save.dataset.save);
 
-        row.dataset.articleId = id;
+        const picker = document.createElement("div");
+        picker.className = "piko-reaction-picker";
+
+        const trigger = document.createElement("button");
+        trigger.type = "button";
+        trigger.className = "piko-reaction-trigger";
+        trigger.textContent = "☺ React";
+        trigger.setAttribute("aria-expanded", "false");
+
+        const menu = document.createElement("div");
+        menu.className = "piko-reaction-menu";
+        menu.setAttribute("role", "group");
+        menu.setAttribute("aria-label", "Chọn reaction");
+
+        picker.append(trigger, menu);
+        row.appendChild(picker);
+
+        picker.addEventListener("pointerenter", event => {
+          if (event.pointerType === "mouse") {
+            openPicker(picker);
+          }
+        });
+
+        picker.addEventListener("pointerleave", event => {
+          if (event.pointerType === "mouse") {
+            closePicker(picker);
+          }
+        });
+
+        trigger.addEventListener("click", event => {
+          event.stopPropagation();
+
+          if (event.pointerType === "mouse") {
+            openPicker(picker);
+          } else if (picker.classList.contains("open")) {
+            closePicker(picker);
+          } else {
+            openPicker(picker);
+          }
+        });
+
+        picker.addEventListener("keydown", event => {
+          if (event.key === "Escape") {
+            closePicker(picker);
+            trigger.focus();
+          }
+        });
+
+        picker.addEventListener("focusout", event => {
+          if (!picker.contains(event.relatedTarget)) {
+            closePicker(picker);
+          }
+        });
 
         for (const [type, emoji, label] of TYPES) {
           const button = document.createElement("button");
 
           button.type = "button";
-          button.className = "piko-reaction";
+          button.className = "piko-reaction-choice";
           button.dataset.reaction = type;
+          button.textContent = emoji;
           button.title = label;
           button.setAttribute("aria-label", label);
           button.disabled = true;
 
-          button.innerHTML =
-            `<span class="piko-reaction-emoji">${emoji}</span>` +
-            `<span class="piko-count">–</span>`;
-
           button.addEventListener("click", event => {
             event.stopPropagation();
+            trigger.focus({ preventScroll: true });
+            closePicker(picker);
             vote(id, type);
           });
 
-          row.appendChild(button);
+          menu.appendChild(button);
         }
+
+        const summary = document.createElement("span");
+        summary.className = "piko-reaction-summary";
+        row.appendChild(summary);
 
         const status = document.createElement("span");
         status.className = "piko-reaction-status";
         status.setAttribute("aria-live", "polite");
         row.appendChild(status);
 
+        row.dataset.articleId = id;
         added = true;
 
       } catch {
@@ -1509,6 +1676,15 @@ if (Array.isArray(data.sources) && data.sources.length) {
       }
     }
 
+    document.addEventListener("pointerdown", event => {
+      document.querySelectorAll(".piko-reaction-picker.open")
+        .forEach(picker => {
+          if (!picker.contains(event.target)) {
+            closePicker(picker);
+          }
+        });
+    });
+
     scheduleScan();
 
     setInterval(() => {
@@ -1526,7 +1702,8 @@ if (Array.isArray(data.sources) && data.sources.length) {
     start();
   }
 })();
-</script>  
+</script>
+
   
 </body>
 </html>
