@@ -66,7 +66,7 @@ def parse(response,day,known):
         b['status'] = 'no_verified_events'
         b['summary'] = 'Chưa có thông tin đáp ứng tiêu chí lựa chọn và kiểm chứng trong kỳ rà soát.'
         b['coverage'] = 'Không có sự kiện đủ điều kiện xuất bản.'
-        elif len(out) < len(b['events']):
+    elif len(out) < len(b['events']):
         b['summary'] = 'Các diễn biến cần theo dõi: ' + '; '.join(e['title'] for e in out) + '.'
         b['coverage'] = 'Một số sự kiện đã được loại bỏ do không đáp ứng tiêu chí kiểm chứng hoặc trùng lặp.'
     b['events']=out
