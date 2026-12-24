@@ -990,5 +990,94 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-22T08:02:44+07:00"
+  },
+  {
+    "date": "2026-12-24",
+    "summary": "Rủi ro trọng yếu của ngành ngân hàng đang tập trung vào áp lực cung ứng vốn và cân đối nguồn vốn khi tín dụng tăng nhanh, trong khi các kênh vốn trung và dài hạn chưa đáp ứng đầy đủ nhu cầu của nền kinh tế. Thanh khoản hệ thống hiện vẫn được hỗ trợ đáng kể bởi các công cụ của Ngân hàng Nhà nước, nhưng dư địa giảm lãi suất trên diện rộng có thể bị hạn chế bởi áp lực tỷ giá, chính sách tiền tệ quốc tế và nhu cầu vốn tăng trong năm 2027. Bất động sản kéo dài khó khăn, bất định địa chính trị và rủi ro an ninh mạng gắn với AI tiếp tục là các nguồn rủi ro lan truyền cần đưa vào kịch bản stress testing.",
+    "coverage": "Rà soát các nguồn được phép trong khoảng 2026-12-23T07:10:00+07:00 đến 2026-12-24T07:10:00+07:00. Chưa ghi nhận bài có thời điểm đăng xác định trong ngày 24/12/2026 phù hợp để bổ sung thành sự kiện riêng; các sự kiện được chọn chủ yếu đăng ngày 23/12/2026. Một số nhận định về bất động sản, địa chính trị và AI là đánh giá của chuyên gia tại diễn đàn, không phải kết luận hay cảnh báo chính thức của cơ quan quản lý. Không sử dụng tin trùng với các sự kiện đã có trong lịch sử nếu không có diễn biến mới trọng yếu.",
+    "events": [
+      {
+        "title": "Chênh lệch tín dụng và huy động gây áp lực lên cân đối nguồn vốn hệ thống",
+        "published": "2026-12-23",
+        "eventDate": "2026-12-23",
+        "category": "Thanh khoản",
+        "severity": "Cao",
+        "facts": "Tại họp báo về hoạt động ngân hàng năm 2026 và nhiệm vụ năm 2027, NHNN cho biết dư nợ tín dụng đạt khoảng 21,5 triệu tỷ đồng, tăng khoảng 15,5% so với cuối năm 2025. Chênh lệch giữa tín dụng và huy động có thời điểm ở mức cao, trong khi thị trường chứng khoán và trái phiếu doanh nghiệp chưa đáp ứng đủ nhu cầu vốn trung và dài hạn. Trong năm 2026, NHNN đã sử dụng OMO, hoán đổi ngoại tệ và tái cấp vốn với quy mô lớn để hỗ trợ thanh khoản.",
+        "impact": "Tốc độ tăng tín dụng cao làm tăng yêu cầu tái tài trợ, rủi ro chênh lệch kỳ hạn và chi phí vốn. Thanh khoản hiện được củng cố nhờ hỗ trợ của NHNN, nhưng mức độ phụ thuộc vào các công cụ điều hành có thể làm giảm dư địa ứng phó nếu nhu cầu vốn tiếp tục tăng hoặc thị trường ngoại hối chịu cú sốc.",
+        "watch": "Theo dõi chênh lệch tăng trưởng tín dụng - huy động, lãi suất liên ngân hàng kỳ hạn dài, quy mô sử dụng OMO và hoán đổi ngoại tệ, cũng như khả năng huy động vốn trung và dài hạn.",
+        "reason": "Đây là tín hiệu có phạm vi toàn hệ thống, liên quan trực tiếp đến thanh khoản, chi phí vốn, khả năng tăng trưởng tín dụng và các tỷ lệ an toàn của ngân hàng.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/chenh-lech-tin-dung-va-huy-dong-co-thoi-diem-o-muc-cao-gay-ap-luc-can-doi-nguon-von-192560.html"
+          }
+        ]
+      },
+      {
+        "title": "Tín dụng tiếp tục được định hướng vào nhà ở xã hội, hạ tầng và các lĩnh vực trọng điểm",
+        "published": "2026-12-23",
+        "eventDate": "2026-12-23",
+        "category": "Tín dụng",
+        "severity": "Trung bình",
+        "facts": "Dư nợ tín dụng toàn nền kinh tế đạt khoảng 21,5 triệu tỷ đồng, còn huy động vốn tăng khoảng 15,62% so với cuối năm 2025. Các chương trình tín dụng cho nhà ở xã hội, hạ tầng điện - giao thông, công nghệ chiến lược và nông, lâm, thủy sản tiếp tục mở rộng. Chương trình nhà ở xã hội có doanh số giải ngân khoảng 23.120 tỷ đồng đến ngày 30/11/2026, tăng 206% so với cuối năm 2025; chương trình hạ tầng, điện, giao thông và công nghệ chiến lược có quy mô định hướng 500.000 tỷ đồng.",
+        "impact": "Định hướng tín dụng vào các lĩnh vực ưu tiên có thể hỗ trợ tăng trưởng và cải thiện chất lượng phân bổ vốn nếu dự án có dòng tiền, pháp lý và tiến độ tốt. Tuy nhiên, việc giải ngân nhanh vào các chương trình quy mô lớn có thể làm gia tăng rủi ro tập trung, rủi ro thực hiện dự án, rủi ro tài sản bảo đảm và áp lực biên lợi nhuận do lãi suất ưu đãi.",
+        "watch": "Theo dõi chất lượng thẩm định dự án, tiến độ giải ngân thực tế, tỷ lệ nợ quá hạn theo chương trình, mức độ tập trung theo ngành và cơ chế phân bổ rủi ro giữa ngân hàng, chủ đầu tư và Nhà nước.",
+        "reason": "Quy mô chương trình lớn và khả năng giải ngân tăng nhanh có thể tạo ảnh hưởng đáng kể đến cơ cấu danh mục tín dụng và chất lượng tài sản của toàn ngành.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/nguon-von-tin-dung-huong-vao-cac-linh-vuc-trong-diem-192573.html"
+          }
+        ]
+      },
+      {
+        "title": "Bất động sản, địa chính trị và AI được nhận diện là ba nguồn rủi ro lan truyền đối với triển vọng 2027",
+        "published": "2026-12-23",
+        "eventDate": "2026-12-23",
+        "category": "Rủi ro mới nổi",
+        "severity": "Trung bình",
+        "facts": "Tại các phân tích về triển vọng kinh tế Việt Nam năm 2027, chuyên gia cảnh báo thị trường bất động sản có thể suy yếu kéo dài hơn dự kiến, tác động lan sang hệ thống tài chính và ngân hàng. Bên cạnh đó, biến động địa chính trị có thể ảnh hưởng đến giá hàng hóa, chuỗi cung ứng, thương mại, tăng trưởng, lạm phát và tỷ giá. Rủi ro an ninh mạng và tác động từ AI được đánh giá có thể mở rộng vượt ra ngoài ngân hàng và công ty chứng khoán.",
+        "impact": "Nếu bất động sản phục hồi chậm, chất lượng tín dụng liên quan đến doanh nghiệp, người mua nhà và tài sản bảo đảm có thể chịu sức ép. Các cú sốc địa chính trị hoặc thương mại có thể làm tăng rủi ro tỷ giá, lạm phát và tín dụng ngành xuất khẩu. Rủi ro AI và an ninh mạng có thể làm tăng tổn thất hoạt động, gian lận và gián đoạn dịch vụ tài chính.",
+        "watch": "Theo dõi giá trị giao dịch và dòng tiền bất động sản, tiến độ xử lý pháp lý dự án, nợ tái cơ cấu, mức độ tập trung tín dụng theo ngành, các sự cố an ninh mạng và việc đưa kịch bản AI vào kiểm thử khả năng chống chịu.",
+        "reason": "Đây là các rủi ro liên ngành có khả năng lan truyền sang chất lượng tài sản, tỷ giá, hoạt động thanh toán và danh tiếng của hệ thống ngân hàng, dù hiện mới ở mức cảnh báo và đánh giá chuyên gia.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/kinh-te-viet-nam-2027-tim-dong-luc-tang-truong-giua-nhieu-bien-so-post1156382.vnp"
+          },
+          {
+            "name": "VnEconomy",
+            "url": "https://vneconomy.vn/viet-nam-buoc-vao-chu-ky-chuyen-dong-moi-cua-dong-von.htm"
+          }
+        ]
+      },
+      {
+        "title": "Bất định về lãi suất, tỷ giá và nhu cầu vốn tiếp tục hạn chế dư địa nới lỏng tiền tệ",
+        "published": "2026-12-23",
+        "eventDate": "2026-12-23",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "Các phân tích về dòng vốn và triển vọng năm 2027 cho rằng nhà đầu tư tiếp tục quan tâm đến ổn định kinh tế vĩ mô, tỷ giá, sức khỏe hệ thống ngân hàng và khả năng kiểm soát nợ xấu. Chi phí vốn trong nước, áp lực lạm phát và biến động chính sách tiền tệ quốc tế có thể ảnh hưởng đến quyết định đầu tư. Đàm phán thương mại Việt Nam - Hoa Kỳ giúp giảm một phần bất định thuế quan, nhưng nhu cầu tại thị trường Hoa Kỳ được dự báo có thể chậm lại trong năm 2027.",
+        "impact": "Áp lực tỷ giá và chi phí vốn có thể khiến NHNN khó giảm lãi suất mạnh mà vẫn bảo đảm ổn định vĩ mô. Đối với ngân hàng, điều này có thể duy trì áp lực lên chi phí huy động, nhu cầu phòng ngừa rủi ro ngoại hối và khả năng trả nợ của doanh nghiệp xuất khẩu nếu cầu bên ngoài suy yếu.",
+        "watch": "Theo dõi diễn biến USD và tỷ giá USD/VND, chênh lệch lãi suất trong - ngoài nước, dòng vốn ngoại, đơn hàng xuất khẩu, rủi ro thanh toán ngoại tệ và chất lượng tín dụng các ngành phụ thuộc thị trường Hoa Kỳ.",
+        "reason": "Các yếu tố này tác động đồng thời đến thanh khoản ngoại tệ, biên lãi ròng, chất lượng tín dụng doanh nghiệp và dư địa điều hành chính sách tiền tệ.",
+        "sources": [
+          {
+            "name": "VnEconomy",
+            "url": "https://vneconomy.vn/thue-quan-khong-phai-yeu-to-chi-phoi-xuat-khau-fdi-va-chung-khoan-viet-nam.htm"
+          },
+          {
+            "name": "VnEconomy",
+            "url": "https://vneconomy.vn/viet-nam-buoc-vao-chu-ky-chuyen-dong-moi-cua-dong-von.htm"
+          },
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/kinh-te-2026-du-bao-2027-giu-nhip-tang-truong-giua-nhung-bat-dinh-toan-cau-post1156430.vnp"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-24T08:11:07+07:00"
   }
 ]
