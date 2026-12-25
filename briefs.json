@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "summary": "Chưa có thông tin đáp ứng tiêu chí lựa chọn và kiểm chứng trong kỳ rà soát.",
-    "coverage": "Không có sự kiện đủ điều kiện xuất bản.",
-    "status": "no_verified_events",
-    "events": [],
-    "origin": "archive"
-  },
-  {
     "date": "2026-12-08",
     "summary": "Một vụ lừa đảo giả danh cơ quan công an được ngăn chặn nhờ phối hợp giữa ngân hàng và công an địa phương.",
     "events": [
@@ -1000,6 +992,14 @@
     "generatedAt": "2026-12-22T08:02:44+07:00"
   },
   {
+    "date": "2026-12-23",
+    "summary": "Chưa có thông tin đáp ứng tiêu chí lựa chọn và kiểm chứng trong kỳ rà soát.",
+    "coverage": "Không có sự kiện đủ điều kiện xuất bản.",
+    "status": "no_verified_events",
+    "events": [],
+    "origin": "archive"
+  },
+  {
     "date": "2026-12-24",
     "summary": "Rủi ro trọng yếu của ngành ngân hàng đang tập trung vào áp lực cung ứng vốn và cân đối nguồn vốn khi tín dụng tăng nhanh, trong khi các kênh vốn trung và dài hạn chưa đáp ứng đầy đủ nhu cầu của nền kinh tế. Thanh khoản hệ thống hiện vẫn được hỗ trợ đáng kể bởi các công cụ của Ngân hàng Nhà nước, nhưng dư địa giảm lãi suất trên diện rộng có thể bị hạn chế bởi áp lực tỷ giá, chính sách tiền tệ quốc tế và nhu cầu vốn tăng trong năm 2027. Bất động sản kéo dài khó khăn, bất định địa chính trị và rủi ro an ninh mạng gắn với AI tiếp tục là các nguồn rủi ro lan truyền cần đưa vào kịch bản stress testing.",
     "coverage": "Rà soát các nguồn được phép trong khoảng 2026-12-23T07:10:00+07:00 đến 2026-12-24T07:10:00+07:00. Chưa ghi nhận bài có thời điểm đăng xác định trong ngày 24/12/2026 phù hợp để bổ sung thành sự kiện riêng; các sự kiện được chọn chủ yếu đăng ngày 23/12/2026. Một số nhận định về bất động sản, địa chính trị và AI là đánh giá của chuyên gia tại diễn đàn, không phải kết luận hay cảnh báo chính thức của cơ quan quản lý. Không sử dụng tin trùng với các sự kiện đã có trong lịch sử nếu không có diễn biến mới trọng yếu.",
@@ -1087,5 +1087,82 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-24T08:11:07+07:00"
+  },
+  {
+    "date": "2026-12-25",
+    "summary": "Các diễn biến cần theo dõi: Thanh khoản thị trường tài chính thấp, áp lực trả nợ và vay ký quỹ có thể khuếch đại biến động giá tài sản; Thanh khoản, tỷ giá và thị trường tài chính duy trì trạng thái cần theo dõi sát trong phiên 24/12; Rủi ro lạm phát năng lượng và khả năng đảo chiều chính sách tiền tệ quốc tế vẫn là yếu tố bất lợi cho năm 2027; Giao dịch tài sản số qua P2P tiếp tục tạo rủi ro phong tỏa tài khoản và truy xuất nguồn tiền.",
+    "coverage": "Một số sự kiện đã được loại bỏ do không đáp ứng tiêu chí kiểm chứng hoặc trùng lặp.",
+    "events": [
+      {
+        "title": "Thanh khoản thị trường tài chính thấp, áp lực trả nợ và vay ký quỹ có thể khuếch đại biến động giá tài sản",
+        "published": "2026-12-24",
+        "eventDate": "2026-12-24",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "Phân tích thị trường ghi nhận thanh khoản giao dịch cổ phiếu ở mức thấp so với quy mô nền kinh tế, trong khi áp lực trả nợ gốc, lãi suất thả nổi và các khoản vay ký quỹ có thể buộc nhà đầu tư bán tài sản khi giá đã giảm. Lãi suất tiền gửi và chứng chỉ tiền gửi ở mức tương đối hấp dẫn tiếp tục cạnh tranh với các kênh đầu tư rủi ro.",
+        "impact": "Nếu kéo dài, thanh khoản thấp có thể làm tăng chiết khấu tài sản, giảm giá trị tài sản bảo đảm, gia tăng rủi ro margin call và gây áp lực lên chất lượng các khoản cho vay liên quan đến chứng khoán, bất động sản và đầu tư. Dòng tiền chuyển sang tiền gửi có thể hỗ trợ huy động nhưng đồng thời làm tăng chi phí vốn nếu cạnh tranh lãi suất tiếp diễn.",
+        "watch": "Theo dõi giá trị giao dịch, dư nợ margin, mức giảm giá tài sản bảo đảm, dòng tiền vào tiền gửi và dấu hiệu gia tăng nợ quá hạn trong các khoản vay đầu tư tài sản.",
+        "reason": "Rủi ro thanh khoản thị trường có khả năng lan truyền sang giá trị tài sản bảo đảm và khả năng trả nợ, dù bài viết chủ yếu dựa trên phân tích chuyên gia và chưa cung cấp số liệu giám sát toàn hệ thống.",
+        "sources": [
+          {
+            "name": "VnEconomy",
+            "url": "https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm"
+          }
+        ]
+      },
+      {
+        "title": "Thanh khoản, tỷ giá và thị trường tài chính duy trì trạng thái cần theo dõi sát trong phiên 24/12",
+        "published": "2026-12-24",
+        "eventDate": "2026-12-24",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Bản tin thị trường ngày 24/12 ghi nhận tỷ giá trung tâm ở mức 25.713 đồng/USD, trong khi các chỉ báo kinh tế cho thấy nhập khẩu tăng nhanh hơn xuất khẩu trong tháng được tổng hợp. Bản tin cũng cập nhật các diễn biến tiền tệ, vàng và chứng khoán cuối năm; thời điểm đăng bài là 22:50 ngày 24/12/2026.",
+        "impact": "Tỷ giá giảm trong ngày là tín hiệu hỗ trợ trước mắt, nhưng nhập khẩu tăng nhanh hơn xuất khẩu và nhu cầu vốn cuối năm có thể duy trì áp lực lên ngoại tệ, thanh khoản VND và biên lợi nhuận. Nếu áp lực bên ngoài gia tăng, dư địa nới lỏng lãi suất có thể bị hạn chế.",
+        "watch": "Theo dõi chênh lệch tỷ giá liên ngân hàng và tự do, nhu cầu ngoại tệ cuối năm, lãi suất qua đêm và động thái cung ứng hoặc hút tiền của NHNN.",
+        "reason": "Tỷ giá và thanh khoản là các biến số có ảnh hưởng diện rộng đến chi phí vốn, hoạt động ngoại hối, định giá tài sản và khả năng hỗ trợ tín dụng của toàn hệ thống.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ban-tin-ngan-hang-24h-thong-tin-thi-truong-tai-chinh-tien-te-trong-nuoc-va-quoc-te-ngay-2412-1830.media"
+          }
+        ]
+      },
+      {
+        "title": "Rủi ro lạm phát năng lượng và khả năng đảo chiều chính sách tiền tệ quốc tế vẫn là yếu tố bất lợi cho năm 2027",
+        "published": "2026-12-25",
+        "eventDate": "2026-12-25",
+        "category": "Rủi ro mới nổi",
+        "severity": "Trung bình",
+        "facts": "Bài phân tích đăng lúc 04:00 ngày 25/12 cảnh báo giá năng lượng vẫn cao hơn đáng kể so với đầu năm sau gián đoạn vận tải qua eo biển Hormuz. Thị trường tiền tệ đang tính đến khả năng nhiều ngân hàng trung ương lớn phải tăng lãi suất trở lại trong nửa đầu năm 2027. Bài viết đồng thời nêu rủi ro bong bóng đầu tư AI và các vấn đề an ninh liên quan.",
+        "impact": "Lãi suất quốc tế cao hơn dự kiến có thể gây áp lực lên tỷ giá, chi phí vốn ngoại tệ, dòng vốn và khả năng nới lỏng tiền tệ trong nước. Giá năng lượng tăng có thể làm suy giảm sức khỏe tài chính của doanh nghiệp sử dụng nhiều nhiên liệu, từ đó ảnh hưởng chất lượng tín dụng. Rủi ro điều chỉnh đầu tư AI có thể lan sang thị trường vốn và các doanh nghiệp công nghệ.",
+        "watch": "Theo dõi giá dầu, lợi suất trái phiếu quốc tế, kỳ vọng lãi suất của Fed và các ngân hàng trung ương lớn, dòng vốn ngoại và mức độ tập trung tín dụng vào các ngành nhạy cảm với năng lượng hoặc công nghệ.",
+        "reason": "Đây là nhóm rủi ro bên ngoài có khả năng tác động đồng thời đến tỷ giá, lãi suất, chất lượng tín dụng và thị trường tài sản; tuy nhiên phần lớn là đánh giá triển vọng chứ chưa phải cú sốc đã xảy ra trong nước.",
+        "sources": [
+          {
+            "name": "VnExpress",
+            "url": "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html"
+          }
+        ]
+      },
+      {
+        "title": "Giao dịch tài sản số qua P2P tiếp tục tạo rủi ro phong tỏa tài khoản và truy xuất nguồn tiền",
+        "published": "2026-12-25",
+        "eventDate": "2026-12-25",
+        "category": "CNTT / An ninh mạng / AI",
+        "severity": "Trung bình",
+        "facts": "Bài viết đăng lúc 05:00 ngày 25/12 phản ánh một bộ phận nhà đầu tư thu hẹp giao dịch tài sản số do lo ngại tài khoản ngân hàng bị phong tỏa hoặc phải giải trình nguồn tiền. Chuyên gia được dẫn lại nêu một trường hợp đường dây mua bán USDT qua P2P khiến 2.003 tài khoản tại 36 ngân hàng bị phong tỏa với tổng số dư hơn 3.000 tỷ đồng; thông tin này được trình bày như nhận định và dẫn chứng của chuyên gia, chưa phải kết luận xác minh độc lập trong bài.",
+        "impact": "Dòng tiền P2P liên quan tài sản số có thể làm tăng rủi ro rửa tiền, tài khoản trung gian, gian lận và chi phí điều tra giao dịch đối với ngân hàng. Việc phong tỏa hoặc rà soát diện rộng cũng có thể gây khiếu nại, gián đoạn dịch vụ và rủi ro danh tiếng nếu cơ chế cảnh báo, xử lý và giải thích cho khách hàng không nhất quán.",
+        "watch": "Theo dõi hướng dẫn chính thức về tài sản mã hóa, tiêu chuẩn giám sát giao dịch P2P, số lượng tài khoản bị rà soát hoặc phong tỏa, thời gian xử lý khiếu nại và yêu cầu tăng cường KYC, AML.",
+        "reason": "Đây là rủi ro mới nổi nằm tại giao điểm của hoạt động thanh toán, phòng chống rửa tiền, an ninh tài khoản và tài sản số; cần thận trọng vì dữ kiện trong bài chưa phải kết luận của cơ quan có thẩm quyền.",
+        "sources": [
+          {
+            "name": "VnExpress",
+            "url": "https://vnexpress.net/mot-nam-mon-moi-cho-san-crypto-trong-nuoc-5159731.html"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-25T08:04:20+07:00"
   }
 ]
