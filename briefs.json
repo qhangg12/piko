@@ -1164,5 +1164,107 @@
     ],
     "origin": "online",
     "generatedAt": "2026-12-25T08:04:20+07:00"
+  },
+  {
+    "date": "2026-12-26",
+    "summary": "Rủi ro trọng yếu trong ngày tập trung ở thanh khoản tiền đồng và điều kiện tài trợ cuối năm: lãi suất liên ngân hàng kỳ hạn 2 tuần và 1 tháng tăng lên mức cao, trong khi Ngân hàng Nhà nước phải triển khai hoán đổi ngoại tệ kỳ hạn ngắn để hỗ trợ cân đối ngoại tệ. Áp lực tỷ giá tạm thời dịu lại nhờ USD suy yếu, nhưng kỳ vọng quốc tế tiếp tục thắt chặt tiền tệ và bất định thương mại vẫn hạn chế dư địa nới lỏng. Việc ngân hàng tăng huy động vốn quốc tế và định hướng phát triển nguồn vốn dài hạn là yếu tố giảm áp lực cơ cấu kỳ hạn, song làm gia tăng yêu cầu quản trị rủi ro tỷ giá, lãi suất và tái cấp vốn. Thị trường cổ phiếu hồi phục nhẹ sau phiên giảm mạnh nhưng thanh khoản thấp, cho thấy tâm lý và giá trị tài sản bảo đảm chưa ổn định. Chưa ghi nhận sự kiện mới có độ tin cậy cao trong khoảng từ 00:00 đến 07:10 ngày 26/12/2026 trên các nguồn được phép; mức độ bao phủ có thể bị hạn chế bởi thời điểm cập nhật sau kỳ nghỉ lễ và khả năng chậm công bố dữ liệu chính thức.",
+    "coverage": "Rà soát các nguồn được phép trong khoảng 2026-12-25T07:10:00+07:00 đến 2026-12-26T07:10:00+07:00. Phần lớn tin phù hợp được đăng ngày 25/12/2026; các bài chỉ phản ánh biến động thị trường thông thường, nội dung quảng bá hoặc thông tin lặp lại từ lịch sử 30 ngày đã được loại. Một số dữ liệu thị trường phản ánh phiên giao dịch ngày 24/12 hoặc 25/12, được phân biệt với ngày đăng bài.",
+    "events": [
+      {
+        "title": "Lãi suất liên ngân hàng tăng mạnh và NHNN triển khai hoán đổi ngoại tệ kỳ hạn 7 ngày",
+        "published": "2026-12-25",
+        "eventDate": "2026-12-24 đến 2026-12-25",
+        "category": "Thanh khoản",
+        "severity": "Cao",
+        "facts": "Lãi suất VND liên ngân hàng tăng tại hầu hết kỳ hạn ngắn; kỳ hạn 2 tuần ở mức 8,75%/năm và 1 tháng ở mức 8,73%/năm. NHNN thông báo thực hiện hoán đổi USD với VND kỳ hạn 7 ngày, quy mô tối đa 1 tỷ USD, với ngày giá trị 28/12/2026.",
+        "impact": "Đây là tín hiệu cho thấy nhu cầu vốn ngắn hạn và nhu cầu cân đối ngoại tệ đang tăng vào thời điểm cuối năm. Hoạt động hoán đổi giúp giảm áp lực thanh khoản và trạng thái ngoại tệ tức thời, nhưng nếu lãi suất kỳ hạn dài duy trì cao, chi phí vốn và rủi ro chênh lệch kỳ hạn của hệ thống có thể tiếp tục tăng.",
+        "watch": "Theo dõi diễn biến lãi suất qua đêm đến 1 tháng sau ngày giá trị 28/12, quy mô sử dụng công cụ hoán đổi, chênh lệch tín dụng - huy động và khả năng lãi suất huy động tăng trở lại.",
+        "reason": "Mức lãi suất kỳ hạn 2 tuần và 1 tháng cao, kết hợp với biện pháp hỗ trợ ngoại tệ của NHNN, có phạm vi ảnh hưởng toàn hệ thống và liên quan trực tiếp đến thanh khoản, chi phí vốn và rủi ro tỷ giá.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-2412-192655-192655.html"
+          },
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/ban-tin-ngan-hang-24h-thong-tin-thi-truong-tai-chinh-tien-te-trong-nuoc-va-quoc-te-ngay-2512-1835.media"
+          }
+        ]
+      },
+      {
+        "title": "Tỷ giá USD/VND hạ nhiệt tạm thời nhưng áp lực chính sách tiền tệ quốc tế còn lớn",
+        "published": "2026-12-25",
+        "eventDate": "2026-12-24 đến 2026-12-25",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "Tỷ giá trung tâm ngày 25/12 được niêm yết ở mức 25.701 đồng/USD, còn giá mua bán USD tại các ngân hàng giảm phổ biến 70-100 đồng so với phiên trước. USD suy yếu trong phiên 24/12, trong khi thị trường vẫn đánh giá khả năng Fed tăng lãi suất vào tháng 1/2027 ở mức cao; các bất đồng thương mại và công nghệ Mỹ - Trung chưa được giải quyết triệt để.",
+        "impact": "Diễn biến giảm tỷ giá trong ngày giúp giảm áp lực định giá lại các khoản mục ngoại tệ và chi phí phòng ngừa rủi ro. Tuy nhiên, nếu Fed tiếp tục tăng lãi suất hoặc căng thẳng thương mại quay lại, VND có thể chịu áp lực, làm tăng chi phí vốn ngoại tệ, rủi ro tín dụng đối với khách hàng vay ngoại tệ và hạn chế dư địa giảm lãi suất trong nước.",
+        "watch": "Theo dõi chênh lệch tỷ giá liên ngân hàng, tự do và niêm yết; diễn biến lợi suất quốc tế; tín hiệu chính sách của Fed, ECB và BoJ; cùng nhu cầu ngoại tệ của doanh nghiệp nhập khẩu.",
+        "reason": "Tỷ giá trong nước đang thuận lợi hơn nhưng yếu tố hỗ trợ chủ yếu mang tính ngắn hạn, trong khi chính sách tiền tệ quốc tế và rủi ro thương mại vẫn có thể truyền dẫn nhanh vào thị trường ngoại hối và thanh khoản ngoại tệ.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/sang-2512-ty-gia-trung-tam-va-gia-usd-tai-cac-ngan-hang-tiep-tuc-giam-192656.html"
+          }
+        ]
+      },
+      {
+        "title": "Huy động vốn quốc tế mở rộng nguồn vốn trung và dài hạn cho hệ thống ngân hàng",
+        "published": "2026-12-25",
+        "eventDate": "2026-12-25",
+        "category": "Thanh khoản",
+        "severity": "Trung bình",
+        "facts": "Các ngân hàng Việt Nam tiếp tục huy động các khoản vay hợp vốn quốc tế quy mô lớn, chủ yếu có kỳ hạn từ 3 đến 7 năm, hướng tới bổ sung vốn cho doanh nghiệp nhỏ và vừa, nông nghiệp và các chương trình bền vững. Xu hướng này diễn ra trong bối cảnh tín dụng tăng nhanh hơn huy động và cơ cấu nguồn vốn trong nước còn thiên về kỳ hạn ngắn.",
+        "impact": "Nguồn vốn quốc tế trung và dài hạn có thể giảm áp lực chênh lệch kỳ hạn, hỗ trợ tài trợ các khoản vay dài hạn và đa dạng hóa đối tác vốn. Ngược lại, ngân hàng phải kiểm soát rủi ro tỷ giá, chi phí phòng ngừa, điều kiện giải ngân, rủi ro tái cấp vốn và khả năng tiếp cận thị trường quốc tế khi lợi suất, lạm phát hoặc địa chính trị biến động.",
+        "watch": "Theo dõi tỷ trọng nguồn vốn ngoại tệ trong tổng nguồn vốn, mức độ phòng ngừa rủi ro tỷ giá, chi phí huy động so với nguồn vốn trong nước và các điều kiện ràng buộc về sử dụng vốn, ESG hoặc chất lượng tài sản.",
+        "reason": "Đây là diễn biến có tác động tích cực đến thanh khoản cấu trúc nhưng đồng thời tạo thêm rủi ro thị trường và tuân thủ. Quy mô huy động quốc tế tăng cho thấy áp lực vốn dài hạn của hệ thống đã trở thành vấn đề có tính ngành.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/ngan-hang-tang-toc-huy-dong-von-quoc-te-bo-sung-nguon-luc-cho-nen-kinh-te-post1156770.vnp"
+          }
+        ]
+      },
+      {
+        "title": "Phụ thuộc lớn vào tín dụng ngân hàng tiếp tục tạo áp lực lên nguồn vốn dài hạn",
+        "published": "2026-12-25",
+        "eventDate": "2026-12-25",
+        "category": "Rủi ro mới nổi",
+        "severity": "Trung bình",
+        "facts": "Các ý kiến tại diễn đàn về vốn dài hạn cho rằng khoảng 80% nguồn vốn của nền kinh tế hiện phụ thuộc vào hệ thống tổ chức tín dụng. Việc phát triển bảo hiểm nhân thọ, quỹ hưu trí, quỹ đầu tư hạ tầng và các sản phẩm trái phiếu minh bạch được xem là hướng giảm phụ thuộc vào tín dụng ngân hàng.",
+        "impact": "Nếu thị trường vốn dài hạn không phát triển tương xứng, ngân hàng sẽ tiếp tục phải tài trợ các nhu cầu hạ tầng, năng lượng và bất động sản bằng nguồn tiền gửi ngắn hạn, làm tăng rủi ro thanh khoản, chênh lệch kỳ hạn và áp lực vốn. Nếu khung sản phẩm được cải thiện, đây có thể là yếu tố giảm tải cấu trúc cho hệ thống ngân hàng trong trung hạn.",
+        "watch": "Theo dõi tiến độ hoàn thiện quy định về quỹ hưu trí, bảo hiểm và trái phiếu hạ tầng; chất lượng công bố thông tin; cơ chế phân bổ rủi ro và khả năng hình thành nguồn vốn dài hạn thực chất.",
+        "reason": "Đây là vấn đề cấu trúc có ảnh hưởng rộng đến khả năng cung ứng vốn, an toàn thanh khoản và nhu cầu tăng vốn của ngân hàng, dù tác động không phát sinh ngay trong một phiên giao dịch.",
+        "sources": [
+          {
+            "name": "Thời báo Ngân hàng",
+            "url": "https://thoibaonganhang.vn/danh-thuc-nguon-von-dai-han-tu-bao-hiem-nhan-tho-192644.html"
+          }
+        ]
+      },
+      {
+        "title": "Thị trường cổ phiếu hồi phục nhẹ nhưng dòng tiền và nhóm ngân hàng chưa ổn định",
+        "published": "2026-12-25",
+        "eventDate": "2026-12-25",
+        "category": "Thị trường",
+        "severity": "Trung bình",
+        "facts": "VN-Index tăng nhẹ 0,13% lên 1.573,14 điểm sau chuỗi phiên giảm mạnh, nhưng tổng giá trị giao dịch chỉ hơn 13.100 tỷ đồng và dòng tiền vẫn thận trọng. Cổ phiếu ngân hàng diễn biến phân hóa, trong khi nhà đầu tư nước ngoài bán ròng gần 500 tỷ đồng, trong đó có nhiều cổ phiếu thuộc nhóm tài chính.",
+        "impact": "Một phiên hồi phục với thanh khoản thấp chưa đủ xác nhận xu hướng đảo chiều. Biến động kéo dài trên thị trường cổ phiếu có thể ảnh hưởng đến tâm lý nhà đầu tư, khả năng huy động vốn cổ phần, giá trị tài sản bảo đảm và chi phí vốn của doanh nghiệp có liên quan đến thị trường chứng khoán.",
+        "watch": "Theo dõi thanh khoản thực chất, mức độ lan truyền sang cổ phiếu ngân hàng và bất động sản, giao dịch ký quỹ, dòng vốn nước ngoài và khả năng xuất hiện bán giải chấp hoặc suy giảm giá trị tài sản bảo đảm.",
+        "reason": "Diễn biến đã lan rộng trong phiên trước và tác động trực tiếp đến định giá vốn, tài sản bảo đảm và tâm lý rủi ro, nhưng mức độ nghiêm trọng hiện chưa đủ để xếp loại cao do thị trường đã hồi phục nhẹ.",
+        "sources": [
+          {
+            "name": "VietnamPlus",
+            "url": "https://www.vietnamplus.vn/vn-index-hoi-phuc-sau-chuoi-phien-lao-doc-khoi-ngoai-ban-rong-gan-500-ty-dong-post1156781.vnp"
+          },
+          {
+            "name": "VnEconomy",
+            "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm"
+          }
+        ]
+      }
+    ],
+    "origin": "online",
+    "generatedAt": "2026-12-26T08:01:05+07:00"
   }
 ]
